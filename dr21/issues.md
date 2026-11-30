@@ -149,6 +149,18 @@ each column at the longest value + 25%, rounded up to a size step.
   `twomass_psc` was first measured mid-download and showed 1 bad row; re-measured
   complete: 57,252,467 rows, 0 bad
 
+### Test load: dr21_cadence (2026-11-30)
+
+The pipeline works end to end. Generated table, then clustered PK on MINIDB, then
+`BULK INSERT ... FORMAT='CSV', CODEPAGE='65001', TABLOCK`, then the unique index:
+7,167 rows in 154 ms. The row count and the longest label (42) match `varchar_sizes.json`.
+The table is left in minidb_dr21; the full tables script drops and recreates it.
+
+**Empty strings load as NULL.** PostgreSQL CSV writes an empty string as `""` and NULL as
+an unquoted empty field. BULK INSERT loads both as NULL. `cadence.label_version` has 3,385
+`""` (empty strings in the source) and they arrive as NULL. DR20 used the same BULK INSERT
+settings. This only matters for queries like `WHERE col = ''`. Not worked around.
+
 ### Download notes
 
 - Files do not arrive in alphabetical order. A finished file gets the **server's**
