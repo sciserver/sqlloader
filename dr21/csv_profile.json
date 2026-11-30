@@ -46,6 +46,20 @@
   },
   "rows": 733901
  },
+ "dr21_allwise": {
+  "bad_rows": 0,
+  "csv_bytes": 102363373484,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 61926113
+ },
+ "dr21_assignment": {
+  "bad_rows": 0,
+  "csv_bytes": 11552260794,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 349967784
+ },
  "dr21_bailer_jones_edr3": {
   "bad_rows": 0,
   "csv_bytes": 5529468716,
@@ -54,6 +68,13 @@
    "flag": 5
   },
   "rows": 60815961
+ },
+ "dr21_best_brightest": {
+  "bad_rows": 0,
+  "csv_bytes": 189663794,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 646940
  },
  "dr21_bhm_csc": {
   "bad_rows": 0,
@@ -92,6 +113,55 @@
    "xband": 1
   },
   "rows": 188647
+ },
+ "dr21_bhm_efeds_veto": {
+  "bad_rows": 0,
+  "csv_bytes": 2110815,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 6300
+ },
+ "dr21_bhm_rm_tweaks": {
+  "bad_rows": 0,
+  "csv_bytes": 227840,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 1914
+ },
+ "dr21_bhm_rm_v0": {
+  "bad_rows": 0,
+  "csv_bytes": 299505744,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 136057
+ },
+ "dr21_bhm_rm_v0_2": {
+  "bad_rows": 0,
+  "csv_bytes": 299504135,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 136057
+ },
+ "dr21_bhm_rm_v1": {
+  "bad_rows": 0,
+  "csv_bytes": 1095322,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 5470
+ },
+ "dr21_bhm_rm_v1_1": {
+  "bad_rows": 0,
+  "csv_bytes": 1166438,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 5987
+ },
+ "dr21_bhm_rm_v1_3": {
+  "bad_rows": 0,
+  "csv_bytes": 1166541,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 5987
  },
  "dr21_bhm_spiders_agn_superset": {
   "bad_rows": 0,
@@ -155,6 +225,13 @@
   },
   "rows": 564
  },
+ "dr21_carton_to_target": {
+  "bad_rows": 0,
+  "csv_bytes": 18236014595,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 402135819
+ },
  "dr21_cataclysmic_variables": {
   "bad_rows": 0,
   "csv_bytes": 4315911,
@@ -175,6 +252,13 @@
   },
   "rows": 274421899
  },
+ "dr21_catalog_from_sdss_dr19p_speclite": {
+  "bad_rows": 0,
+  "csv_bytes": 198968368,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 6147091
+ },
  "dr21_catalog_to_allstar_dr17_synspec_rev1": {
   "bad_rows": 0,
   "csv_bytes": 57799811,
@@ -192,12 +276,82 @@
   "max_len": {},
   "rows": 177551870
  },
+ "dr21_catalog_to_bhm_csc": {
+  "bad_rows": 0,
+  "csv_bytes": 8516001,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 187516
+ },
+ "dr21_catalog_to_bhm_efeds_veto": {
+  "bad_rows": 0,
+  "csv_bytes": 517793,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 10326
+ },
+ "dr21_catalog_to_bhm_rm_v0": {
+  "bad_rows": 0,
+  "csv_bytes": 9909348,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 281199
+ },
+ "dr21_catalog_to_bhm_rm_v0_2": {
+  "bad_rows": 0,
+  "csv_bytes": 9909348,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 281199
+ },
+ "dr21_catalog_to_catwise2020": {
+  "bad_rows": 0,
+  "csv_bytes": 4625736376,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 71845045
+ },
  "dr21_catalog_to_gaia_dr2_source": {
   "bad_rows": 0,
   "csv_bytes": 7719699825,
   "delimiter": ",",
   "max_len": {},
   "rows": 186016856
+ },
+ "dr21_catalog_to_gaia_dr3_source": {
+  "bad_rows": 0,
+  "csv_bytes": 2969258244,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 67671349
+ },
+ "dr21_catalog_to_glimpse": {
+  "bad_rows": 0,
+  "csv_bytes": 320628164,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 9760224
+ },
+ "dr21_catalog_to_guvcat": {
+  "bad_rows": 0,
+  "csv_bytes": 2545839428,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 40445089
+ },
+ "dr21_catalog_to_legacy_survey_dr10": {
+  "bad_rows": 0,
+  "csv_bytes": 1621193899,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 38082380
+ },
+ "dr21_catalog_to_legacy_survey_dr8": {
+  "bad_rows": 0,
+  "csv_bytes": 3442932062,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 82458371
  },
  "dr21_catalog_to_mangatarget": {
   "bad_rows": 0,
@@ -235,6 +389,34 @@
   },
   "rows": 25474
  },
+ "dr21_catalog_to_milliquas_7_7": {
+  "bad_rows": 0,
+  "csv_bytes": 69354902,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 1316358
+ },
+ "dr21_catalog_to_panstarrs1": {
+  "bad_rows": 0,
+  "csv_bytes": 4840272833,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 93357716
+ },
+ "dr21_catalog_to_sdss_dr13_photoobj_primary": {
+  "bad_rows": 0,
+  "csv_bytes": 3100800358,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 61874241
+ },
+ "dr21_catalog_to_sdss_dr16_specobj": {
+  "bad_rows": 0,
+  "csv_bytes": 427557246,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 10459314
+ },
  "dr21_catalog_to_sdss_dr17_specobj": {
   "bad_rows": 0,
   "csv_bytes": 304464774,
@@ -244,6 +426,41 @@
   },
   "rows": 5809366
  },
+ "dr21_catalog_to_skies_v1": {
+  "bad_rows": 0,
+  "csv_bytes": 671582548,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 23876823
+ },
+ "dr21_catalog_to_skies_v2": {
+  "bad_rows": 0,
+  "csv_bytes": 885565258,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 25197586
+ },
+ "dr21_catalog_to_skymapper_dr2": {
+  "bad_rows": 0,
+  "csv_bytes": 1290204718,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 36985682
+ },
+ "dr21_catalog_to_supercosmos": {
+  "bad_rows": 0,
+  "csv_bytes": 4253941302,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 68776604
+ },
+ "dr21_catalog_to_tic_v8": {
+  "bad_rows": 0,
+  "csv_bytes": 6377502857,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 201308722
+ },
  "dr21_catalog_to_too_target": {
   "bad_rows": 0,
   "csv_bytes": 53841819,
@@ -252,6 +469,13 @@
    "plan_id": 5
   },
   "rows": 976784
+ },
+ "dr21_catalog_to_twomass_psc": {
+  "bad_rows": 0,
+  "csv_bytes": 5374628248,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 168992025
  },
  "dr21_catalog_to_tycho2": {
   "bad_rows": 0,
@@ -270,6 +494,27 @@
    "target_id": 19
   },
   "rows": 84167612
+ },
+ "dr21_catalog_to_uvotssc1": {
+  "bad_rows": 0,
+  "csv_bytes": 348463090,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 6811952
+ },
+ "dr21_catalog_to_xmm_om_suss_4_1": {
+  "bad_rows": 0,
+  "csv_bytes": 101323533,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 2039727
+ },
+ "dr21_catalog_to_xmm_om_suss_5_0": {
+  "bad_rows": 0,
+  "csv_bytes": 57989586,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 1088600
  },
  "dr21_catalogdb_version": {
   "bad_rows": 0,
@@ -290,6 +535,13 @@
   },
   "rows": 12
  },
+ "dr21_catwise2020": {
+  "bad_rows": 0,
+  "csv_bytes": 81501051022,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 70651927
+ },
  "dr21_design": {
   "bad_rows": 0,
   "csv_bytes": 59169472,
@@ -309,6 +561,20 @@
   },
   "rows": 16
  },
+ "dr21_design_mode_check_results": {
+  "bad_rows": 0,
+  "csv_bytes": 87571015,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 722306
+ },
+ "dr21_design_to_field": {
+  "bad_rows": 0,
+  "csv_bytes": 23789811,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 938627
+ },
  "dr21_ebosstarget_v5": {
   "bad_rows": 0,
   "csv_bytes": 1779796298,
@@ -317,6 +583,34 @@
    "rerun": 3
   },
   "rows": 2356822
+ },
+ "dr21_erosita_superset_agn": {
+  "bad_rows": 0,
+  "csv_bytes": 760387506,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 2140112
+ },
+ "dr21_erosita_superset_clusters": {
+  "bad_rows": 0,
+  "csv_bytes": 84472967,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 240835
+ },
+ "dr21_erosita_superset_compactobjects": {
+  "bad_rows": 0,
+  "csv_bytes": 34012202,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 94782
+ },
+ "dr21_erosita_superset_stars": {
+  "bad_rows": 0,
+  "csv_bytes": 67647686,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 183205
  },
  "dr21_erosita_superset_v1_agn": {
   "bad_rows": 0,
@@ -409,6 +703,13 @@
   },
   "rows": 2357
  },
+ "dr21_gaia_dr2_ruwe": {
+  "bad_rows": 0,
+  "csv_bytes": 1861124144,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 63296879
+ },
  "dr21_gaia_dr2_source": {
   "bad_rows": 0,
   "csv_bytes": 58012703288,
@@ -471,6 +772,13 @@
   },
   "rows": 67671349
  },
+ "dr21_gaia_dr3_synthetic_photometry_gspc": {
+  "bad_rows": 0,
+  "csv_bytes": 19426022392,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 39987013
+ },
  "dr21_gaia_dr3_vari_rrlyrae": {
   "bad_rows": 0,
   "csv_bytes": 159493056,
@@ -505,6 +813,13 @@
   },
   "rows": 2564641
  },
+ "dr21_gaiadr2_tmass_best_neighbour": {
+  "bad_rows": 0,
+  "csv_bytes": 4577487499,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 53383856
+ },
  "dr21_galah_dr3": {
   "bad_rows": 0,
   "csv_bytes": 838362127,
@@ -519,6 +834,27 @@
    "wg4_pipeline": 4
   },
   "rows": 461325
+ },
+ "dr21_galex_gr7_gaia_dr3": {
+  "bad_rows": 0,
+  "csv_bytes": 1783176046,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 16535372
+ },
+ "dr21_gedr3spur_main": {
+  "bad_rows": 0,
+  "csv_bytes": 4140679938,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 60815961
+ },
+ "dr21_geometric_distances_gaia_dr2": {
+  "bad_rows": 0,
+  "csv_bytes": 3700085726,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 59222251
  },
  "dr21_glimpse": {
   "bad_rows": 0,
@@ -633,6 +969,20 @@
   },
   "rows": 256972260
  },
+ "dr21_mangadapall": {
+  "bad_rows": 0,
+  "csv_bytes": 340423738,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 43128
+ },
+ "dr21_mangadrpall": {
+  "bad_rows": 0,
+  "csv_bytes": 14895666,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 11273
+ },
  "dr21_mangatarget": {
   "bad_rows": 0,
   "csv_bytes": 66732192,
@@ -691,6 +1041,20 @@
   },
   "rows": 11040
  },
+ "dr21_mastar_goodstars": {
+  "bad_rows": 0,
+  "csv_bytes": 3944967,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 24290
+ },
+ "dr21_mastar_goodvisits": {
+  "bad_rows": 0,
+  "csv_bytes": 16572078,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 59266
+ },
  "dr21_milliquas_7_7": {
   "bad_rows": 0,
   "csv_bytes": 161738918,
@@ -709,6 +1073,13 @@
    "zcite": 6
   },
   "rows": 1280948
+ },
+ "dr21_mipsgal": {
+  "bad_rows": 0,
+  "csv_bytes": 405516935,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 859141
  },
  "dr21_mwm_tess_ob": {
   "bad_rows": 0,
@@ -776,6 +1147,13 @@
   },
   "rows": 25715
  },
+ "dr21_opsdb_apo_design_to_status": {
+  "bad_rows": 0,
+  "csv_bytes": 15402345,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 781533
+ },
  "dr21_opsdb_apo_exposure": {
   "bad_rows": 0,
   "csv_bytes": 10498620,
@@ -832,6 +1210,13 @@
   },
   "rows": 22853
  },
+ "dr21_opsdb_lco_design_to_status": {
+  "bad_rows": 0,
+  "csv_bytes": 15402345,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 781533
+ },
  "dr21_opsdb_lco_exposure": {
   "bad_rows": 0,
   "csv_bytes": 6380368,
@@ -849,6 +1234,13 @@
    "label": 10
   },
   "rows": 14
+ },
+ "dr21_panstarrs1": {
+  "bad_rows": 0,
+  "csv_bytes": 73031493082,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 46792386
  },
  "dr21_positioner_status": {
   "bad_rows": 0,
@@ -888,6 +1280,20 @@
   },
   "rows": 50320585
  },
+ "dr21_sagitta": {
+  "bad_rows": 0,
+  "csv_bytes": 19331588,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 175408
+ },
+ "dr21_sagitta_edr3": {
+  "bad_rows": 0,
+  "csv_bytes": 19906398,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 215019
+ },
  "dr21_sdss_apogeeallstarmerge_r13": {
   "bad_rows": 0,
   "csv_bytes": 382381922,
@@ -909,6 +1315,13 @@
    "visits": 1379
   },
   "rows": 617583
+ },
+ "dr21_sdss_dr13_photoobj_primary": {
+  "bad_rows": 0,
+  "csv_bytes": 1151967451,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 20162736
  },
  "dr21_sdss_dr16_qso": {
   "bad_rows": 0,
@@ -933,6 +1346,13 @@
    "z_dla": 91
   },
   "rows": 750255
+ },
+ "dr21_sdss_dr16_specobj": {
+  "bad_rows": 0,
+  "csv_bytes": 6977122477,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 5299600
  },
  "dr21_sdss_dr17_apogee_allstarmerge": {
   "bad_rows": 0,
@@ -980,6 +1400,20 @@
   },
   "rows": 5298807
  },
+ "dr21_sdss_id_flat": {
+  "bad_rows": 0,
+  "csv_bytes": 32311748682,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 280469103
+ },
+ "dr21_sdss_id_stacked": {
+  "bad_rows": 0,
+  "csv_bytes": 9204531200,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 114994167
+ },
  "dr21_sdss_id_to_catalog": {
   "bad_rows": 0,
   "csv_bytes": 46550182766,
@@ -995,6 +1429,27 @@
    "unwise__unwise_objid": 19
   },
   "rows": 281127859
+ },
+ "dr21_skymapper_dr2": {
+  "bad_rows": 0,
+  "csv_bytes": 17448520479,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 36980235
+ },
+ "dr21_supercosmos": {
+  "bad_rows": 0,
+  "csv_bytes": 36586793238,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 68392633
+ },
+ "dr21_target": {
+  "bad_rows": 0,
+  "csv_bytes": 17386133510,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 187504928
  },
  "dr21_tic_v8": {
   "bad_rows": 0,
