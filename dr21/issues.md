@@ -131,8 +131,31 @@ python pg2mssql.py H:\GitHub\casload\sql\create_minidb_dr21.sql <out> --release 
   `carton → targetdb_version(plan)` FK (cf. DR20's `mssql_fk_0112_skip_plan.sql`).
   It is now a regex that matches whole identifiers only
 
-Not yet automated: the column-level fixes in `mssql_tables_0603.sql` (varchar widths
-etc.). Next step: diff the generated DR21 tables against it.
+### varchar sizing (2026-11-30)
+
+DR20's only column-level fixes (485 columns) were `varchar(max)` → `varchar(n)`. DR21
+sizes them before loading: `measure_varchar.py` reads the CSVs and saves the longest
+value per column to `dr21/varchar_sizes.json`. `pg2mssql.py --varchar-sizes` then sizes
+each column at the longest value + 25%, rounded up to a size step.
+
+- 81 CSVs, 466 GB, 25 min with 12 workers (~40 MB/s per Python process)
+- 358 columns sized. 151 stay `varchar(max)`: they belong to the **22 tables not yet
+  downloaded**. Rerun when the download finishes; reruns are incremental
+- **All 19 columns DR20 widened by hand come out at least that wide.** 18 match exactly;
+  `sdss_dr16_qso.mjd_duplicate` comes out at 1000
+- No DR21 value is longer than DR20's size for the same column. The 4 columns that
+  come out wider than DR20 do so only because of the headroom
+- Row-shape check: 0 bad rows apart from the truncated `sdss_dr19p_speclite`.
+  `twomass_psc` was first measured mid-download and showed 1 bad row; re-measured
+  complete: 57,252,467 rows, 0 bad
+
+### Download notes
+
+- Files do not arrive in alphabetical order. A finished file gets the **server's**
+  timestamp (October), so LastWriteTime does not show when it arrived; CreationTime does.
+  `sdss_dr19p_speclite` keeps an 11-18 LastWriteTime, which confirms its copy never finished
+- `measure_varchar.py` re-measures any table whose CSV size has changed since it was
+  measured, so files read mid-download are redone automatically
 
 ## Tooling port notes (dr20 -> dr21)
 

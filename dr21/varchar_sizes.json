@@ -1,0 +1,1008 @@
+{
+ "dr21_allstar_dr17_synspec_rev1": {
+  "bad_rows": 0,
+  "csv_bytes": 5852828689,
+  "delimiter": "|",
+  "max_len": {
+   "ak_targ_method": 17,
+   "alt_id": 30,
+   "andflags": 105,
+   "apogee_id": 19,
+   "apstar_id": 58,
+   "aspcap_grid": 5,
+   "aspcap_id": 64,
+   "aspcapflags": 172,
+   "chi2_grid": 130,
+   "elem_chi2": 352,
+   "elemflag": 100,
+   "elemfrac": 283,
+   "felem": 255,
+   "felem_err": 563,
+   "field": 19,
+   "file": 36,
+   "fparam": 81,
+   "fparam_cov": 781,
+   "fparam_grid": 1070,
+   "member": 8,
+   "param": 90,
+   "param_cov": 492,
+   "paramflag": 38,
+   "programname": 32,
+   "src_h": 14,
+   "starflags": 130,
+   "survey": 32,
+   "targ_pm_src": 16,
+   "target_id": 45,
+   "targflags": 132,
+   "telescope": 6,
+   "twomass_designation": 17,
+   "visit_pk": 1201,
+   "x_h": 289,
+   "x_h_err": 303,
+   "x_h_spec": 274,
+   "x_m": 287,
+   "x_m_err": 304,
+   "x_m_spec": 270
+  },
+  "rows": 733901
+ },
+ "dr21_bailer_jones_edr3": {
+  "bad_rows": 0,
+  "csv_bytes": 5529468716,
+  "delimiter": ",",
+  "max_len": {
+   "flag": 5
+  },
+  "rows": 60815961
+ },
+ "dr21_bhm_csc": {
+  "bad_rows": 0,
+  "csv_bytes": 9881686,
+  "delimiter": ",",
+  "max_len": {
+   "csc_version": 9,
+   "cxo_name": 22,
+   "spectrograph": 6
+  },
+  "rows": 86050
+ },
+ "dr21_bhm_csc_v2": {
+  "bad_rows": 0,
+  "csv_bytes": 29170179,
+  "delimiter": ",",
+  "max_len": {
+   "cxoid": 22,
+   "designation2m": 17,
+   "irid": 24,
+   "ocat": 1,
+   "xband": 1
+  },
+  "rows": 148443
+ },
+ "dr21_bhm_csc_v3": {
+  "bad_rows": 0,
+  "csv_bytes": 41616347,
+  "delimiter": ",",
+  "max_len": {
+   "best_oir_cat": 6,
+   "csc21p_ensemble": 14,
+   "csc21p_id": 22,
+   "mag_type": 6,
+   "tmass_designation": 17,
+   "xband": 1
+  },
+  "rows": 188647
+ },
+ "dr21_bhm_spiders_agn_superset": {
+  "bad_rows": 0,
+  "csv_bytes": 6552717,
+  "delimiter": ",",
+  "max_len": {
+   "best_opt": 6,
+   "ero_detuid": 28,
+   "ero_version": 14,
+   "target_class": 7,
+   "unwise_dr1_objid": 0,
+   "xmatch_method": 11,
+   "xmatch_version": 15
+  },
+  "rows": 18322
+ },
+ "dr21_bhm_spiders_clusters_superset": {
+  "bad_rows": 0,
+  "csv_bytes": 4139830,
+  "delimiter": ",",
+  "max_len": {
+   "best_opt": 6,
+   "ero_detuid": 29,
+   "ero_version": 15,
+   "target_class": 6,
+   "unwise_dr1_objid": 0,
+   "xmatch_method": 23,
+   "xmatch_version": 11
+  },
+  "rows": 11595
+ },
+ "dr21_cadence": {
+  "bad_rows": 0,
+  "csv_bytes": 510188,
+  "delimiter": ",",
+  "max_len": {
+   "label": 42,
+   "label_root": 39,
+   "label_version": 3
+  },
+  "rows": 7167
+ },
+ "dr21_cadence_epoch": {
+  "bad_rows": 0,
+  "csv_bytes": 18217933,
+  "delimiter": ",",
+  "max_len": {
+   "label": 42,
+   "obsmode_pk": 31
+  },
+  "rows": 235550
+ },
+ "dr21_carton": {
+  "bad_rows": 0,
+  "csv_bytes": 30740,
+  "delimiter": ",",
+  "max_len": {
+   "carton": 54,
+   "program": 14,
+   "target_selection_plan": 6
+  },
+  "rows": 564
+ },
+ "dr21_cataclysmic_variables": {
+  "bad_rows": 0,
+  "csv_bytes": 4315911,
+  "delimiter": ",",
+  "max_len": {
+   "designation": 28,
+   "phot_variable_flag": 13
+  },
+  "rows": 5167
+ },
+ "dr21_catalog": {
+  "bad_rows": 0,
+  "csv_bytes": 23570172290,
+  "delimiter": ",",
+  "max_len": {
+   "iauname": 0,
+   "lead": 26
+  },
+  "rows": 274421899
+ },
+ "dr21_catalog_to_allstar_dr17_synspec_rev1": {
+  "bad_rows": 0,
+  "csv_bytes": 57799811,
+  "delimiter": ",",
+  "max_len": {
+   "plan_id": 5,
+   "target_id": 58
+  },
+  "rows": 733915
+ },
+ "dr21_catalog_to_mangatarget": {
+  "bad_rows": 0,
+  "csv_bytes": 1760009,
+  "delimiter": ",",
+  "max_len": {
+   "plan_id": 5
+  },
+  "rows": 43068
+ },
+ "dr21_catalog_to_marvels_dr11_star": {
+  "bad_rows": 0,
+  "csv_bytes": 385872,
+  "delimiter": ",",
+  "max_len": {
+   "plan_id": 5
+  },
+  "rows": 7066
+ },
+ "dr21_catalog_to_marvels_dr12_star": {
+  "bad_rows": 0,
+  "csv_bytes": 408482,
+  "delimiter": ",",
+  "max_len": {
+   "plan_id": 5
+  },
+  "rows": 11040
+ },
+ "dr21_catalog_to_mastar_goodstars": {
+  "bad_rows": 0,
+  "csv_bytes": 1684833,
+  "delimiter": ",",
+  "max_len": {
+   "plan_id": 5
+  },
+  "rows": 25474
+ },
+ "dr21_catalog_to_sdss_dr17_specobj": {
+  "bad_rows": 0,
+  "csv_bytes": 304464774,
+  "delimiter": ",",
+  "max_len": {
+   "plan_id": 5
+  },
+  "rows": 5809366
+ },
+ "dr21_catalog_to_too_target": {
+  "bad_rows": 0,
+  "csv_bytes": 53841819,
+  "delimiter": ",",
+  "max_len": {
+   "plan_id": 5
+  },
+  "rows": 976784
+ },
+ "dr21_catalog_to_tycho2": {
+  "bad_rows": 0,
+  "csv_bytes": 264538213,
+  "delimiter": ",",
+  "max_len": {
+   "target_id": 12
+  },
+  "rows": 7621642
+ },
+ "dr21_catalog_to_unwise": {
+  "bad_rows": 0,
+  "csv_bytes": 4659398915,
+  "delimiter": ",",
+  "max_len": {
+   "target_id": 19
+  },
+  "rows": 84167612
+ },
+ "dr21_catalogdb_version": {
+  "bad_rows": 0,
+  "csv_bytes": 42,
+  "delimiter": ",",
+  "max_len": {
+   "planname": 5,
+   "tag": 5
+  },
+  "rows": 2
+ },
+ "dr21_category": {
+  "bad_rows": 0,
+  "csv_bytes": 171,
+  "delimiter": ",",
+  "max_len": {
+   "label": 20
+  },
+  "rows": 12
+ },
+ "dr21_design": {
+  "bad_rows": 0,
+  "csv_bytes": 59169472,
+  "delimiter": ",",
+  "max_len": {
+   "design_mode_label": 27,
+   "mugatu_version": 13
+  },
+  "rows": 776226
+ },
+ "dr21_design_mode": {
+  "bad_rows": 0,
+  "csv_bytes": 9919,
+  "delimiter": ",",
+  "max_len": {
+   "label": 27
+  },
+  "rows": 16
+ },
+ "dr21_ebosstarget_v5": {
+  "bad_rows": 0,
+  "csv_bytes": 1779796298,
+  "delimiter": ",",
+  "max_len": {
+   "rerun": 3
+  },
+  "rows": 2356822
+ },
+ "dr21_erosita_superset_v1_agn": {
+  "bad_rows": 0,
+  "csv_bytes": 1791846209,
+  "delimiter": ",",
+  "max_len": {
+   "ero_detuid": 32,
+   "ero_flux_type": 10,
+   "ero_mjd": 0,
+   "ero_morph": 9,
+   "ero_version": 31,
+   "opt_cat": 6,
+   "target_class": 7,
+   "xmatch_method": 15,
+   "xmatch_version": 24
+  },
+  "rows": 5776629
+ },
+ "dr21_erosita_superset_v1_clusters": {
+  "bad_rows": 0,
+  "csv_bytes": 99703274,
+  "delimiter": ",",
+  "max_len": {
+   "ero_detuid": 15,
+   "ero_flux_type": 0,
+   "ero_mjd": 0,
+   "ero_morph": 0,
+   "ero_version": 10,
+   "opt_cat": 6,
+   "target_class": 6,
+   "xmatch_method": 9,
+   "xmatch_version": 15
+  },
+  "rows": 512888
+ },
+ "dr21_erosita_superset_v1_compactobjects": {
+  "bad_rows": 0,
+  "csv_bytes": 3218044,
+  "delimiter": ",",
+  "max_len": {
+   "ero_detuid": 32,
+   "ero_flux_type": 10,
+   "ero_mjd": 0,
+   "ero_morph": 9,
+   "ero_version": 31,
+   "opt_cat": 4,
+   "target_class": 4,
+   "xmatch_method": 7,
+   "xmatch_version": 9
+  },
+  "rows": 11113
+ },
+ "dr21_erosita_superset_v1_stars": {
+  "bad_rows": 0,
+  "csv_bytes": 108787928,
+  "delimiter": ",",
+  "max_len": {
+   "ero_detuid": 32,
+   "ero_flux_type": 10,
+   "ero_mjd": 0,
+   "ero_morph": 9,
+   "ero_version": 31,
+   "opt_cat": 5,
+   "target_class": 4,
+   "xmatch_method": 7,
+   "xmatch_version": 6
+  },
+  "rows": 351188
+ },
+ "dr21_field": {
+  "bad_rows": 0,
+  "csv_bytes": 36297197,
+  "delimiter": "|",
+  "max_len": {
+   "slots_exposures": 153
+  },
+  "rows": 170249
+ },
+ "dr21_gaia_assas_sn_cepheids": {
+  "bad_rows": 0,
+  "csv_bytes": 2083494,
+  "delimiter": ",",
+  "max_len": {
+   "qfl": 3,
+   "ref": 3,
+   "source": 12,
+   "star": 23,
+   "twomass": 16,
+   "type": 7
+  },
+  "rows": 2357
+ },
+ "dr21_gaia_dr2_source": {
+  "bad_rows": 0,
+  "csv_bytes": 58012703288,
+  "delimiter": ",",
+  "max_len": {
+   "designation": 28,
+   "phot_variable_flag": 13
+  },
+  "rows": 63296879
+ },
+ "dr21_gaia_dr2_wd": {
+  "bad_rows": 0,
+  "csv_bytes": 160783439,
+  "delimiter": ",",
+  "max_len": {
+   "dr2name": 28,
+   "sdss": 19,
+   "wd": 23
+  },
+  "rows": 274503
+ },
+ "dr21_gaia_dr3_astrophysical_parameters": {
+  "bad_rows": 0,
+  "csv_bytes": 53587670198,
+  "delimiter": ",",
+  "max_len": {
+   "activityindex_espcs_input": 2,
+   "classlabel_espels": 15,
+   "classlabel_espels_flag": 2,
+   "ew_espels_halpha_flag": 1,
+   "flags_esphs": 3,
+   "flags_espucd": 2,
+   "flags_flame": 2,
+   "flags_gspspec": 41,
+   "flags_msc": 1,
+   "flags_oa": 4,
+   "libname_gspphot": 7,
+   "spectraltype_esphs": 7
+  },
+  "rows": 67105897
+ },
+ "dr21_gaia_dr3_nss_two_body_orbit": {
+  "bad_rows": 0,
+  "csv_bytes": 344309782,
+  "delimiter": "|",
+  "max_len": {
+   "corr_vec": 1284,
+   "nss_solution_type": 30
+  },
+  "rows": 385877
+ },
+ "dr21_gaia_dr3_source": {
+  "bad_rows": 0,
+  "csv_bytes": 72504145386,
+  "delimiter": ",",
+  "max_len": {
+   "designation": 28,
+   "libname_gspphot": 7,
+   "phot_variable_flag": 13
+  },
+  "rows": 67671349
+ },
+ "dr21_gaia_dr3_vari_rrlyrae": {
+  "bad_rows": 0,
+  "csv_bytes": 159493056,
+  "delimiter": "|",
+  "max_len": {
+   "best_classification": 4,
+   "fund_freq1_harmonic_ampl_bp": 121,
+   "fund_freq1_harmonic_ampl_bp_error": 135,
+   "fund_freq1_harmonic_ampl_g": 141,
+   "fund_freq1_harmonic_ampl_g_error": 147,
+   "fund_freq1_harmonic_ampl_rp": 114,
+   "fund_freq1_harmonic_ampl_rp_error": 125,
+   "fund_freq1_harmonic_ampl_rv": 70,
+   "fund_freq1_harmonic_ampl_rv_error": 72,
+   "fund_freq1_harmonic_phase_bp": 124,
+   "fund_freq1_harmonic_phase_bp_error": 122,
+   "fund_freq1_harmonic_phase_g": 129,
+   "fund_freq1_harmonic_phase_g_error": 132,
+   "fund_freq1_harmonic_phase_rp": 118,
+   "fund_freq1_harmonic_phase_rp_error": 109,
+   "fund_freq1_harmonic_phase_rv": 100,
+   "fund_freq1_harmonic_phase_rv_error": 75
+  },
+  "rows": 135910
+ },
+ "dr21_gaia_unwise_agn": {
+  "bad_rows": 0,
+  "csv_bytes": 1313323304,
+  "delimiter": ",",
+  "max_len": {
+   "unwise_objid": 16
+  },
+  "rows": 2564641
+ },
+ "dr21_galah_dr3": {
+  "bad_rows": 0,
+  "csv_bytes": 838362127,
+  "delimiter": ",",
+  "max_len": {
+   "irfm_ebv_ref": 3,
+   "ph_qual_tmass": 3,
+   "ph_qual_wise": 4,
+   "star_id": 16,
+   "survey_name": 11,
+   "wg4_field": 6,
+   "wg4_pipeline": 4
+  },
+  "rows": 461325
+ },
+ "dr21_glimpse": {
+  "bad_rows": 0,
+  "csv_bytes": 1525268840,
+  "delimiter": ",",
+  "max_len": {
+   "designation": 24
+  },
+  "rows": 3242039
+ },
+ "dr21_guvcat": {
+  "bad_rows": 0,
+  "csv_bytes": 8946434111,
+  "delimiter": ",",
+  "max_len": {
+   "corv": 1,
+   "groupgid": 239,
+   "groupgiddist": 239,
+   "groupgidtot": 239,
+   "inlargeobj": 31,
+   "mpstype": 3
+  },
+  "rows": 12979884
+ },
+ "dr21_hecate_1_1": {
+  "bad_rows": 0,
+  "csv_bytes": 89012886,
+  "delimiter": ",",
+  "max_len": {
+   "agn_hec": 1,
+   "agn_s17": 1,
+   "dmethod": 2,
+   "flag_sfr_hec": 2,
+   "id_2mass": 17,
+   "id_iras": 17,
+   "id_ned": 30,
+   "id_nedd": 29,
+   "objname": 30,
+   "rsource": 1,
+   "sdss_photid": 19,
+   "sdss_specid": 19
+  },
+  "rows": 204733
+ },
+ "dr21_hole": {
+  "bad_rows": 0,
+  "csv_bytes": 19713,
+  "delimiter": ",",
+  "max_len": {
+   "holeid": 7
+  },
+  "rows": 1094
+ },
+ "dr21_instrument": {
+  "bad_rows": 0,
+  "csv_bytes": 55,
+  "delimiter": ",",
+  "max_len": {
+   "label": 6
+  },
+  "rows": 2
+ },
+ "dr21_lamost_dr6": {
+  "bad_rows": 0,
+  "csv_bytes": 3240425113,
+  "delimiter": "|",
+  "max_len": {
+   "class": 7,
+   "designation": 19,
+   "fibertype": 5,
+   "magtype": 10,
+   "objtype": 10,
+   "obsdate": 10,
+   "planid": 20,
+   "subclass": 10,
+   "tcomment": 57,
+   "tfrom": 14,
+   "tsource": 10
+  },
+  "rows": 9771381
+ },
+ "dr21_legacy_survey_dr10": {
+  "bad_rows": 0,
+  "csv_bytes": 39298368919,
+  "delimiter": ",",
+  "max_len": {
+   "brickname": 8,
+   "ref_cat": 2,
+   "type": 3,
+   "wise_coadd_id": 8
+  },
+  "rows": 38079077
+ },
+ "dr21_legacy_survey_dr8": {
+  "bad_rows": 0,
+  "csv_bytes": 27316687362,
+  "delimiter": ",",
+  "max_len": {
+   "brickname": 8,
+   "ref_cat": 2,
+   "type": 4,
+   "wise_coadd_id": 8
+  },
+  "rows": 28059771
+ },
+ "dr21_magnitude": {
+  "bad_rows": 0,
+  "csv_bytes": 27999241928,
+  "delimiter": ",",
+  "max_len": {
+   "optical_prov": 26
+  },
+  "rows": 256972260
+ },
+ "dr21_mangatarget": {
+  "bad_rows": 0,
+  "csv_bytes": 66732192,
+  "delimiter": ",",
+  "max_len": {
+   "specobjid": 22
+  },
+  "rows": 43068
+ },
+ "dr21_mapper": {
+  "bad_rows": 0,
+  "csv_bytes": 21,
+  "delimiter": ",",
+  "max_len": {
+   "label": 3
+  },
+  "rows": 2
+ },
+ "dr21_marvels_dr11_star": {
+  "bad_rows": 0,
+  "csv_bytes": 2605666,
+  "delimiter": ",",
+  "max_len": {
+   "gsc_name": 17,
+   "hip_name": 10,
+   "hip_sptype": 12,
+   "plate": 14,
+   "rpm_log_g": 7,
+   "sp1": 2,
+   "sp2": 2,
+   "starname": 31,
+   "twomass_designation": 16,
+   "twomass_name": 25,
+   "tyc_name": 16,
+   "tycho2_designation": 12
+  },
+  "rows": 7066
+ },
+ "dr21_marvels_dr12_star": {
+  "bad_rows": 0,
+  "csv_bytes": 4064707,
+  "delimiter": ",",
+  "max_len": {
+   "gsc_name": 17,
+   "hip_name": 10,
+   "hip_sptype": 12,
+   "plate": 14,
+   "rpm_log_g": 7,
+   "sp1": 5,
+   "sp2": 5,
+   "starname": 31,
+   "twomass_designation": 16,
+   "twomass_name": 25,
+   "tyc_name": 16,
+   "tycho2_designation": 12
+  },
+  "rows": 11040
+ },
+ "dr21_milliquas_7_7": {
+  "bad_rows": 0,
+  "csv_bytes": 161738918,
+  "delimiter": ",",
+  "max_len": {
+   "b": 1,
+   "cite": 6,
+   "comment": 3,
+   "lobe1": 22,
+   "lobe2": 22,
+   "name": 25,
+   "r": 1,
+   "rname": 22,
+   "type": 4,
+   "xname": 22,
+   "zcite": 6
+  },
+  "rows": 1280948
+ },
+ "dr21_mwm_tess_ob": {
+  "bad_rows": 0,
+  "csv_bytes": 31059,
+  "delimiter": ",",
+  "max_len": {
+   "cadence": 10,
+   "instrument": 6
+  },
+  "rows": 364
+ },
+ "dr21_observatory": {
+  "bad_rows": 0,
+  "csv_bytes": 21,
+  "delimiter": ",",
+  "max_len": {
+   "label": 3
+  },
+  "rows": 2
+ },
+ "dr21_obsmode": {
+  "bad_rows": 0,
+  "csv_bytes": 650,
+  "delimiter": ",",
+  "max_len": {
+   "label": 30
+  },
+  "rows": 15
+ },
+ "dr21_opsdb_apo_camera": {
+  "bad_rows": 0,
+  "csv_bytes": 28,
+  "delimiter": ",",
+  "max_len": {
+   "label": 6
+  },
+  "rows": 3
+ },
+ "dr21_opsdb_apo_camera_frame": {
+  "bad_rows": 0,
+  "csv_bytes": 3185388,
+  "delimiter": ",",
+  "max_len": {
+   "comment": 179
+  },
+  "rows": 82123
+ },
+ "dr21_opsdb_apo_completion_status": {
+  "bad_rows": 0,
+  "csv_bytes": 40,
+  "delimiter": ",",
+  "max_len": {
+   "label": 11
+  },
+  "rows": 3
+ },
+ "dr21_opsdb_apo_configuration": {
+  "bad_rows": 0,
+  "csv_bytes": 1255924,
+  "delimiter": ",",
+  "max_len": {
+   "calibration_version": 34,
+   "comment": 0,
+   "temperature": 0
+  },
+  "rows": 25715
+ },
+ "dr21_opsdb_apo_exposure": {
+  "bad_rows": 0,
+  "csv_bytes": 10498620,
+  "delimiter": ",",
+  "max_len": {
+   "comment": 4
+  },
+  "rows": 184993
+ },
+ "dr21_opsdb_apo_exposure_flavor": {
+  "bad_rows": 0,
+  "csv_bytes": 144,
+  "delimiter": ",",
+  "max_len": {
+   "label": 10
+  },
+  "rows": 14
+ },
+ "dr21_opsdb_lco_camera": {
+  "bad_rows": 0,
+  "csv_bytes": 38,
+  "delimiter": ",",
+  "max_len": {
+   "label": 6
+  },
+  "rows": 5
+ },
+ "dr21_opsdb_lco_camera_frame": {
+  "bad_rows": 0,
+  "csv_bytes": 3230230,
+  "delimiter": ",",
+  "max_len": {
+   "comment": 1069
+  },
+  "rows": 83837
+ },
+ "dr21_opsdb_lco_completion_status": {
+  "bad_rows": 0,
+  "csv_bytes": 57,
+  "delimiter": ",",
+  "max_len": {
+   "label": 14
+  },
+  "rows": 4
+ },
+ "dr21_opsdb_lco_configuration": {
+  "bad_rows": 0,
+  "csv_bytes": 1204387,
+  "delimiter": ",",
+  "max_len": {
+   "calibration_version": 22,
+   "comment": 0,
+   "temperature": 0
+  },
+  "rows": 22853
+ },
+ "dr21_opsdb_lco_exposure": {
+  "bad_rows": 0,
+  "csv_bytes": 6380368,
+  "delimiter": ",",
+  "max_len": {
+   "comment": 0
+  },
+  "rows": 105372
+ },
+ "dr21_opsdb_lco_exposure_flavor": {
+  "bad_rows": 0,
+  "csv_bytes": 144,
+  "delimiter": ",",
+  "max_len": {
+   "label": 10
+  },
+  "rows": 14
+ },
+ "dr21_positioner_status": {
+  "bad_rows": 0,
+  "csv_bytes": 19,
+  "delimiter": ",",
+  "max_len": {
+   "label": 2
+  },
+  "rows": 2
+ },
+ "dr21_rave_dr6_gauguin_madera": {
+  "bad_rows": 0,
+  "csv_bytes": 53566485,
+  "delimiter": ",",
+  "max_len": {
+   "rave_obs_id": 21
+  },
+  "rows": 453490
+ },
+ "dr21_rave_dr6_xgaiae3": {
+  "bad_rows": 0,
+  "csv_bytes": 127114726,
+  "delimiter": ",",
+  "max_len": {
+   "dup": 5,
+   "id": 29,
+   "obsid": 21
+  },
+  "rows": 517357
+ },
+ "dr21_revised_magnitude": {
+  "bad_rows": 0,
+  "csv_bytes": 7411560451,
+  "delimiter": ",",
+  "max_len": {
+   "optical_prov": 21
+  },
+  "rows": 50320585
+ },
+ "dr21_sdss_apogeeallstarmerge_r13": {
+  "bad_rows": 0,
+  "csv_bytes": 382381922,
+  "delimiter": "|",
+  "max_len": {
+   "apogee_id": 18,
+   "apstar_ids": 675,
+   "aspcapflags": 108,
+   "designation": 18,
+   "dist_src": 9,
+   "fields": 142,
+   "mstar_src": 8,
+   "pm_src": 4,
+   "starflags": 165,
+   "startype": 3,
+   "surveys": 181,
+   "targflags": 236,
+   "telescopes": 90,
+   "visits": 1379
+  },
+  "rows": 617583
+ },
+ "dr21_sdss_dr16_qso": {
+  "bad_rows": 0,
+  "csv_bytes": 1212995899,
+  "delimiter": ",",
+  "max_len": {
+   "autoclass_dr14q": 6,
+   "autoclass_pqn": 6,
+   "chunk": 14,
+   "conf_dla": 43,
+   "fiberid_duplicate": 297,
+   "gaia_designation": 28,
+   "mjd_duplicate": 437,
+   "nhi_dla": 94,
+   "objid": 19,
+   "plate_duplicate": 364,
+   "rass2rxs_id": 21,
+   "rerun_number": 3,
+   "sdss_name": 18,
+   "source_z": 9,
+   "spectro_duplicate": 145,
+   "z_dla": 91
+  },
+  "rows": 750255
+ },
+ "dr21_sdss_dr17_apogee_allstarmerge": {
+  "bad_rows": 0,
+  "csv_bytes": 305004588,
+  "delimiter": ",",
+  "max_len": {
+   "apogee_id": 19,
+   "aspcapflags": 175,
+   "dist_src": 8,
+   "fields": 197,
+   "member": 9,
+   "nvisits_entry": 35,
+   "pm_src": 8,
+   "snr_entry": 143,
+   "starflags": 130,
+   "stars_pk": 125,
+   "targflags": 294,
+   "telescopes": 125,
+   "visits_pk": 775
+  },
+  "rows": 648515
+ },
+ "dr21_sdss_dr19p_speclite": {
+  "bad_rows": 1,
+  "csv_bytes": 1304428544,
+  "delimiter": ",",
+  "max_len": {
+   "class": 6,
+   "firstrelease": 4,
+   "objtype": 0,
+   "platequality": 8,
+   "run1d": 7,
+   "run2d": 7,
+   "sourcetype": 22,
+   "subclass": 21,
+   "targettype": 8,
+   "tfile": 24
+  },
+  "rows": 5298807
+ },
+ "dr21_sdss_id_to_catalog": {
+  "bad_rows": 0,
+  "csv_bytes": 46550182766,
+  "delimiter": ",",
+  "max_len": {
+   "allstar_dr17_synspec_rev1__apstar_id": 58,
+   "apoglimpse__designation": 26,
+   "deep_glimpse__designation": 27,
+   "glimpse_proper__designation": 26,
+   "lead": 26,
+   "marvels_dr11_star__starname": 31,
+   "tycho2__designation": 12,
+   "unwise__unwise_objid": 19
+  },
+  "rows": 281127859
+ },
+ "dr21_tic_v8": {
+  "bad_rows": 0,
+  "csv_bytes": 53265676175,
+  "delimiter": ",",
+  "max_len": {
+   "twomass_psc": 17
+  },
+  "rows": 67514173
+ },
+ "dr21_twomass_psc": {
+  "bad_rows": 0,
+  "csv_bytes": 18860460152,
+  "delimiter": ",",
+  "max_len": {
+   "designation": 17
+  },
+  "rows": 57252467
+ },
+ "dr21_unwise": {
+  "bad_rows": 0,
+  "csv_bytes": 41675916256,
+  "delimiter": ",",
+  "max_len": {
+   "coadd_id": 11,
+   "unwise_detid_w1": 21,
+   "unwise_detid_w2": 21,
+   "unwise_objid": 19
+  },
+  "rows": 78689728
+ }
+}

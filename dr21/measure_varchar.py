@@ -10,7 +10,10 @@ counts rows whose field count does not match the header.
 
 Usage:
     python measure_varchar.py mssql_tables_MMDD.sql E:\\DR21 varchar_sizes.json --release 21
-    python measure_varchar.py ... --tables dr21_too_target,dr21_tycho2   # add/redo some
+    python measure_varchar.py ... --tables dr21_too_target,dr21_tycho2   # redo some
+
+Re-running is incremental: only new CSVs, and CSVs whose size changed since they
+were measured (e.g. still downloading at the time), are read again.
 
 Output JSON (merged into an existing file, so it can be run again for late CSVs):
     {"dr21_catalog": {"csv_bytes": .., "rows": .., "bad_rows": .., "delimiter": ",",
@@ -81,6 +84,7 @@ def main():
     ap.add_argument('--release', type=int, required=True)
     ap.add_argument('--tables', help='comma-separated subset to (re)measure')
     ap.add_argument('--workers', type=int, default=12)
+    ap.add_argument('--all', action='store_true', help='re-measure even unchanged files')
     args = ap.parse_args()
 
     pg_schema = f'minidb_dr{args.release}'
@@ -93,15 +97,27 @@ def main():
     if os.path.exists(args.out_json):
         results = json.load(open(args.out_json))
 
-    jobs, missing = [], []
+    # Incremental: skip tables already measured on a file of the same size. A file
+    # still being downloaded when it was measured will have grown, so it is redone.
+    jobs, missing, current = [], [], 0
     for table, (cols, vmax) in sorted(targets.items()):
         path = os.path.join(args.csv_dir, f'{pg_schema}.{table}.csv')
-        (jobs if os.path.exists(path) else missing).append((table, path, cols, vmax))
+        if not os.path.exists(path):
+            missing.append((table,))
+        elif (not args.all and not args.tables
+              and results.get(table, {}).get('csv_bytes') == os.path.getsize(path)):
+            current += 1
+        else:
+            jobs.append((table, path, cols, vmax))
+    if current:
+        print(f'{current} tables already measured and unchanged (use --all to redo)')
     jobs.sort(key=lambda j: -os.path.getsize(j[1]))       # biggest first: shortest wall time
     total = sum(os.path.getsize(j[1]) for j in jobs)
     print(f'{len(jobs)} CSVs to measure ({total / 2**30:.0f} GB), {len(missing)} not present, '
           f'{args.workers} workers', flush=True)
 
+    if not jobs:
+        print('Nothing to measure.')
     start, done_bytes = time.time(), 0
     with ProcessPoolExecutor(args.workers) as pool:
         futs = {pool.submit(measure, *j): j for j in jobs}
@@ -111,7 +127,7 @@ def main():
             done_bytes += os.path.getsize(futs[fut][1])
             note = res.get('error') or f"{res['rows']:,} rows" + (
                 f", {res['bad_rows']:,} BAD" if res['bad_rows'] else '')
-            print(f'[{time.time() - start:6.0f}s {100 * done_bytes / total:5.1f}%] {table}: {note}',
+            print(f'[{time.time() - start:6.0f}s {100 * done_bytes / max(total, 1):5.1f}%] {table}: {note}',
                   flush=True)
             with open(args.out_json, 'w') as f:            # save as we go
                 json.dump(results, f, indent=1, sort_keys=True)
