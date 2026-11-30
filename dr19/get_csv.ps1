@@ -4,12 +4,16 @@ $baseUrl = "https://data.sdss.org/sas/dr19/data/cas-load/mtCSV/"
 # Output folder for downloaded files
 $outputFolder = "e:\dr19\csv0213"
 
-# Credentials for authentication
-$username = "sdss5"
-$password = "panoPtic-5"
-
-$securePassword = ConvertTo-SecureString -String $password -AsPlainText -Force
-$credential = New-Object System.Management.Automation.PSCredential($username, $securePassword)
+# Credentials: NEVER put the password in this file (the repo is public).
+# Unattended: set $env:SDSS_DATA_USER and $env:SDSS_DATA_PASSWORD first.
+# Otherwise you are prompted.
+if ($env:SDSS_DATA_PASSWORD) {
+    $username = if ($env:SDSS_DATA_USER) { $env:SDSS_DATA_USER } else { "sdss5" }
+    $securePassword = ConvertTo-SecureString -String $env:SDSS_DATA_PASSWORD -AsPlainText -Force
+    $credential = New-Object System.Management.Automation.PSCredential($username, $securePassword)
+} else {
+    $credential = Get-Credential -UserName "sdss5" -Message "data.sdss.org login"
+}
 
 # Ensure the output folder exists
 if (-not (Test-Path -Path $outputFolder)) {
