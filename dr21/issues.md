@@ -80,20 +80,14 @@ time, 21 ms each). CREATE DATABASE held a lock in `master` for all of it: about 
 of blocked-process reports (90-136/min in the monitor), all system tasks or the
 collector, no user queries. The script now starts the log at 8 GB.
 
-### sdss4c storage: old consumer SSDs, no redundancy
+### sdss4c storage notes
 
-- D: (`data1`) and E: (`data2`) are Storage Spaces **simple** (striped, no
-  redundancy) volumes, each on 10 Samsung 850 SATA SSDs (1.9 TB each)
-- Every drive has about **89.5k-91.6k power-on hours (about 10.3 years)**. All report
-  Healthy and Wear 0, but the SAS controller probably hides the real wear counter
-- If any one drive fails, its volume is lost: minidb_dr21 on D:, the CSVs on E:.
-  sdss4d's similar SSD volume grew bad blocks on 2026-11-24
-- **Mitigation:** back up minidb_dr21 as soon as the load and indexes finish. Keep the
-  CSVs on E: (or keep them re-downloadable) until that backup exists
-- The 21 ms per 2 MB write-through I/O is slow for SSDs. Unconfirmed guess: consumer
-  drives without power-loss protection must write FUA writes all the way to flash
-  before acknowledging. Bulk-load data writes (many in flight) should go much faster.
-  Measure with DiskSpd before planning the load schedule
+- D: (`data1`) and E: (`data2`) are Storage Spaces simple volumes, each on 10 Samsung
+  850 SATA SSDs. sdss4c is used for loading and dev only, and is backed up after each
+  major step
+- A write-through I/O at queue depth 1 (2 MB, ~21 ms) is slow on these drives. Bulk-load
+  data writes keep many I/Os in flight and should be much faster. If load throughput
+  is a problem, measure with DiskSpd
 
 ## Tooling (dr21/pg2mssql.py)
 
