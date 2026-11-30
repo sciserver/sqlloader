@@ -117,6 +117,20 @@ python pg2mssql.py H:\GitHub\casload\sql\create_minidb_dr21.sql <out> --release 
   `mssql_indexes_0112_portable.sql`), except for statements on staging tables
   that DR20 never created
 
+**Two converter bugs found and fixed. Both affected DR20 too:**
+- **`CREATE UNIQUE INDEX` was silently dropped.** The parser only matched
+  `CREATE INDEX`, so all 22 DR20 unique indexes were lost (`minidb_dr20_v2` has 0).
+  A SQL Server FK must reference a PK *or a unique index*, which explains two DR20
+  failures in `FK_FAILURES_REPORT.md` ("no primary or candidate keys" on
+  `twomass_psc`, `sdss_dr16_specobj`). DR21 has 18 unique indexes, and 4 FKs depend on them.
+  Caveat: PostgreSQL unique indexes allow many NULLs, SQL Server's allow one. If a
+  unique index fails on duplicate NULLs, that is why
+- **The `plan` → `planname` rename was missed inside parentheses.** The old rule
+  matched `' plan '` and `' plan,'` with spaces, so `(plan)` in index and FK column
+  lists stayed unrenamed. That broke 2 unique indexes and the
+  `carton → targetdb_version(plan)` FK (cf. DR20's `mssql_fk_0112_skip_plan.sql`).
+  It is now a regex that matches whole identifiers only
+
 Not yet automated: the column-level fixes in `mssql_tables_0603.sql` (varchar widths
 etc.). Next step: diff the generated DR21 tables against it.
 

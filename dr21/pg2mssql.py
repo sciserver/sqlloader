@@ -156,22 +156,19 @@ class PgToMsSqlConverter:
 
     def handle_reserved_words(self, line):
         """Handle SQL Server reserved words by adding brackets."""
+        # Whole identifiers only: not part of a longer name (target_selection_plan),
+        # not already bracketed. DR20 matched ' plan ' / ' plan,' with spaces, so
+        # '(plan)' in index and FK column lists was never renamed and those failed.
         reserved_words = {
-            ' plan ': ' planname ',
-            ' plan,': ' planname,',
-            'public.': '[public].',
-            ' public ': ' [public] ',
-            ' public,': ' [public],',
-            ' file ': ' [file] ',
-            ' file,': ' [file],',
-            ' offsets ': ' [offsets] ',
-            ' offsets,': ' [offsets],',
-            '"dec"': '[dec]',  # Fix dec column for SQL Server batch mode
+            'plan': 'planname',
+            'public': '[public]',
+            'file': '[file]',
+            'offsets': '[offsets]',
         }
 
-        result = line
+        result = line.replace('"dec"', '[dec]')  # Fix dec column for SQL Server batch mode
         for word, replacement in reserved_words.items():
-            result = result.replace(word, replacement)
+            result = re.sub(rf'(?<![\w.\["]){word}(?![\w\]"])', replacement, result)
 
         return result
 
@@ -217,8 +214,10 @@ class PgToMsSqlConverter:
                             # Some other ALTER statement, skip it
                             break
 
-                # Indexes (but skip q3c spatial indexes)
-                elif line.startswith('CREATE INDEX'):
+                # Indexes (but skip q3c spatial indexes). UNIQUE too: DR20 matched only
+                # 'CREATE INDEX', silently lost all 22 unique indexes, and so 2 FKs that
+                # reference a unique (not PK) column failed with "no primary or candidate keys".
+                elif line.startswith(('CREATE INDEX', 'CREATE UNIQUE INDEX')):
                     if 'q3c_ang2ipix' not in line:
                         self.indexes.append([line])
 
@@ -354,6 +353,7 @@ class PgToMsSqlConverter:
                 for line in idx:
                     processed = self.process_line(line)
                     processed = processed.replace('CREATE INDEX', 'CREATE NONCLUSTERED INDEX')
+                    processed = processed.replace('CREATE UNIQUE INDEX', 'CREATE UNIQUE NONCLUSTERED INDEX')
                     processed = processed.replace('USING btree', '')
                     idx_lines.append(processed)
                 f.writelines(self.finish_statement(idx_lines))
