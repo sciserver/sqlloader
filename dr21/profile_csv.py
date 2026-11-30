@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
 """
-Measure the longest value in every varchar(max) column, straight from the CSVs.
+Profile every CSV before loading: exact row count, rows with the wrong field count,
+delimiter, and the longest value in every varchar(max) column.
 
 DR20 loaded everything as varchar(max), measured MAX(LEN()) in SQL Server, shrank
 the columns, then still had to widen 22 by hand. DR21 loads directly into the final
-clustered tables, so the sizes have to be known BEFORE the load. One streaming pass
-per CSV (files in parallel) also gives exact row counts for post-load checks and
-counts rows whose field count does not match the header.
+clustered tables, so the sizes have to be known BEFORE the load
+(pg2mssql.py --csv-profile). The row counts are what bulk_loader.py checks each
+loaded table against.
 
 Usage:
-    python measure_varchar.py mssql_tables_MMDD.sql E:\\DR21 varchar_sizes.json --release 21
-    python measure_varchar.py ... --tables dr21_too_target,dr21_tycho2   # redo some
+    python profile_csv.py mssql_tables_MMDD.sql E:\\DR21 csv_profile.json --release 21
+    python profile_csv.py ... --tables dr21_too_target,dr21_tycho2   # redo some
 
 Re-running is incremental: only new CSVs, and CSVs whose size changed since they
 were measured (e.g. still downloading at the time), are read again.
@@ -32,8 +33,8 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 csv.field_size_limit(2**31 - 1)
 
 
-def varchar_max_columns(tables_sql):
-    """table -> (all column names in order, set of varchar(max) column names)."""
+def table_columns(tables_sql):
+    """table -> (all column names in order, set of varchar(max) column names), every table."""
     text = open(tables_sql, encoding='utf-8-sig').read()
     out = {}
     for m in re.finditer(r'CREATE TABLE\s+\S*?\.?(\w+)\s*\((.*?)\n\);', text, re.S):
@@ -46,8 +47,7 @@ def varchar_max_columns(tables_sql):
             cols.append(name)
             if 'varchar(max)' in line:
                 vmax.add(name)
-        if vmax:
-            out[m.group(1)] = (cols, vmax)
+        out[m.group(1)] = (cols, vmax)
     return out
 
 
@@ -88,7 +88,7 @@ def main():
     args = ap.parse_args()
 
     pg_schema = f'minidb_dr{args.release}'
-    targets = varchar_max_columns(args.tables_sql)
+    targets = table_columns(args.tables_sql)
     if args.tables:
         wanted = set(args.tables.split(','))
         targets = {t: v for t, v in targets.items() if t in wanted}
@@ -113,7 +113,7 @@ def main():
         print(f'{current} tables already measured and unchanged (use --all to redo)')
     jobs.sort(key=lambda j: -os.path.getsize(j[1]))       # biggest first: shortest wall time
     total = sum(os.path.getsize(j[1]) for j in jobs)
-    print(f'{len(jobs)} CSVs to measure ({total / 2**30:.0f} GB), {len(missing)} not present, '
+    print(f'{len(jobs)} CSVs to profile ({total / 2**30:.0f} GB), {len(missing)} not present, '
           f'{args.workers} workers', flush=True)
 
     if not jobs:

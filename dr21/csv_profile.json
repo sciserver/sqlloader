@@ -185,6 +185,20 @@
   },
   "rows": 733915
  },
+ "dr21_catalog_to_allwise": {
+  "bad_rows": 0,
+  "csv_bytes": 7679095230,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 177551870
+ },
+ "dr21_catalog_to_gaia_dr2_source": {
+  "bad_rows": 0,
+  "csv_bytes": 7719699825,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 186016856
+ },
  "dr21_catalog_to_mangatarget": {
   "bad_rows": 0,
   "csv_bytes": 1760009,
@@ -940,6 +954,13 @@
    "visits_pk": 775
   },
   "rows": 648515
+ },
+ "dr21_sdss_dr17_specobj": {
+  "bad_rows": 0,
+  "csv_bytes": 7816400844,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 5801200
  },
  "dr21_sdss_dr19p_speclite": {
   "bad_rows": 1,

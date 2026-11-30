@@ -134,8 +134,8 @@ python pg2mssql.py H:\GitHub\casload\sql\create_minidb_dr21.sql <out> --release 
 ### varchar sizing (2026-11-30)
 
 DR20's only column-level fixes (485 columns) were `varchar(max)` → `varchar(n)`. DR21
-sizes them before loading: `measure_varchar.py` reads the CSVs and saves the longest
-value per column to `dr21/varchar_sizes.json`. `pg2mssql.py --varchar-sizes` then sizes
+sizes them before loading: `profile_csv.py` reads the CSVs and saves the longest
+value per column to `dr21/csv_profile.json`. `pg2mssql.py --csv-profile` then sizes
 each column at the longest value + 25%, rounded up to a size step.
 
 - 81 CSVs, 466 GB, 25 min with 12 workers (~40 MB/s per Python process)
@@ -153,7 +153,7 @@ each column at the longest value + 25%, rounded up to a size step.
 
 The pipeline works end to end. Generated table, then clustered PK on MINIDB, then
 `BULK INSERT ... FORMAT='CSV', CODEPAGE='65001', TABLOCK`, then the unique index:
-7,167 rows in 154 ms. The row count and the longest label (42) match `varchar_sizes.json`.
+7,167 rows in 154 ms. The row count and the longest label (42) match `csv_profile.json`.
 The table is left in minidb_dr21; the full tables script drops and recreates it.
 
 **Empty strings load as NULL.** PostgreSQL CSV writes an empty string as `""` and NULL as
@@ -166,7 +166,7 @@ settings. This only matters for queries like `WHERE col = ''`. Not worked around
 - Files do not arrive in alphabetical order. A finished file gets the **server's**
   timestamp (October), so LastWriteTime does not show when it arrived; CreationTime does.
   `sdss_dr19p_speclite` keeps an 11-18 LastWriteTime, which confirms its copy never finished
-- `measure_varchar.py` re-measures any table whose CSV size has changed since it was
+- `profile_csv.py` re-measures any table whose CSV size has changed since it was
   measured, so files read mid-download are redone automatically
 
 ## Tooling port notes (dr20 -> dr21)

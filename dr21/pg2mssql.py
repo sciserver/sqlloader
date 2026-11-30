@@ -81,10 +81,10 @@ class PgToMsSqlConverter:
 
     def size_varchar_max(self, line, table):
         """Replace varchar(max) in one column line with the measured size, if known."""
-        if 'varchar(max)' not in line or not self.varchar_sizes:
+        if 'varchar(max)' not in line or not self.csv_profile:
             return line
         col = line.split()[0].strip('[]"')
-        measured = self.varchar_sizes.get(table, {}).get('max_len', {})
+        measured = self.csv_profile.get(table, {}).get('max_len', {})
         if col not in measured:
             self.unsized.append(f'{table}.{col}')
             return line
@@ -96,7 +96,7 @@ class PgToMsSqlConverter:
         return line.replace('varchar(max)', f'varchar({size})', 1)
 
     def __init__(self, pg_schema_prefix, output_schema='dbo.', table_rows=None, filegroup=None,
-                 varchar_sizes=None):
+                 csv_profile=None):
         """
         Initialize converter with schema prefixes.
 
@@ -111,7 +111,7 @@ class PgToMsSqlConverter:
         self.table_rows = table_rows
         self.enable_compression = table_rows is not None
         self.filegroup = filegroup
-        self.varchar_sizes = varchar_sizes      # from measure_varchar.py
+        self.csv_profile = csv_profile      # from profile_csv.py
         self.sized = 0
         self.unsized = []
         self.tables = []
@@ -276,9 +276,10 @@ class PgToMsSqlConverter:
                     if idx > 0:
                         processed = self.size_varchar_max(processed, bare)
                     f.write(processed)
+                f.write('GO\n')        # one batch per table: one failure doesn't stop the rest
 
         print(f"  Wrote {len(self.tables)} tables")
-        if self.varchar_sizes is not None:
+        if self.csv_profile is not None:
             print(f"  Sized {self.sized} varchar(max) columns from measurements; "
                   f"{len(self.unsized)} left as varchar(max):")
             for c in self.unsized:
@@ -438,8 +439,8 @@ Examples:
                        help='CSV directory; used to estimate row counts for PAGE compression')
     parser.add_argument('--filegroup',
                        help='Put PKs and indexes ON [this filegroup], e.g. MINIDB (default: none)')
-    parser.add_argument('--varchar-sizes',
-                       help='JSON from measure_varchar.py: size varchar(max) columns from the data')
+    parser.add_argument('--csv-profile',
+                       help='JSON from profile_csv.py: size varchar(max) columns from the data')
     parser.add_argument('--skip-tables-without-csv', action='store_true',
                        help='Leave out tables (and their PK/indexes/FKs) with no CSV in --csv-dir. '
                             'Only use once the CSV download is complete.')
@@ -493,16 +494,16 @@ Examples:
     print(f"=" * 60)
 
     # Parse and convert
-    varchar_sizes = None
-    if args.varchar_sizes:
+    csv_profile = None
+    if args.csv_profile:
         import json
-        with open(args.varchar_sizes) as f:
-            varchar_sizes = json.load(f)
-        for t, v in sorted(varchar_sizes.items()):
+        with open(args.csv_profile) as f:
+            csv_profile = json.load(f)
+        for t, v in sorted(csv_profile.items()):
             if 'error' in v or v.get('bad_rows'):
                 print(f"WARNING: {t}: {v.get('error') or str(v['bad_rows']) + ' rows with wrong field count'}")
     converter = PgToMsSqlConverter(pg_schema_prefix, output_schema, table_rows, args.filegroup,
-                                   varchar_sizes)
+                                   csv_profile)
     converter.parse_file(args.input_file)
     if args.skip_tables_without_csv:
         converter.keep_only(csv_rows)
