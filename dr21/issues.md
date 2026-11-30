@@ -59,6 +59,42 @@ FIELDTERMINATOR has to match:
 if SQL Server's BULK INSERT rejects that (it may need `+00:00`), fall back to varchar
 or preprocess the file.
 
+## Database: minidb_dr21 on D:\sql_db
+
+Created 2026-11-30 by `dr21/create_minidb_dr21.sql`. It uses the minidb_dr20_v2 layout:
+a 4-file MINIDB filegroup (default), 4 x 420 GB = 1,680 GB pre-sized, a 160 GB log,
+SIMPLE recovery. The data goes on D: because E: is down to 1.4 TB free.
+
+Sizing: DR20 used 1,360 GB for 790 GB of CSV (1.72x). DR21's CSVs are about 970 GB.
+
+**Load once, not twice.** DR20 loaded the CSVs into heaps on E: (`minidb_dr20`, 808 GB,
+still on disk), then copied them with INSERT..SELECT into `minidb_dr20_v2` on D:. DR21
+loads straight from the CSVs into clustered, PAGE-compressed tables in minidb_dr21:
+tables, then PKs, then BULK INSERT, then NCIs, then FKs.
+
+### Create took 34 min and blocked master (log zero-fill)
+
+The create used a 160 GB initial log. Instant file initialization covers data files
+only, so SQL Server zero-filled the whole log at ~100 MB/s (2 MB writes, one at a
+time, 21 ms each). CREATE DATABASE held a lock in `master` for all of it: about 30 min
+of blocked-process reports (90-136/min in the monitor), all system tasks or the
+collector, no user queries. The script now starts the log at 8 GB.
+
+### sdss4c storage: old consumer SSDs, no redundancy
+
+- D: (`data1`) and E: (`data2`) are Storage Spaces **simple** (striped, no
+  redundancy) volumes, each on 10 Samsung 850 SATA SSDs (1.9 TB each)
+- Every drive has about **89.5k-91.6k power-on hours (about 10.3 years)**. All report
+  Healthy and Wear 0, but the SAS controller probably hides the real wear counter
+- If any one drive fails, its volume is lost: minidb_dr21 on D:, the CSVs on E:.
+  sdss4d's similar SSD volume grew bad blocks on 2026-11-24
+- **Mitigation:** back up minidb_dr21 as soon as the load and indexes finish. Keep the
+  CSVs on E: (or keep them re-downloadable) until that backup exists
+- The 21 ms per 2 MB write-through I/O is slow for SSDs. Unconfirmed guess: consumer
+  drives without power-loss protection must write FUA writes all the way to flash
+  before acknowledging. Bulk-load data writes (many in flight) should go much faster.
+  Measure with DiskSpd before planning the load schedule
+
 ## Tooling (dr21/pg2mssql.py)
 
 `dr21/pg2mssql.py` is release-agnostic. It does every hand edit made in DR20:
