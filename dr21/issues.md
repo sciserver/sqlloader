@@ -16,17 +16,19 @@ read `dr20/issues.md` for the DR20 failure history before loading.
   contains staging tables with no CSV (`*_part1/_part2`, `*_initial`, `carton_csv`,
   `sdss_id_to_catalog_full`, ...)
 
-## Download status (checked 2026-11-30 12:55)
+## Download status: COMPLETE (checked 2026-12-01)
 
-- **Download still in progress**: 145 files / 876 GB present. `sdss_id_flat.csv` was
-  growing ~7.7 MB/s. The download runs alphabetically, so the 27 DR20 tables after
-  `sdss_id_flat` (`sdss_id_stacked` .. `zari18pms`) are **not yet downloaded**.
-  They are NOT dropped tables. Re-diff against DR20 when the download finishes.
-- New in DR21 so far: `catalog_to_too_target`
+- **174 CSVs, 969.9 GB.** No file grew over a 20 s check, and all 174 pass the tail
+  check (last row ends in a newline and has the header's field count)
+- `sdss_dr19p_speclite` was re-downloaded (1.40 GB, 34/34 fields on the last row).
+  Issue 1 is resolved
+- Tables = DR20's 171 + `too_target`, `too_metadata`, `catalog_to_too_target`.
+  Nothing from DR20 was dropped. Every CSV has a DDL table, and
+  `--skip-tables-without-csv` leaves exactly 174
 
 ## Known Issues
 
-### 1. Truncated CSV: `sdss_dr19p_speclite` (needs re-download)
+### 1. Truncated CSV: `sdss_dr19p_speclite` (RESOLVED 2026-12-01: re-downloaded)
 
 | File | Size | Header cols | Last line cols | Trailing newline | mtime |
 |---|---|---|---|---|---|
@@ -51,13 +53,24 @@ FIELDTERMINATOR has to match:
   requested fix seems to have been made upstream
 - `gaia_dr3_vari_rrlyrae`: **newly pipe** in DR21
 
-### 3. `timestamp with time zone` columns (new in DR21), CSVs not yet checked
+### 3. The ToO CSVs use PostgreSQL text formats (fixed by preprocessing)
 
 `too_metadata.last_modified_date` (`timestamp with time zone`) and `too_target.added_date`
 (`timestamp(0) with time zone`) become `datetimeoffset` / `datetimeoffset(0)`. DR20 had none.
-**TODO when the ToO CSVs arrive:** check the offset format. PostgreSQL writes `+00`;
-if SQL Server's BULK INSERT rejects that (it may need `+00:00`), fall back to varchar
-or preprocess the file.
+
+The 3 new ToO tables were exported differently from all the others:
+
+| Problem | CSV value | SQL Server needs | Tables |
+|---|---|---|---|
+| boolean as `t`/`f` | `t` | `1` (`CAST('t' AS bit)` fails) | `too_metadata` (4 cols), `catalog_to_too_target.best` |
+| offset hours only | `2024-12-14 16:13:48-07` | `...-07:00` (fails to cast without `:00`) | `too_target`, `too_metadata` |
+
+Every other table's booleans are `1`/`0` (checked: the first 2,000 rows of every bit
+and datetimeoffset column in all 174 CSVs). Fix: `dr21/fix_csv_types.py` writes
+corrected copies to `E:\DR21\fixed\`; the originals are untouched. Column types come
+from the generated tables file. 219,496 + 219,496 + 976,784 rows were rewritten, and
+the script stops on any bit value that isn't t/f/0/1/empty. Load these 3 from `fixed\`.
+(Worth asking upstream to export these like the other tables next release.)
 
 ## Database: minidb_dr21 on D:\sql_db
 
