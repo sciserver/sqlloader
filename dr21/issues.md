@@ -72,6 +72,20 @@ from the generated tables file. 219,496 + 219,496 + 976,784 rows were rewritten,
 the script stops on any bit value that isn't t/f/0/1/empty. Load these 3 from `fixed\`.
 (Worth asking upstream to export these like the other tables next release.)
 
+### 4. `target.htmid / cx / cy / cz` are empty in the CSV (as in DR20)
+
+`target` (187.5M rows) has the columns but the export leaves them empty, so they load
+as NULL. The 5 other tables with these columns (`sdss_dr16_specobj`, `sdss_dr17_specobj`,
+`supercosmos`: htmid + cx/cy/cz; `mangadapall`, `mangadrpall`: htmid) arrive fully
+populated from the source.
+
+Fix: `dr21/fix_target_htm.sql`, after the load and before the NCIs and FKs. It rebuilds the
+table with `htmid = fHtmEq(ra, dec)` and the unit vector (`cos dec cos ra`, `cos dec sin ra`,
+`sin dec`). Both were checked against `minidb_dr20_v2.dr20_target`: htmid exact, cx/cy/cz
+equal at real precision. DR20 typed cx/cy/cz as `real` (minidb_dr20_v2 and
+BestDR20.mos_target); DR21 keeps the source's `float`. It calls fHtmEq in minidb_dr20_v2,
+since HTM CLR is not installed in minidb_dr21.
+
 ## Database: minidb_dr21 on D:\sql_db
 
 Created 2026-11-30 by `dr21/create_minidb_dr21.sql`. It uses the minidb_dr20_v2 layout:
