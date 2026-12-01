@@ -1383,22 +1383,22 @@
   "rows": 5801200
  },
  "dr21_sdss_dr19p_speclite": {
-  "bad_rows": 1,
-  "csv_bytes": 1304428544,
+  "bad_rows": 0,
+  "csv_bytes": 1503111771,
   "delimiter": ",",
   "max_len": {
    "class": 6,
    "firstrelease": 4,
-   "objtype": 0,
+   "objtype": 16,
    "platequality": 8,
    "run1d": 7,
    "run2d": 7,
-   "sourcetype": 22,
+   "sourcetype": 25,
    "subclass": 21,
    "targettype": 8,
    "tfile": 24
   },
-  "rows": 5298807
+  "rows": 6103248
  },
  "dr21_sdss_id_flat": {
   "bad_rows": 0,
@@ -1409,10 +1409,10 @@
  },
  "dr21_sdss_id_stacked": {
   "bad_rows": 0,
-  "csv_bytes": 9204531200,
+  "csv_bytes": 10364560243,
   "delimiter": ",",
   "max_len": {},
-  "rows": 114994167
+  "rows": 127590134
  },
  "dr21_sdss_id_to_catalog": {
   "bad_rows": 0,
@@ -1430,12 +1430,167 @@
   },
   "rows": 281127859
  },
+ "dr21_sdssv_boss_conflist": {
+  "bad_rows": 0,
+  "csv_bytes": 277517,
+  "delimiter": ",",
+  "max_len": {
+   "chunk": 17,
+   "mapname": 11,
+   "mjdlist": 41,
+   "platequality": 4,
+   "programname": 12,
+   "public": 0,
+   "qualcomments": 0,
+   "run1d": 6,
+   "run2d": 6,
+   "status1d": 7,
+   "status2d": 4,
+   "statuscombine": 7,
+   "survey": 7,
+   "tailist": 68
+  },
+  "rows": 393
+ },
+ "dr21_sdssv_boss_spall": {
+  "bad_rows": 0,
+  "csv_bytes": 207202197,
+  "delimiter": ",",
+  "max_len": {
+   "chunk": 17,
+   "class": 6,
+   "class_noqso": 6,
+   "elodie_filename": 16,
+   "elodie_object": 9,
+   "elodie_sptype": 12,
+   "firstcarton": 48,
+   "healpix_dir": 68,
+   "mjd_list": 41,
+   "objtype": 16,
+   "platequality": 4,
+   "programname": 12,
+   "run1d": 6,
+   "run2d": 6,
+   "subclass": 21,
+   "subclass_noqso": 21,
+   "survey": 7,
+   "tai_list": 68,
+   "tfile": 24
+  },
+  "rows": 195500
+ },
+ "dr21_sdssv_plateholes": {
+  "bad_rows": 0,
+  "csv_bytes": 204919964,
+  "delimiter": ",",
+  "max_len": {
+   "firstcarton": 48,
+   "holetype": 13,
+   "mangaid": 0,
+   "origfile": 0,
+   "rerun": 0,
+   "sourcetype": 4,
+   "sp_param_source": 2,
+   "targetids": 2,
+   "targettype": 8,
+   "tmass_id": 24,
+   "yanny_filename": 129
+  },
+  "rows": 312384
+ },
+ "dr21_sdssv_plateholes_meta": {
+  "bad_rows": 0,
+  "csv_bytes": 748440,
+  "delimiter": ",",
+  "max_len": {
+   "bossmagtype": 9,
+   "defaultsurveymode": 7,
+   "gfibertype": 7,
+   "guidetype": 4,
+   "instruments": 25,
+   "minstandardinblockboss_shared": 1,
+   "minstdinblockboss_shared": 1,
+   "platedesign_version": 9,
+   "platedesignskies": 11,
+   "platedesignstandards": 11,
+   "platedesignversion": 2,
+   "plateinput1": 94,
+   "plateinput10": 92,
+   "plateinput11": 92,
+   "plateinput12": 91,
+   "plateinput13": 90,
+   "plateinput14": 96,
+   "plateinput15": 96,
+   "plateinput16": 96,
+   "plateinput17": 95,
+   "plateinput18": 95,
+   "plateinput19": 95,
+   "plateinput2": 87,
+   "plateinput20": 87,
+   "plateinput21": 81,
+   "plateinput22": 76,
+   "plateinput23": 54,
+   "plateinput24": 65,
+   "plateinput3": 84,
+   "plateinput4": 87,
+   "plateinput5": 90,
+   "plateinput6": 87,
+   "plateinput7": 84,
+   "plateinput8": 92,
+   "plateinput9": 92,
+   "platerun": 17,
+   "platetype": 11,
+   "plugmapstyle": 21,
+   "pointing_name": 11,
+   "priority": 62,
+   "programname": 16,
+   "skyinput13": 73,
+   "skyinput14": 73,
+   "skyinput15": 73,
+   "skyinput16": 75,
+   "skyinput17": 75,
+   "skyinput18": 75,
+   "skyinput19": 75,
+   "skyinput20": 75,
+   "skyinput21": 73,
+   "skyinput22": 52,
+   "skyinput23": 63,
+   "skyinput6": 65,
+   "skyinput8": 55,
+   "skytype": 4,
+   "standardtype": 4,
+   "targettypes": 20,
+   "yanny_filename": 129
+  },
+  "rows": 374
+ },
+ "dr21_skies_v1": {
+  "bad_rows": 0,
+  "csv_bytes": 3408522078,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 23876823
+ },
+ "dr21_skies_v2": {
+  "bad_rows": 0,
+  "csv_bytes": 4235936867,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 25197586
+ },
  "dr21_skymapper_dr2": {
   "bad_rows": 0,
   "csv_bytes": 17448520479,
   "delimiter": ",",
   "max_len": {},
   "rows": 36980235
+ },
+ "dr21_skymapper_gaia": {
+  "bad_rows": 0,
+  "csv_bytes": 172578062,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 3394328
  },
  "dr21_supercosmos": {
   "bad_rows": 0,
@@ -1451,6 +1606,63 @@
   "max_len": {},
   "rows": 187504928
  },
+ "dr21_targetdb_version": {
+  "bad_rows": 0,
+  "csv_bytes": 2130,
+  "delimiter": ",",
+  "max_len": {
+   "planname": 22,
+   "tag": 44
+  },
+  "rows": 92
+ },
+ "dr21_targeting_generation": {
+  "bad_rows": 0,
+  "csv_bytes": 242,
+  "delimiter": ",",
+  "max_len": {
+   "first_release": 4,
+   "label": 21
+  },
+  "rows": 13
+ },
+ "dr21_targeting_generation_to_carton": {
+  "bad_rows": 0,
+  "csv_bytes": 43390,
+  "delimiter": ",",
+  "max_len": {
+   "rs_stage": 6
+  },
+  "rows": 2317
+ },
+ "dr21_targeting_generation_to_version": {
+  "bad_rows": 0,
+  "csv_bytes": 166,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 16
+ },
+ "dr21_tess_toi": {
+  "bad_rows": 0,
+  "csv_bytes": 6306159,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 221810
+ },
+ "dr21_tess_toi_v05": {
+  "bad_rows": 0,
+  "csv_bytes": 29530942,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 280178
+ },
+ "dr21_tess_toi_v1": {
+  "bad_rows": 0,
+  "csv_bytes": 44969039,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 426117
+ },
  "dr21_tic_v8": {
   "bad_rows": 0,
   "csv_bytes": 53265676175,
@@ -1460,6 +1672,26 @@
   },
   "rows": 67514173
  },
+ "dr21_too_metadata": {
+  "bad_rows": 0,
+  "csv_bytes": 23728930,
+  "delimiter": ",",
+  "max_len": {
+   "optical_prov": 3,
+   "sky_brightness_mode": 6
+  },
+  "rows": 219496
+ },
+ "dr21_too_target": {
+  "bad_rows": 0,
+  "csv_bytes": 16582171,
+  "delimiter": ",",
+  "max_len": {
+   "fiber_type": 6,
+   "program": 3
+  },
+  "rows": 219496
+ },
  "dr21_twomass_psc": {
   "bad_rows": 0,
   "csv_bytes": 18860460152,
@@ -1468,6 +1700,16 @@
    "designation": 17
   },
   "rows": 57252467
+ },
+ "dr21_tycho2": {
+  "bad_rows": 0,
+  "csv_bytes": 522774037,
+  "delimiter": ",",
+  "max_len": {
+   "designation": 12,
+   "designation2": 12
+  },
+  "rows": 2542997
  },
  "dr21_unwise": {
   "bad_rows": 0,
@@ -1480,5 +1722,88 @@
    "unwise_objid": 19
   },
   "rows": 78689728
+ },
+ "dr21_uvotssc1": {
+  "bad_rows": 0,
+  "csv_bytes": 598861417,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 2172907
+ },
+ "dr21_visual_binary_gaia_dr3": {
+  "bad_rows": 0,
+  "csv_bytes": 3866190494,
+  "delimiter": ",",
+  "max_len": {
+   "binary_type": 4
+  },
+  "rows": 1771331
+ },
+ "dr21_wd_gaia_dr3": {
+  "bad_rows": 0,
+  "csv_bytes": 339524899,
+  "delimiter": ",",
+  "max_len": {
+   "edr3name": 29,
+   "sdss12": 19,
+   "wdjname": 23
+  },
+  "rows": 319313
+ },
+ "dr21_xmm_om_suss_4_1": {
+  "bad_rows": 0,
+  "csv_bytes": 473170907,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 954823
+ },
+ "dr21_xmm_om_suss_5_0": {
+  "bad_rows": 0,
+  "csv_bytes": 599929442,
+  "delimiter": ",",
+  "max_len": {
+   "b_quality_flag_st": 12,
+   "b_sky_image": 3,
+   "dec_dms": 14,
+   "iauname": 22,
+   "obsid": 10,
+   "ra_hms": 13,
+   "u_quality_flag_st": 12,
+   "u_sky_image": 3,
+   "uvm2_quality_flag_st": 12,
+   "uvm2_sky_image": 3,
+   "uvw1_quality_flag_st": 12,
+   "uvw1_sky_image": 3,
+   "uvw2_quality_flag_st": 12,
+   "uvw2_sky_image": 3,
+   "v_quality_flag_st": 12,
+   "v_sky_image": 3
+  },
+  "rows": 1034482
+ },
+ "dr21_xpfeh_gaia_dr3": {
+  "bad_rows": 0,
+  "csv_bytes": 1385388307,
+  "delimiter": ",",
+  "max_len": {
+   "in_training_sample": 5
+  },
+  "rows": 30621994
+ },
+ "dr21_yso_clustering": {
+  "bad_rows": 0,
+  "csv_bytes": 205563972,
+  "delimiter": ",",
+  "max_len": {
+   "twomass": 17
+  },
+  "rows": 815063
+ },
+ "dr21_zari18pms": {
+  "bad_rows": 0,
+  "csv_bytes": 7297433,
+  "delimiter": ",",
+  "max_len": {},
+  "rows": 43597
  }
 }

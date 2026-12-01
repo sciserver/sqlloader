@@ -102,6 +102,20 @@ collector, no user queries. The script now starts the log at 8 GB.
   data writes keep many I/Os in flight and should be much faster. If load throughput
   is a problem, measure with DiskSpd
 
+## Final schema: `dr21/mssql_*_1201.sql` (2026-12-01)
+
+Generated with the full CSV profile (174 tables, **4,985,654,455 rows**, 0 bad rows):
+
+```
+python pg2mssql.py H:\GitHub\casload\sql\create_minidb_dr21.sql . --release 21 ^
+    --csv-dir E:\DR21 --filegroup MINIDB --csv-profile csv_profile.json --skip-tables-without-csv
+```
+
+- 174 tables; all 493 `varchar(max)` columns sized from the data, none left as max
+- 171 PKs (74 PAGE-compressed), 884 indexes, 104 FKs, 3 expression indexes set aside
+- **3 tables have no PK in the source DDL** and load as heaps: `catalog_from_sdss_dr19p_speclite`,
+  `catalog_to_too_target`, `opsdb_apo_exposure` (same as DR20 for the two older ones)
+
 ## Tooling (dr21/pg2mssql.py)
 
 `dr21/pg2mssql.py` is release-agnostic. It does every hand edit made in DR20:
