@@ -90,6 +90,12 @@ instead of an inline cos/sin formula, which differed in the last bit for ~7% of 
 tested. DR20 typed cx/cy/cz as `real` (minidb_dr20_v2 and BestDR20.mos_target); DR21
 keeps the source's `float`.
 
+**Done 2026-12-01.** HTM library deployed in minidb_dr21 (self-test passed). Rebuild: 187,504,928
+rows in 49 min, at DOP 14 while the 8 big BULK INSERTs were running. Every row has ra/dec, and
+every row got an htmid. Against `minidb_dr20_v2.dr20_target` on 2M rows with the same target_pk
+and ra/dec: htmid 0 differences, cx/cy/cz within 3e-8 (DR20's real precision). Swapped in;
+`dr21_target_pkey` is PAGE on MINIDB.
+
 ## Database: minidb_dr21 on D:\sql_db
 
 Created 2026-11-30 by `dr21/create_minidb_dr21.sql`. It uses the minidb_dr20_v2 layout:
