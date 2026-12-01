@@ -2,12 +2,14 @@
 --
 -- Run AFTER dr21_target has loaded and BEFORE its NCIs and FKs are created.
 --
--- htmid = fHtmEq(ra, dec): matches the values stored in minidb_dr20_v2.dr20_target exactly.
--- cx/cy/cz = unit vector (cos dec cos ra, cos dec sin ra, sin dec): matches DR20 to its
--- real precision. DR20 stored cx/cy/cz as real; DR21 keeps the source type (float).
+-- PREREQUISITE: the Spherical/HTM CLR library deployed in minidb_dr21:
+--     C:\sqlLoader\htm\deploy.bat localhost minidb_dr21
 --
--- The HTM CLR functions are not installed in minidb_dr21, so this calls the copy in
--- minidb_dr20_v2 (CLR scalar functions work across databases).
+-- htmid    = dbo.fHtmEq(ra, dec): matches minidb_dr20_v2.dr20_target exactly.
+-- cx/cy/cz = dbo.fHtmEqToXyz(ra, dec). The library is used, not the inline
+-- cos/sin formula: on 1M DR20 rows that formula differed from the library in the
+-- last bit (<= 2.2e-16) for ~7% of rows. ~1.3 s per 1M rows.
+-- DR20 stored cx/cy/cz as real; DR21 keeps the source type (float).
 --
 -- Rebuild, not UPDATE: on a PAGE-compressed table, every row growing from NULLs to
 -- 32 bytes would split pages and log every row. INSERT ... WITH (TABLOCK) into an
@@ -16,6 +18,8 @@
 USE minidb_dr21;
 GO
 SET NOCOUNT ON;
+IF OBJECT_ID('dbo.fHtmEq') IS NULL OR OBJECT_ID('dbo.fHtmEqToXyz') IS NULL
+    RAISERROR('HTM library not deployed in minidb_dr21 (run htm\deploy.bat first)', 20, 1) WITH LOG;
 GO
 
 DROP TABLE IF EXISTS dbo.dr21_target_htm;
@@ -41,14 +45,15 @@ GO
 DECLARE @t0 datetime2 = SYSDATETIME();
 INSERT INTO dbo.dr21_target_htm WITH (TABLOCK)
        (target_pk, ra, [dec], pmra, pmdec, epoch, parallax, catalogid, htmid, cx, cy, cz)
-SELECT target_pk, ra, [dec], pmra, pmdec, epoch, parallax, catalogid,
-       CASE WHEN ra IS NOT NULL AND [dec] IS NOT NULL
-            THEN minidb_dr20_v2.dbo.fHtmEq(ra, [dec]) END,
-       COS(RADIANS([dec])) * COS(RADIANS(ra)),
-       COS(RADIANS([dec])) * SIN(RADIANS(ra)),
-       SIN(RADIANS([dec]))
-FROM dbo.dr21_target
-ORDER BY target_pk;
+SELECT t.target_pk, t.ra, t.[dec], t.pmra, t.pmdec, t.epoch, t.parallax, t.catalogid,
+       CASE WHEN p.ok = 1 THEN dbo.fHtmEq(t.ra, t.[dec]) END,
+       CASE WHEN p.ok = 1 THEN v.x END,
+       CASE WHEN p.ok = 1 THEN v.y END,
+       CASE WHEN p.ok = 1 THEN v.z END
+FROM dbo.dr21_target t
+CROSS APPLY (SELECT CASE WHEN t.ra IS NOT NULL AND t.[dec] IS NOT NULL THEN 1 ELSE 0 END) p(ok)
+CROSS APPLY dbo.fHtmEqToXyz(ISNULL(t.ra, 0), ISNULL(t.[dec], 0)) v   -- never pass NULL to the CLR
+ORDER BY t.target_pk;
 PRINT CONCAT('inserted ', @@ROWCOUNT, ' rows in ', DATEDIFF(second, @t0, SYSDATETIME()), ' s');
 GO
 

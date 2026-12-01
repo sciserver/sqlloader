@@ -80,11 +80,15 @@ as NULL. The 5 other tables with these columns (`sdss_dr16_specobj`, `sdss_dr17_
 populated from the source.
 
 Fix: `dr21/fix_target_htm.sql`, after the load and before the NCIs and FKs. It rebuilds the
-table with `htmid = fHtmEq(ra, dec)` and the unit vector (`cos dec cos ra`, `cos dec sin ra`,
-`sin dec`). Both were checked against `minidb_dr20_v2.dr20_target`: htmid exact, cx/cy/cz
-equal at real precision. DR20 typed cx/cy/cz as `real` (minidb_dr20_v2 and
-BestDR20.mos_target); DR21 keeps the source's `float`. It calls fHtmEq in minidb_dr20_v2,
-since HTM CLR is not installed in minidb_dr21.
+table with `htmid = dbo.fHtmEq(ra, dec)` and `cx/cy/cz` from `dbo.fHtmEqToXyz(ra, dec)`.
+It needs the Spherical/HTM CLR library in minidb_dr21 first:
+`C:\sqlLoader\htm\deploy.bat localhost minidb_dr21`. The DLLs are embedded as hex in
+`spSphericalDeploy.sql`. The repo and `C:\sqlLoader` copies differ only in line endings,
+and both carry the same assembly build as minidb_dr20_v2. (BestDR20 has a different build.)
+htmid matches `minidb_dr20_v2.dr20_target` exactly. The library is used for cx/cy/cz
+instead of an inline cos/sin formula, which differed in the last bit for ~7% of 1M rows
+tested. DR20 typed cx/cy/cz as `real` (minidb_dr20_v2 and BestDR20.mos_target); DR21
+keeps the source's `float`.
 
 ## Database: minidb_dr21 on D:\sql_db
 
