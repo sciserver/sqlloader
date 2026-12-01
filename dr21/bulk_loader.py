@@ -116,7 +116,10 @@ class Loader:
             if wanted and table not in wanted:
                 continue
             path = os.path.join(self.args.csv_dir, name)
-            size = os.path.getsize(path)
+            size = os.path.getsize(path)     # of the ORIGINAL: that is what the profile measured
+            fixed = os.path.join(self.args.csv_dir, 'fixed', name)
+            if os.path.exists(fixed):        # corrected copy from fix_csv_types.py (same rows)
+                path = fixed
             prev = self.state.get(table, {})
             if prev.get('status') == 'OK' and prev.get('csv_bytes') == size and not self.args.truncate:
                 skipped.append(f"{table}: already loaded {prev['rows']:,} rows on {prev['finished']}")
@@ -162,7 +165,8 @@ class Loader:
                 if not self.args.truncate:
                     raise Refused(f'target already has {existing:,} rows (use --truncate to reload)')
                 cur.execute(f'TRUNCATE TABLE dbo.{table}')
-            self.log(f'START {table} ({size / 2**30:.2f} GB, delim {delim!r})')
+            self.log(f'START {table} ({size / 2**30:.2f} GB, delim {delim!r})'
+                     + (' from fixed\\' if os.sep + 'fixed' + os.sep in path else ''))
             cur.execute(sql)
             cur.execute(f'SELECT COUNT_BIG(*) FROM dbo.{table} WITH (NOLOCK)')
             rows = cur.fetchone()[0]
