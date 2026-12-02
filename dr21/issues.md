@@ -215,6 +215,27 @@ Check against DR20 at (180, -0.5), 5': same nearest target (335986333, same htmi
 109 rows vs 107 (DR21 has new targets); distances agree to ~1e-8' (DR20 cx/cy/cz
 were `real`). 135 ms.
 
+## Expression indexes (2026-12-02): `expression_indexes.sql`
+
+The 3 PostgreSQL expression indexes (`mssql_indexes_manual_1201.sql`) as a computed
+column + index on it, with DR20's column names. NCIs PAGE (DR20's were uncompressed).
+
+| Table | Column | How | Time |
+|---|---|---|---|
+| allwise (62M) | `w1mpro_w2mpro` (numeric) | **not persisted**: numeric is precise, so it can be indexed without rewriting the 50 GB table | 58 s |
+| guvcat (13M) | `fuv_mag_nuv_mag` (real) | PERSISTED (real/float are imprecise: must persist to index) | 8 min |
+| gaia_dr2_source (63M) | `parallax_parallax_error` (float) | PERSISTED (23 min) + `ALTER TABLE REBUILD` (4 min) to repack the split pages; 28.7 GB after | 28 min |
+
+Check: `parallax_parallax_error = parallax - parallax_error` on all 63.3M rows.
+
+## webuser (2026-12-02): `webuser.sql`
+
+Existing server login `webuser`: db_datareader + EXECUTE, SHOWPLAN, VIEW DEFINITION
+database-wide, as in BestDR20 (minidb_dr20_v2 had only db_datareader). Tested with
+`EXECUTE AS USER`: tables, `mos_target`, the cone-search TVFs and scalar functions
+(`fHtmEq`, `fDistanceEq`) all work; CREATE TABLE is denied. db_datareader alone covers
+TVFs (SELECT) but not scalar functions (EXECUTE).
+
 ## Tooling (dr21/pg2mssql.py)
 
 `dr21/pg2mssql.py` is release-agnostic. It does every hand edit made in DR20:
