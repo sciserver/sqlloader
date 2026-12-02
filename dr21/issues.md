@@ -140,6 +140,37 @@ python pg2mssql.py H:\GitHub\casload\sql\create_minidb_dr21.sql . --release 21 ^
 - **3 tables have no PK in the source DDL** and load as heaps: `catalog_from_sdss_dr19p_speclite`,
   `catalog_to_too_target`, `opsdb_apo_exposure` (same as DR20 for the two older ones)
 
+## Full load (2026-12-01): 174 tables, 4,985,654,455 rows, 0 failures
+
+`bulk_loader.py --parallel 8`, smallest first, 11:16 → 20:41 (9 h 25 m); the three ToO
+tables were loaded earlier from `fixed\`. Every table's row count matches `csv_profile.json`.
+
+- Each BULK INSERT is **CPU-bound on one core** (CPU time ≈ elapsed, no waits): 4–9 MB/s
+  per table, parsing CSV and PAGE-compressing. Disk was not the limit
+- Smallest-first put the five largest tables at the end. allwise (95 GB) alone took 6 h,
+  the longest single table (catwise 4.2 h, gaia_dr3_astrophysical_parameters 3.2 h).
+  **Next release: largest first and `--parallel 16`** should roughly halve the wall time
+- tempdb stayed small: the big CSVs appear to be in key order, so no large sorts
+- Data after load (clustered + heaps): **501 GB** for 970 GB of CSV (0.52x)
+- A table under BULK INSERT ... TABLOCK blocks even `sys.dm_db_partition_stats` for it.
+  Use `SET LOCK_TIMEOUT` in status queries, or read the DMVs (`sys.dm_exec_requests`)
+
+### Secondary indexes: PAGE compression on 1M+ row tables (new in DR21)
+
+DR20 left every NCI uncompressed (983 in minidb_dr20_v2, 204 `mos_` NCIs in BestDR20).
+Measured on DR21 by building each test index both ways:
+
+| Index | Key | NONE | PAGE | Saved |
+|---|---|---|---|---|
+| twomass_psc.jdate | double | 999 MB | 535 MB | 47% |
+| twomass_psc.ph_qual | char(3) | 721 MB | 464 MB | 36% |
+| twomass_psc.designation | varchar | 1,671 MB | 1,375 MB | 18% |
+| gaia_dr2_source.parallax | double | 1,349 MB | 1,260 MB | 7% |
+
+`pg2mssql.py` now compresses NCIs with the same 1M-row rule as the PKs: 453 of 884.
+`run_ddl.py` builds them per statement, largest table first, resumable, and
+`--only-loaded` lets it start on finished tables while the last loads run.
+
 ## Tooling (dr21/pg2mssql.py)
 
 `dr21/pg2mssql.py` is release-agnostic. It does every hand edit made in DR20:
