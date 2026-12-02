@@ -202,6 +202,19 @@ anything; converting them to varchar is optional.
 **For DR22:** pg2mssql.py should do this widening itself (read the FK file, compare the
 two columns' types, widen the narrower one in the tables file).
 
+## mos_target view + cone-search functions (2026-12-02)
+
+`mos_target_functions.sql`: as in minidb_dr20_v2 (made there 2026-02-11, not in the repo
+until now), a view `mos_target` = `SELECT * FROM dr21_target`, and
+`fGetNearby/NearestMosTarget Eq/XYZ`, with the function text copied unchanged.
+They need an index on `htmid`, which the PostgreSQL schema doesn't have: added
+`dr21_target_htmid_idx (htmid) INCLUDE (cx, cy, cz)`, PAGE (2 min; DR20's had a
+different name, `idx_target_htmid`, and was uncompressed, 6.2 GB).
+
+Check against DR20 at (180, -0.5), 5': same nearest target (335986333, same htmid);
+109 rows vs 107 (DR21 has new targets); distances agree to ~1e-8' (DR20 cx/cy/cz
+were `real`). 135 ms.
+
 ## Tooling (dr21/pg2mssql.py)
 
 `dr21/pg2mssql.py` is release-agnostic. It does every hand edit made in DR20:
