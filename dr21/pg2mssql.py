@@ -347,6 +347,10 @@ class PgToMsSqlConverter:
         filename = os.path.join(output_dir, f'mssql_indexes_{date_suffix}.sql')
         print(f"\nWriting {filename}...")
 
+        # NCIs use the same 1M-row PAGE rule as the clustered PKs. DR20 left every NCI
+        # uncompressed. Measured on DR21 (2026-12-01): 7-47% smaller, 23% over 4 test
+        # indexes; low-cardinality and repetitive keys gain most, noisy floats least.
+        n_compressed = 0
         with open(filename, 'w', encoding='utf-8') as f:
             for idx in self.indexes:
                 f.write('\n\n')
@@ -357,9 +361,13 @@ class PgToMsSqlConverter:
                     processed = processed.replace('CREATE UNIQUE INDEX', 'CREATE UNIQUE NONCLUSTERED INDEX')
                     processed = processed.replace('USING btree', '')
                     idx_lines.append(processed)
-                f.writelines(self.finish_statement(idx_lines))
+                m = re.search(r'\bON\s+(?:\w+\.)?(\w+)', ''.join(idx_lines))
+                compress = (self.enable_compression and m is not None and
+                            self.table_rows.get(m.group(1), 0) >= COMPRESSION_ROW_THRESHOLD)
+                n_compressed += compress
+                f.writelines(self.finish_statement(idx_lines, compress))
 
-        print(f"  Wrote {len(self.indexes)} indexes")
+        print(f"  Wrote {len(self.indexes)} indexes ({n_compressed} with PAGE compression)")
         return filename
 
     def write_manual_indexes(self, output_dir, date_suffix):

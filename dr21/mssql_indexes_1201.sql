@@ -8,79 +8,98 @@ CREATE NONCLUSTERED INDEX dr21_allstar_dr17_synspec_rev1_aspcap_id_idx ON dbo.dr
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_allwise_designation_idx ON dbo.dr21_allwise  (designation) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_allwise_designation_idx ON dbo.dr21_allwise  (designation)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_allwise_ph_qual_idx ON dbo.dr21_allwise  (ph_qual) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_allwise_ph_qual_idx ON dbo.dr21_allwise  (ph_qual)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_allwise_w1mpro_idx ON dbo.dr21_allwise  (w1mpro) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_allwise_w1mpro_idx ON dbo.dr21_allwise  (w1mpro)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_allwise_w1sigmpro_idx ON dbo.dr21_allwise  (w1sigmpro) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_allwise_w1sigmpro_idx ON dbo.dr21_allwise  (w1sigmpro)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_allwise_w2mpro_idx ON dbo.dr21_allwise  (w2mpro) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_allwise_w2mpro_idx ON dbo.dr21_allwise  (w2mpro)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_allwise_w2sigmpro_idx ON dbo.dr21_allwise  (w2sigmpro) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_allwise_w2sigmpro_idx ON dbo.dr21_allwise  (w2sigmpro)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_allwise_w3mpro_idx ON dbo.dr21_allwise  (w3mpro) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_allwise_w3mpro_idx ON dbo.dr21_allwise  (w3mpro)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_allwise_w3sigmpro_idx ON dbo.dr21_allwise  (w3sigmpro) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_allwise_w3sigmpro_idx ON dbo.dr21_allwise  (w3sigmpro)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_assignment_carton_to_target_pk_idx ON dbo.dr21_assignment  (carton_to_target_pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_assignment_carton_to_target_pk_idx ON dbo.dr21_assignment  (carton_to_target_pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_assignment_design_id_idx ON dbo.dr21_assignment  (design_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_assignment_design_id_idx ON dbo.dr21_assignment  (design_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_assignment_hole_pk_idx ON dbo.dr21_assignment  (hole_pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_assignment_hole_pk_idx ON dbo.dr21_assignment  (hole_pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_assignment_instrument_pk_idx ON dbo.dr21_assignment  (instrument_pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_assignment_instrument_pk_idx ON dbo.dr21_assignment  (instrument_pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_flag_idx ON dbo.dr21_bailer_jones_edr3  (flag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_flag_idx ON dbo.dr21_bailer_jones_edr3  (flag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_r_hi_geo_idx ON dbo.dr21_bailer_jones_edr3  (r_hi_geo) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_r_hi_geo_idx ON dbo.dr21_bailer_jones_edr3  (r_hi_geo)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_r_hi_photogeo_idx ON dbo.dr21_bailer_jones_edr3  (r_hi_photogeo) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_r_hi_photogeo_idx ON dbo.dr21_bailer_jones_edr3  (r_hi_photogeo)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_r_lo_geo_idx ON dbo.dr21_bailer_jones_edr3  (r_lo_geo) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_r_lo_geo_idx ON dbo.dr21_bailer_jones_edr3  (r_lo_geo)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_r_lo_photogeo_idx ON dbo.dr21_bailer_jones_edr3  (r_lo_photogeo) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_r_lo_photogeo_idx ON dbo.dr21_bailer_jones_edr3  (r_lo_photogeo)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_r_med_geo_idx ON dbo.dr21_bailer_jones_edr3  (r_med_geo) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_r_med_geo_idx ON dbo.dr21_bailer_jones_edr3  (r_med_geo)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_r_med_photogeo_idx ON dbo.dr21_bailer_jones_edr3  (r_med_photogeo) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_bailer_jones_edr3_r_med_photogeo_idx ON dbo.dr21_bailer_jones_edr3  (r_med_photogeo)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -520,19 +539,23 @@ CREATE UNIQUE NONCLUSTERED INDEX dr21_cadence_label_idx ON dbo.dr21_cadence  (la
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_carton_to_target_cadence_pk_idx ON dbo.dr21_carton_to_target  (cadence_pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_carton_to_target_cadence_pk_idx ON dbo.dr21_carton_to_target  (cadence_pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_carton_to_target_carton_pk_idx ON dbo.dr21_carton_to_target  (carton_pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_carton_to_target_carton_pk_idx ON dbo.dr21_carton_to_target  (carton_pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_carton_to_target_instrument_pk_idx ON dbo.dr21_carton_to_target  (instrument_pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_carton_to_target_instrument_pk_idx ON dbo.dr21_carton_to_target  (instrument_pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_carton_to_target_target_pk_idx ON dbo.dr21_carton_to_target  (target_pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_carton_to_target_target_pk_idx ON dbo.dr21_carton_to_target  (target_pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -540,19 +563,23 @@ CREATE NONCLUSTERED INDEX dr21_cataclysmic_variables_source_id_idx ON dbo.dr21_c
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_from_sdss_dr19p_speclite_best_idx ON dbo.dr21_catalog_from_sdss_dr19p_speclite  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_from_sdss_dr19p_speclite_best_idx ON dbo.dr21_catalog_from_sdss_dr19p_speclite  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_from_sdss_dr19p_speclite_catalogid_idx ON dbo.dr21_catalog_from_sdss_dr19p_speclite  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_from_sdss_dr19p_speclite_catalogid_idx ON dbo.dr21_catalog_from_sdss_dr19p_speclite  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_from_sdss_dr19p_speclite_target_id_idx ON dbo.dr21_catalog_from_sdss_dr19p_speclite  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_from_sdss_dr19p_speclite_target_id_idx ON dbo.dr21_catalog_from_sdss_dr19p_speclite  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_from_sdss_dr19p_speclite_version_id_idx ON dbo.dr21_catalog_from_sdss_dr19p_speclite  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_from_sdss_dr19p_speclite_version_id_idx ON dbo.dr21_catalog_from_sdss_dr19p_speclite  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -568,19 +595,23 @@ CREATE NONCLUSTERED INDEX dr21_catalog_to_allstar_dr17_synspec_rev1_version_id_i
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_allwise_best_idx ON dbo.dr21_catalog_to_allwise  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_allwise_best_idx ON dbo.dr21_catalog_to_allwise  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_allwise_catalogid_idx ON dbo.dr21_catalog_to_allwise  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_allwise_catalogid_idx ON dbo.dr21_catalog_to_allwise  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_allwise_target_id_idx ON dbo.dr21_catalog_to_allwise  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_allwise_target_id_idx ON dbo.dr21_catalog_to_allwise  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_allwise_version_id_idx ON dbo.dr21_catalog_to_allwise  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_allwise_version_id_idx ON dbo.dr21_catalog_to_allwise  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -652,115 +683,143 @@ CREATE NONCLUSTERED INDEX dr21_catalog_to_bhm_rm_v0_version_id_idx ON dbo.dr21_c
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_catwise2020_best_idx ON dbo.dr21_catalog_to_catwise2020  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_catwise2020_best_idx ON dbo.dr21_catalog_to_catwise2020  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_catwise2020_catalogid_idx ON dbo.dr21_catalog_to_catwise2020  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_catwise2020_catalogid_idx ON dbo.dr21_catalog_to_catwise2020  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_catwise2020_target_id_idx ON dbo.dr21_catalog_to_catwise2020  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_catwise2020_target_id_idx ON dbo.dr21_catalog_to_catwise2020  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_catwise2020_version_id_idx ON dbo.dr21_catalog_to_catwise2020  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_catwise2020_version_id_idx ON dbo.dr21_catalog_to_catwise2020  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr2_source_best_idx ON dbo.dr21_catalog_to_gaia_dr2_source  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr2_source_best_idx ON dbo.dr21_catalog_to_gaia_dr2_source  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr2_source_catalogid_idx ON dbo.dr21_catalog_to_gaia_dr2_source  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr2_source_catalogid_idx ON dbo.dr21_catalog_to_gaia_dr2_source  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr2_source_target_id_idx ON dbo.dr21_catalog_to_gaia_dr2_source  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr2_source_target_id_idx ON dbo.dr21_catalog_to_gaia_dr2_source  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr2_source_version_id_idx ON dbo.dr21_catalog_to_gaia_dr2_source  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr2_source_version_id_idx ON dbo.dr21_catalog_to_gaia_dr2_source  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr3_source_best_idx ON dbo.dr21_catalog_to_gaia_dr3_source  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr3_source_best_idx ON dbo.dr21_catalog_to_gaia_dr3_source  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr3_source_catalogid_idx ON dbo.dr21_catalog_to_gaia_dr3_source  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr3_source_catalogid_idx ON dbo.dr21_catalog_to_gaia_dr3_source  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr3_source_target_id_idx ON dbo.dr21_catalog_to_gaia_dr3_source  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr3_source_target_id_idx ON dbo.dr21_catalog_to_gaia_dr3_source  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr3_source_version_id_idx ON dbo.dr21_catalog_to_gaia_dr3_source  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_gaia_dr3_source_version_id_idx ON dbo.dr21_catalog_to_gaia_dr3_source  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_glimpse_best_idx ON dbo.dr21_catalog_to_glimpse  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_glimpse_best_idx ON dbo.dr21_catalog_to_glimpse  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_glimpse_catalogid_idx ON dbo.dr21_catalog_to_glimpse  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_glimpse_catalogid_idx ON dbo.dr21_catalog_to_glimpse  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_glimpse_target_id_idx ON dbo.dr21_catalog_to_glimpse  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_glimpse_target_id_idx ON dbo.dr21_catalog_to_glimpse  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_glimpse_version_id_idx ON dbo.dr21_catalog_to_glimpse  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_glimpse_version_id_idx ON dbo.dr21_catalog_to_glimpse  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_guvcat_best_idx ON dbo.dr21_catalog_to_guvcat  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_guvcat_best_idx ON dbo.dr21_catalog_to_guvcat  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_guvcat_catalogid_idx ON dbo.dr21_catalog_to_guvcat  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_guvcat_catalogid_idx ON dbo.dr21_catalog_to_guvcat  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_guvcat_target_id_idx ON dbo.dr21_catalog_to_guvcat  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_guvcat_target_id_idx ON dbo.dr21_catalog_to_guvcat  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_guvcat_version_id_idx ON dbo.dr21_catalog_to_guvcat  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_guvcat_version_id_idx ON dbo.dr21_catalog_to_guvcat  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr10_best_idx ON dbo.dr21_catalog_to_legacy_survey_dr10  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr10_best_idx ON dbo.dr21_catalog_to_legacy_survey_dr10  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr10_catalogid_idx ON dbo.dr21_catalog_to_legacy_survey_dr10  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr10_catalogid_idx ON dbo.dr21_catalog_to_legacy_survey_dr10  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr10_target_id_idx ON dbo.dr21_catalog_to_legacy_survey_dr10  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr10_target_id_idx ON dbo.dr21_catalog_to_legacy_survey_dr10  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr10_version_id_idx ON dbo.dr21_catalog_to_legacy_survey_dr10  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr10_version_id_idx ON dbo.dr21_catalog_to_legacy_survey_dr10  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr8_best_idx ON dbo.dr21_catalog_to_legacy_survey_dr8  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr8_best_idx ON dbo.dr21_catalog_to_legacy_survey_dr8  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr8_catalogid_idx ON dbo.dr21_catalog_to_legacy_survey_dr8  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr8_catalogid_idx ON dbo.dr21_catalog_to_legacy_survey_dr8  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr8_target_id_idx ON dbo.dr21_catalog_to_legacy_survey_dr8  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr8_target_id_idx ON dbo.dr21_catalog_to_legacy_survey_dr8  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr8_version_id_idx ON dbo.dr21_catalog_to_legacy_survey_dr8  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_legacy_survey_dr8_version_id_idx ON dbo.dr21_catalog_to_legacy_survey_dr8  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -812,159 +871,198 @@ CREATE NONCLUSTERED INDEX dr21_catalog_to_mastar_goodstars_version_id_idx ON dbo
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_milliquas_7_7_best_idx ON dbo.dr21_catalog_to_milliquas_7_7  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_milliquas_7_7_best_idx ON dbo.dr21_catalog_to_milliquas_7_7  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_milliquas_7_7_catalogid_idx ON dbo.dr21_catalog_to_milliquas_7_7  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_milliquas_7_7_catalogid_idx ON dbo.dr21_catalog_to_milliquas_7_7  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_milliquas_7_7_target_id_idx ON dbo.dr21_catalog_to_milliquas_7_7  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_milliquas_7_7_target_id_idx ON dbo.dr21_catalog_to_milliquas_7_7  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_milliquas_7_7_version_id_idx ON dbo.dr21_catalog_to_milliquas_7_7  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_milliquas_7_7_version_id_idx ON dbo.dr21_catalog_to_milliquas_7_7  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_panstarrs1_best_idx ON dbo.dr21_catalog_to_panstarrs1  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_panstarrs1_best_idx ON dbo.dr21_catalog_to_panstarrs1  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_panstarrs1_catalogid_idx ON dbo.dr21_catalog_to_panstarrs1  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_panstarrs1_catalogid_idx ON dbo.dr21_catalog_to_panstarrs1  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_panstarrs1_target_id_idx ON dbo.dr21_catalog_to_panstarrs1  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_panstarrs1_target_id_idx ON dbo.dr21_catalog_to_panstarrs1  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_panstarrs1_version_id_idx ON dbo.dr21_catalog_to_panstarrs1  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_panstarrs1_version_id_idx ON dbo.dr21_catalog_to_panstarrs1  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr13_photoobj_primary_best_idx ON dbo.dr21_catalog_to_sdss_dr13_photoobj_primary  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr13_photoobj_primary_best_idx ON dbo.dr21_catalog_to_sdss_dr13_photoobj_primary  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr13_photoobj_primary_catalogid_idx ON dbo.dr21_catalog_to_sdss_dr13_photoobj_primary  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr13_photoobj_primary_catalogid_idx ON dbo.dr21_catalog_to_sdss_dr13_photoobj_primary  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr13_photoobj_primary_target_id_idx ON dbo.dr21_catalog_to_sdss_dr13_photoobj_primary  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr13_photoobj_primary_target_id_idx ON dbo.dr21_catalog_to_sdss_dr13_photoobj_primary  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr13_photoobj_primary_version_id_idx ON dbo.dr21_catalog_to_sdss_dr13_photoobj_primary  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr13_photoobj_primary_version_id_idx ON dbo.dr21_catalog_to_sdss_dr13_photoobj_primary  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr16_specobj_best_idx ON dbo.dr21_catalog_to_sdss_dr16_specobj  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr16_specobj_best_idx ON dbo.dr21_catalog_to_sdss_dr16_specobj  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr16_specobj_catalogid_idx ON dbo.dr21_catalog_to_sdss_dr16_specobj  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr16_specobj_catalogid_idx ON dbo.dr21_catalog_to_sdss_dr16_specobj  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr16_specobj_target_id_idx ON dbo.dr21_catalog_to_sdss_dr16_specobj  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr16_specobj_target_id_idx ON dbo.dr21_catalog_to_sdss_dr16_specobj  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr16_specobj_version_id_idx ON dbo.dr21_catalog_to_sdss_dr16_specobj  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr16_specobj_version_id_idx ON dbo.dr21_catalog_to_sdss_dr16_specobj  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr17_specobj_catalogid_idx ON dbo.dr21_catalog_to_sdss_dr17_specobj  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr17_specobj_catalogid_idx ON dbo.dr21_catalog_to_sdss_dr17_specobj  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr17_specobj_target_id_idx ON dbo.dr21_catalog_to_sdss_dr17_specobj  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr17_specobj_target_id_idx ON dbo.dr21_catalog_to_sdss_dr17_specobj  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr17_specobj_version_id_idx ON dbo.dr21_catalog_to_sdss_dr17_specobj  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_sdss_dr17_specobj_version_id_idx ON dbo.dr21_catalog_to_sdss_dr17_specobj  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v1_best_idx ON dbo.dr21_catalog_to_skies_v1  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v1_best_idx ON dbo.dr21_catalog_to_skies_v1  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v1_catalogid_idx ON dbo.dr21_catalog_to_skies_v1  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v1_catalogid_idx ON dbo.dr21_catalog_to_skies_v1  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v1_target_id_idx ON dbo.dr21_catalog_to_skies_v1  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v1_target_id_idx ON dbo.dr21_catalog_to_skies_v1  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v1_version_id_idx ON dbo.dr21_catalog_to_skies_v1  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v1_version_id_idx ON dbo.dr21_catalog_to_skies_v1  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v2_best_idx ON dbo.dr21_catalog_to_skies_v2  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v2_best_idx ON dbo.dr21_catalog_to_skies_v2  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v2_catalogid_idx ON dbo.dr21_catalog_to_skies_v2  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v2_catalogid_idx ON dbo.dr21_catalog_to_skies_v2  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v2_target_id_idx ON dbo.dr21_catalog_to_skies_v2  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v2_target_id_idx ON dbo.dr21_catalog_to_skies_v2  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v2_version_id_idx ON dbo.dr21_catalog_to_skies_v2  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_skies_v2_version_id_idx ON dbo.dr21_catalog_to_skies_v2  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_skymapper_dr2_best_idx ON dbo.dr21_catalog_to_skymapper_dr2  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_skymapper_dr2_best_idx ON dbo.dr21_catalog_to_skymapper_dr2  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_skymapper_dr2_catalogid_idx ON dbo.dr21_catalog_to_skymapper_dr2  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_skymapper_dr2_catalogid_idx ON dbo.dr21_catalog_to_skymapper_dr2  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_skymapper_dr2_target_id_idx ON dbo.dr21_catalog_to_skymapper_dr2  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_skymapper_dr2_target_id_idx ON dbo.dr21_catalog_to_skymapper_dr2  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_skymapper_dr2_version_id_idx ON dbo.dr21_catalog_to_skymapper_dr2  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_skymapper_dr2_version_id_idx ON dbo.dr21_catalog_to_skymapper_dr2  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_supercosmos_best_idx ON dbo.dr21_catalog_to_supercosmos  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_supercosmos_best_idx ON dbo.dr21_catalog_to_supercosmos  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_supercosmos_catalogid_idx ON dbo.dr21_catalog_to_supercosmos  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_supercosmos_catalogid_idx ON dbo.dr21_catalog_to_supercosmos  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_supercosmos_target_id_idx ON dbo.dr21_catalog_to_supercosmos  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_supercosmos_target_id_idx ON dbo.dr21_catalog_to_supercosmos  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_supercosmos_version_id_idx ON dbo.dr21_catalog_to_supercosmos  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_supercosmos_version_id_idx ON dbo.dr21_catalog_to_supercosmos  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_tic_v8_best_idx ON dbo.dr21_catalog_to_tic_v8  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_tic_v8_best_idx ON dbo.dr21_catalog_to_tic_v8  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_tic_v8_catalogid_idx ON dbo.dr21_catalog_to_tic_v8  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_tic_v8_catalogid_idx ON dbo.dr21_catalog_to_tic_v8  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_tic_v8_target_id_idx ON dbo.dr21_catalog_to_tic_v8  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_tic_v8_target_id_idx ON dbo.dr21_catalog_to_tic_v8  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_tic_v8_version_id_idx ON dbo.dr21_catalog_to_tic_v8  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_tic_v8_version_id_idx ON dbo.dr21_catalog_to_tic_v8  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -984,103 +1082,128 @@ CREATE NONCLUSTERED INDEX dr21_catalog_to_too_target_version_id_idx ON dbo.dr21_
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_twomass_psc_best_idx ON dbo.dr21_catalog_to_twomass_psc  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_twomass_psc_best_idx ON dbo.dr21_catalog_to_twomass_psc  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_twomass_psc_catalogid_idx ON dbo.dr21_catalog_to_twomass_psc  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_twomass_psc_catalogid_idx ON dbo.dr21_catalog_to_twomass_psc  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_twomass_psc_target_id_idx ON dbo.dr21_catalog_to_twomass_psc  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_twomass_psc_target_id_idx ON dbo.dr21_catalog_to_twomass_psc  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_twomass_psc_version_id_idx ON dbo.dr21_catalog_to_twomass_psc  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_twomass_psc_version_id_idx ON dbo.dr21_catalog_to_twomass_psc  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_tycho2_best_idx ON dbo.dr21_catalog_to_tycho2  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_tycho2_best_idx ON dbo.dr21_catalog_to_tycho2  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_tycho2_catalogid_idx ON dbo.dr21_catalog_to_tycho2  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_tycho2_catalogid_idx ON dbo.dr21_catalog_to_tycho2  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_tycho2_target_id_idx ON dbo.dr21_catalog_to_tycho2  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_tycho2_target_id_idx ON dbo.dr21_catalog_to_tycho2  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_tycho2_version_id_idx ON dbo.dr21_catalog_to_tycho2  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_tycho2_version_id_idx ON dbo.dr21_catalog_to_tycho2  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_unwise_best_idx ON dbo.dr21_catalog_to_unwise  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_unwise_best_idx ON dbo.dr21_catalog_to_unwise  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_unwise_catalogid_idx ON dbo.dr21_catalog_to_unwise  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_unwise_catalogid_idx ON dbo.dr21_catalog_to_unwise  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_unwise_target_id_idx ON dbo.dr21_catalog_to_unwise  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_unwise_target_id_idx ON dbo.dr21_catalog_to_unwise  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_unwise_version_id_idx ON dbo.dr21_catalog_to_unwise  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_unwise_version_id_idx ON dbo.dr21_catalog_to_unwise  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_uvotssc1_best_idx ON dbo.dr21_catalog_to_uvotssc1  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_uvotssc1_best_idx ON dbo.dr21_catalog_to_uvotssc1  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_uvotssc1_catalogid_idx ON dbo.dr21_catalog_to_uvotssc1  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_uvotssc1_catalogid_idx ON dbo.dr21_catalog_to_uvotssc1  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_uvotssc1_target_id_idx ON dbo.dr21_catalog_to_uvotssc1  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_uvotssc1_target_id_idx ON dbo.dr21_catalog_to_uvotssc1  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_uvotssc1_version_id_idx ON dbo.dr21_catalog_to_uvotssc1  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_uvotssc1_version_id_idx ON dbo.dr21_catalog_to_uvotssc1  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_4_1_best_idx ON dbo.dr21_catalog_to_xmm_om_suss_4_1  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_4_1_best_idx ON dbo.dr21_catalog_to_xmm_om_suss_4_1  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_4_1_catalogid_idx ON dbo.dr21_catalog_to_xmm_om_suss_4_1  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_4_1_catalogid_idx ON dbo.dr21_catalog_to_xmm_om_suss_4_1  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_4_1_target_id_idx ON dbo.dr21_catalog_to_xmm_om_suss_4_1  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_4_1_target_id_idx ON dbo.dr21_catalog_to_xmm_om_suss_4_1  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_4_1_version_id_idx ON dbo.dr21_catalog_to_xmm_om_suss_4_1  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_4_1_version_id_idx ON dbo.dr21_catalog_to_xmm_om_suss_4_1  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_5_0_best_idx ON dbo.dr21_catalog_to_xmm_om_suss_5_0  (best) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_5_0_best_idx ON dbo.dr21_catalog_to_xmm_om_suss_5_0  (best)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_5_0_catalogid_idx ON dbo.dr21_catalog_to_xmm_om_suss_5_0  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_5_0_catalogid_idx ON dbo.dr21_catalog_to_xmm_om_suss_5_0  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_5_0_target_id_idx ON dbo.dr21_catalog_to_xmm_om_suss_5_0  (target_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_5_0_target_id_idx ON dbo.dr21_catalog_to_xmm_om_suss_5_0  (target_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_5_0_version_id_idx ON dbo.dr21_catalog_to_xmm_om_suss_5_0  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_to_xmm_om_suss_5_0_version_id_idx ON dbo.dr21_catalog_to_xmm_om_suss_5_0  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catalog_version_id_idx ON dbo.dr21_catalog  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catalog_version_id_idx ON dbo.dr21_catalog  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -1088,23 +1211,28 @@ CREATE UNIQUE NONCLUSTERED INDEX dr21_catalogdb_version_plan_idx ON dbo.dr21_cat
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catwise2020_source_name_idx ON dbo.dr21_catwise2020  (source_name) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catwise2020_source_name_idx ON dbo.dr21_catwise2020  (source_name)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catwise2020_w1mpro_idx ON dbo.dr21_catwise2020  (w1mpro) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catwise2020_w1mpro_idx ON dbo.dr21_catwise2020  (w1mpro)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catwise2020_w1sigmpro_idx ON dbo.dr21_catwise2020  (w1sigmpro) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catwise2020_w1sigmpro_idx ON dbo.dr21_catwise2020  (w1sigmpro)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catwise2020_w2mpro_idx ON dbo.dr21_catwise2020  (w2mpro) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catwise2020_w2mpro_idx ON dbo.dr21_catwise2020  (w2mpro)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_catwise2020_w2sigmpro_idx ON dbo.dr21_catwise2020  (w2sigmpro) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_catwise2020_w2sigmpro_idx ON dbo.dr21_catwise2020  (w2sigmpro)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -1112,55 +1240,68 @@ CREATE NONCLUSTERED INDEX dr21_design_assignment_hash_idx ON dbo.dr21_design  (a
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_design_to_field_design_id_idx ON dbo.dr21_design_to_field  (design_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_design_to_field_design_id_idx ON dbo.dr21_design_to_field  (design_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_design_to_field_field_pk_idx ON dbo.dr21_design_to_field  (field_pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_design_to_field_field_pk_idx ON dbo.dr21_design_to_field  (field_pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_ebosstarget_v5_eboss_target1_idx ON dbo.dr21_ebosstarget_v5  (eboss_target1) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_ebosstarget_v5_eboss_target1_idx ON dbo.dr21_ebosstarget_v5  (eboss_target1)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_ebosstarget_v5_objc_type_idx ON dbo.dr21_ebosstarget_v5  (objc_type) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_ebosstarget_v5_objc_type_idx ON dbo.dr21_ebosstarget_v5  (objc_type)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_ebosstarget_v5_objid_targeting_idx ON dbo.dr21_ebosstarget_v5  (objid_targeting) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_ebosstarget_v5_objid_targeting_idx ON dbo.dr21_ebosstarget_v5  (objid_targeting)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_ebosstarget_v5_resolve_status_idx ON dbo.dr21_ebosstarget_v5  (resolve_status) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_ebosstarget_v5_resolve_status_idx ON dbo.dr21_ebosstarget_v5  (resolve_status)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_catwise2020_id_idx ON dbo.dr21_erosita_superset_agn  (catwise2020_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_catwise2020_id_idx ON dbo.dr21_erosita_superset_agn  (catwise2020_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_ero_det_like_idx ON dbo.dr21_erosita_superset_agn  (ero_det_like) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_ero_det_like_idx ON dbo.dr21_erosita_superset_agn  (ero_det_like)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_ero_detuid_idx ON dbo.dr21_erosita_superset_agn  (ero_detuid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_ero_detuid_idx ON dbo.dr21_erosita_superset_agn  (ero_detuid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_ero_flux_idx ON dbo.dr21_erosita_superset_agn  (ero_flux) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_ero_flux_idx ON dbo.dr21_erosita_superset_agn  (ero_flux)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_ero_version_idx ON dbo.dr21_erosita_superset_agn  (ero_version) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_ero_version_idx ON dbo.dr21_erosita_superset_agn  (ero_version)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_gaia_dr2_id_idx ON dbo.dr21_erosita_superset_agn  (gaia_dr2_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_gaia_dr2_id_idx ON dbo.dr21_erosita_superset_agn  (gaia_dr2_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_ls_id_idx ON dbo.dr21_erosita_superset_agn  (ls_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_agn_ls_id_idx ON dbo.dr21_erosita_superset_agn  (ls_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -1248,51 +1389,63 @@ CREATE NONCLUSTERED INDEX dr21_erosita_superset_stars_ls_id_idx ON dbo.dr21_eros
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ero_det_like_idx ON dbo.dr21_erosita_superset_v1_agn  (ero_det_like) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ero_det_like_idx ON dbo.dr21_erosita_superset_v1_agn  (ero_det_like)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ero_detuid_idx ON dbo.dr21_erosita_superset_v1_agn  (ero_detuid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ero_detuid_idx ON dbo.dr21_erosita_superset_v1_agn  (ero_detuid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ero_flags_idx ON dbo.dr21_erosita_superset_v1_agn  (ero_flags) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ero_flags_idx ON dbo.dr21_erosita_superset_v1_agn  (ero_flags)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ero_flux_idx ON dbo.dr21_erosita_superset_v1_agn  (ero_flux) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ero_flux_idx ON dbo.dr21_erosita_superset_v1_agn  (ero_flux)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ero_morph_idx ON dbo.dr21_erosita_superset_v1_agn  (ero_morph) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ero_morph_idx ON dbo.dr21_erosita_superset_v1_agn  (ero_morph)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ero_version_idx ON dbo.dr21_erosita_superset_v1_agn  (ero_version) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ero_version_idx ON dbo.dr21_erosita_superset_v1_agn  (ero_version)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_gaia_dr3_source_id_idx ON dbo.dr21_erosita_superset_v1_agn  (gaia_dr3_source_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_gaia_dr3_source_id_idx ON dbo.dr21_erosita_superset_v1_agn  (gaia_dr3_source_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ls_id_idx ON dbo.dr21_erosita_superset_v1_agn  (ls_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_ls_id_idx ON dbo.dr21_erosita_superset_v1_agn  (ls_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_opt_cat_idx ON dbo.dr21_erosita_superset_v1_agn  (opt_cat) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_opt_cat_idx ON dbo.dr21_erosita_superset_v1_agn  (opt_cat)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_xmatch_flags_idx ON dbo.dr21_erosita_superset_v1_agn  (xmatch_flags) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_xmatch_flags_idx ON dbo.dr21_erosita_superset_v1_agn  (xmatch_flags)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_xmatch_metric_idx ON dbo.dr21_erosita_superset_v1_agn  (xmatch_metric) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_xmatch_metric_idx ON dbo.dr21_erosita_superset_v1_agn  (xmatch_metric)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_xmatch_version_idx ON dbo.dr21_erosita_superset_v1_agn  (xmatch_version) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_erosita_superset_v1_agn_xmatch_version_idx ON dbo.dr21_erosita_superset_v1_agn  (xmatch_version)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -1440,35 +1593,43 @@ CREATE NONCLUSTERED INDEX dr21_gaia_assas_sn_cepheids_source_idx ON dbo.dr21_gai
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr2_ruwe_ruwe_idx ON dbo.dr21_gaia_dr2_ruwe  (ruwe) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr2_ruwe_ruwe_idx ON dbo.dr21_gaia_dr2_ruwe  (ruwe)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_astrometric_chi2_al_idx ON dbo.dr21_gaia_dr2_source  (astrometric_chi2_al) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_astrometric_chi2_al_idx ON dbo.dr21_gaia_dr2_source  (astrometric_chi2_al)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_astrometric_excess_noise_idx ON dbo.dr21_gaia_dr2_source  (astrometric_excess_noise) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_astrometric_excess_noise_idx ON dbo.dr21_gaia_dr2_source  (astrometric_excess_noise)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_bp_rp_idx ON dbo.dr21_gaia_dr2_source  (bp_rp) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_bp_rp_idx ON dbo.dr21_gaia_dr2_source  (bp_rp)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_parallax_idx ON dbo.dr21_gaia_dr2_source  (parallax) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_parallax_idx ON dbo.dr21_gaia_dr2_source  (parallax)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_phot_bp_mean_flux_over_error_idx ON dbo.dr21_gaia_dr2_source  (phot_bp_mean_flux_over_error) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_phot_bp_mean_flux_over_error_idx ON dbo.dr21_gaia_dr2_source  (phot_bp_mean_flux_over_error)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_phot_bp_mean_mag_idx ON dbo.dr21_gaia_dr2_source  (phot_bp_mean_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_phot_bp_mean_mag_idx ON dbo.dr21_gaia_dr2_source  (phot_bp_mean_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_phot_rp_mean_mag_idx ON dbo.dr21_gaia_dr2_source  (phot_rp_mean_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr2_source_phot_rp_mean_mag_idx ON dbo.dr21_gaia_dr2_source  (phot_rp_mean_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -1480,39 +1641,48 @@ CREATE NONCLUSTERED INDEX dr21_gaia_dr2_wd_pwd_idx ON dbo.dr21_gaia_dr2_wd  (pwd
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_paramet_vsini_esphs_uncertainty_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (vsini_esphs_uncertainty) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_paramet_vsini_esphs_uncertainty_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (vsini_esphs_uncertainty)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_paramete_logg_esphs_uncertainty_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (logg_esphs_uncertainty) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_paramete_logg_esphs_uncertainty_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (logg_esphs_uncertainty)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_paramete_teff_esphs_uncertainty_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (teff_esphs_uncertainty) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_paramete_teff_esphs_uncertainty_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (teff_esphs_uncertainty)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_parameters_logg_esphs_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (logg_esphs) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_parameters_logg_esphs_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (logg_esphs)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_parameters_logg_gspphot_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (logg_gspphot) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_parameters_logg_gspphot_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (logg_gspphot)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_parameters_mh_gspphot_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (mh_gspphot) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_parameters_mh_gspphot_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (mh_gspphot)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_parameters_teff_esphs_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (teff_esphs) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_parameters_teff_esphs_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (teff_esphs)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_parameters_teff_gspphot_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (teff_gspphot) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_parameters_teff_gspphot_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (teff_gspphot)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_parameters_vsini_esphs_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (vsini_esphs) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_astrophysical_parameters_vsini_esphs_idx ON dbo.dr21_gaia_dr3_astrophysical_parameters  (vsini_esphs)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -1524,99 +1694,123 @@ CREATE NONCLUSTERED INDEX dr21_gaia_dr3_nss_two_body_orbit_source_id_idx ON dbo.
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_astrometric_chi2_al_idx ON dbo.dr21_gaia_dr3_source  (astrometric_chi2_al) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_astrometric_chi2_al_idx ON dbo.dr21_gaia_dr3_source  (astrometric_chi2_al)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_astrometric_excess_noise_idx ON dbo.dr21_gaia_dr3_source  (astrometric_excess_noise) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_astrometric_excess_noise_idx ON dbo.dr21_gaia_dr3_source  (astrometric_excess_noise)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_bp_g_idx ON dbo.dr21_gaia_dr3_source  (bp_g) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_bp_g_idx ON dbo.dr21_gaia_dr3_source  (bp_g)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_bp_rp_idx ON dbo.dr21_gaia_dr3_source  (bp_rp) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_bp_rp_idx ON dbo.dr21_gaia_dr3_source  (bp_rp)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_g_rp_idx ON dbo.dr21_gaia_dr3_source  (g_rp) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_g_rp_idx ON dbo.dr21_gaia_dr3_source  (g_rp)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_parallax_idx ON dbo.dr21_gaia_dr3_source  (parallax) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_parallax_idx ON dbo.dr21_gaia_dr3_source  (parallax)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_parallax_over_error_idx ON dbo.dr21_gaia_dr3_source  (parallax_over_error) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_parallax_over_error_idx ON dbo.dr21_gaia_dr3_source  (parallax_over_error)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_bp_mean_flux_idx ON dbo.dr21_gaia_dr3_source  (phot_bp_mean_flux) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_bp_mean_flux_idx ON dbo.dr21_gaia_dr3_source  (phot_bp_mean_flux)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_bp_mean_flux_over_error_idx ON dbo.dr21_gaia_dr3_source  (phot_bp_mean_flux_over_error) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_bp_mean_flux_over_error_idx ON dbo.dr21_gaia_dr3_source  (phot_bp_mean_flux_over_error)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_bp_mean_mag_idx ON dbo.dr21_gaia_dr3_source  (phot_bp_mean_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_bp_mean_mag_idx ON dbo.dr21_gaia_dr3_source  (phot_bp_mean_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_g_mean_flux_idx ON dbo.dr21_gaia_dr3_source  (phot_g_mean_flux) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_g_mean_flux_idx ON dbo.dr21_gaia_dr3_source  (phot_g_mean_flux)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_g_mean_flux_over_error_idx ON dbo.dr21_gaia_dr3_source  (phot_g_mean_flux_over_error) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_g_mean_flux_over_error_idx ON dbo.dr21_gaia_dr3_source  (phot_g_mean_flux_over_error)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_g_mean_mag_idx ON dbo.dr21_gaia_dr3_source  (phot_g_mean_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_g_mean_mag_idx ON dbo.dr21_gaia_dr3_source  (phot_g_mean_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_rp_mean_flux_idx ON dbo.dr21_gaia_dr3_source  (phot_rp_mean_flux) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_rp_mean_flux_idx ON dbo.dr21_gaia_dr3_source  (phot_rp_mean_flux)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_rp_mean_flux_over_error_idx ON dbo.dr21_gaia_dr3_source  (phot_rp_mean_flux_over_error) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_rp_mean_flux_over_error_idx ON dbo.dr21_gaia_dr3_source  (phot_rp_mean_flux_over_error)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_rp_mean_mag_idx ON dbo.dr21_gaia_dr3_source  (phot_rp_mean_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_phot_rp_mean_mag_idx ON dbo.dr21_gaia_dr3_source  (phot_rp_mean_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_ruwe_idx ON dbo.dr21_gaia_dr3_source  (ruwe) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_ruwe_idx ON dbo.dr21_gaia_dr3_source  (ruwe)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_solution_id_idx ON dbo.dr21_gaia_dr3_source  (solution_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_source_solution_id_idx ON dbo.dr21_gaia_dr3_source  (solution_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_synthetic_photometry_gspc_g_sdss_flag_idx ON dbo.dr21_gaia_dr3_synthetic_photometry_gspc  (g_sdss_flag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_synthetic_photometry_gspc_g_sdss_flag_idx ON dbo.dr21_gaia_dr3_synthetic_photometry_gspc  (g_sdss_flag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_synthetic_photometry_gspc_g_sdss_mag_idx ON dbo.dr21_gaia_dr3_synthetic_photometry_gspc  (g_sdss_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_synthetic_photometry_gspc_g_sdss_mag_idx ON dbo.dr21_gaia_dr3_synthetic_photometry_gspc  (g_sdss_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_synthetic_photometry_gspc_i_sdss_flag_idx ON dbo.dr21_gaia_dr3_synthetic_photometry_gspc  (i_sdss_flag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_synthetic_photometry_gspc_i_sdss_flag_idx ON dbo.dr21_gaia_dr3_synthetic_photometry_gspc  (i_sdss_flag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_synthetic_photometry_gspc_i_sdss_mag_idx ON dbo.dr21_gaia_dr3_synthetic_photometry_gspc  (i_sdss_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_synthetic_photometry_gspc_i_sdss_mag_idx ON dbo.dr21_gaia_dr3_synthetic_photometry_gspc  (i_sdss_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_synthetic_photometry_gspc_r_sdss_flag_idx ON dbo.dr21_gaia_dr3_synthetic_photometry_gspc  (r_sdss_flag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_synthetic_photometry_gspc_r_sdss_flag_idx ON dbo.dr21_gaia_dr3_synthetic_photometry_gspc  (r_sdss_flag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_dr3_synthetic_photometry_gspc_r_sdss_mag_idx ON dbo.dr21_gaia_dr3_synthetic_photometry_gspc  (r_sdss_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_dr3_synthetic_photometry_gspc_r_sdss_mag_idx ON dbo.dr21_gaia_dr3_synthetic_photometry_gspc  (r_sdss_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -1624,27 +1818,33 @@ CREATE NONCLUSTERED INDEX dr21_gaia_dr3_vari_rrlyrae_solution_id_idx ON dbo.dr21
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_unwise_agn_g_idx ON dbo.dr21_gaia_unwise_agn  (g) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_unwise_agn_g_idx ON dbo.dr21_gaia_unwise_agn  (g)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_unwise_agn_prob_rf_idx ON dbo.dr21_gaia_unwise_agn  (prob_rf) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_unwise_agn_prob_rf_idx ON dbo.dr21_gaia_unwise_agn  (prob_rf)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaia_unwise_agn_unwise_objid_idx ON dbo.dr21_gaia_unwise_agn  (unwise_objid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaia_unwise_agn_unwise_objid_idx ON dbo.dr21_gaia_unwise_agn  (unwise_objid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaiadr2_tmass_best_neighbour_angular_distance_idx ON dbo.dr21_gaiadr2_tmass_best_neighbour  (angular_distance) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaiadr2_tmass_best_neighbour_angular_distance_idx ON dbo.dr21_gaiadr2_tmass_best_neighbour  (angular_distance)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaiadr2_tmass_best_neighbour_source_id_idx ON dbo.dr21_gaiadr2_tmass_best_neighbour  (source_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaiadr2_tmass_best_neighbour_source_id_idx ON dbo.dr21_gaiadr2_tmass_best_neighbour  (source_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gaiadr2_tmass_best_neighbour_tmass_pts_key_idx ON dbo.dr21_gaiadr2_tmass_best_neighbour  (tmass_pts_key) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gaiadr2_tmass_best_neighbour_tmass_pts_key_idx ON dbo.dr21_gaiadr2_tmass_best_neighbour  (tmass_pts_key)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -1652,71 +1852,88 @@ CREATE NONCLUSTERED INDEX dr21_galah_dr3_star_id_idx ON dbo.dr21_galah_dr3  (sta
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_galex_gr7_gaia_dr3_fuv_mag_idx ON dbo.dr21_galex_gr7_gaia_dr3  (fuv_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_galex_gr7_gaia_dr3_fuv_mag_idx ON dbo.dr21_galex_gr7_gaia_dr3  (fuv_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_galex_gr7_gaia_dr3_gaia_edr3_source_id_idx ON dbo.dr21_galex_gr7_gaia_dr3  (gaia_edr3_source_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_galex_gr7_gaia_dr3_gaia_edr3_source_id_idx ON dbo.dr21_galex_gr7_gaia_dr3  (gaia_edr3_source_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_galex_gr7_gaia_dr3_galex_objid_idx ON dbo.dr21_galex_gr7_gaia_dr3  (galex_objid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_galex_gr7_gaia_dr3_galex_objid_idx ON dbo.dr21_galex_gr7_gaia_dr3  (galex_objid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_galex_gr7_gaia_dr3_galex_separation_idx ON dbo.dr21_galex_gr7_gaia_dr3  (galex_separation) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_galex_gr7_gaia_dr3_galex_separation_idx ON dbo.dr21_galex_gr7_gaia_dr3  (galex_separation)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_galex_gr7_gaia_dr3_nuv_mag_idx ON dbo.dr21_galex_gr7_gaia_dr3  (nuv_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_galex_gr7_gaia_dr3_nuv_mag_idx ON dbo.dr21_galex_gr7_gaia_dr3  (nuv_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_galex_gr7_gaia_dr3_nuv_magerr_idx ON dbo.dr21_galex_gr7_gaia_dr3  (nuv_magerr) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_galex_gr7_gaia_dr3_nuv_magerr_idx ON dbo.dr21_galex_gr7_gaia_dr3  (nuv_magerr)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gedr3spur_main_fidelity_v1_idx ON dbo.dr21_gedr3spur_main  (fidelity_v1) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gedr3spur_main_fidelity_v1_idx ON dbo.dr21_gedr3spur_main  (fidelity_v1)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_gedr3spur_main_fidelity_v2_idx ON dbo.dr21_gedr3spur_main  (fidelity_v2) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_gedr3spur_main_fidelity_v2_idx ON dbo.dr21_gedr3spur_main  (fidelity_v2)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_geometric_distances_gaia_dr2_r_est_idx ON dbo.dr21_geometric_distances_gaia_dr2  (r_est) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_geometric_distances_gaia_dr2_r_est_idx ON dbo.dr21_geometric_distances_gaia_dr2  (r_est)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_geometric_distances_gaia_dr2_r_hi_idx ON dbo.dr21_geometric_distances_gaia_dr2  (r_hi) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_geometric_distances_gaia_dr2_r_hi_idx ON dbo.dr21_geometric_distances_gaia_dr2  (r_hi)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_geometric_distances_gaia_dr2_r_len_idx ON dbo.dr21_geometric_distances_gaia_dr2  (r_len) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_geometric_distances_gaia_dr2_r_len_idx ON dbo.dr21_geometric_distances_gaia_dr2  (r_len)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_geometric_distances_gaia_dr2_r_lo_idx ON dbo.dr21_geometric_distances_gaia_dr2  (r_lo) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_geometric_distances_gaia_dr2_r_lo_idx ON dbo.dr21_geometric_distances_gaia_dr2  (r_lo)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_glimpse_designation_idx ON dbo.dr21_glimpse  (designation) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_glimpse_designation_idx ON dbo.dr21_glimpse  (designation)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_glimpse_tmass_cntr_idx ON dbo.dr21_glimpse  (tmass_cntr) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_glimpse_tmass_cntr_idx ON dbo.dr21_glimpse  (tmass_cntr)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_glimpse_tmass_designation_idx ON dbo.dr21_glimpse  (tmass_designation) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_glimpse_tmass_designation_idx ON dbo.dr21_glimpse  (tmass_designation)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_guvcat_fuv_mag_idx ON dbo.dr21_guvcat  (fuv_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_guvcat_fuv_mag_idx ON dbo.dr21_guvcat  (fuv_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_guvcat_nuv_mag_idx ON dbo.dr21_guvcat  (nuv_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_guvcat_nuv_mag_idx ON dbo.dr21_guvcat  (nuv_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -1788,203 +2005,253 @@ CREATE NONCLUSTERED INDEX dr21_hole_observatory_pk_idx ON dbo.dr21_hole  (observ
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_lamost_dr6_obsid_idx ON dbo.dr21_lamost_dr6  (obsid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_lamost_dr6_obsid_idx ON dbo.dr21_lamost_dr6  (obsid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_lamost_dr6_source_id_idx ON dbo.dr21_lamost_dr6  (source_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_lamost_dr6_source_id_idx ON dbo.dr21_lamost_dr6  (source_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_ebv_idx ON dbo.dr21_legacy_survey_dr10  (ebv) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_ebv_idx ON dbo.dr21_legacy_survey_dr10  (ebv)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_fiberflux_g_idx ON dbo.dr21_legacy_survey_dr10  (fiberflux_g) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_fiberflux_g_idx ON dbo.dr21_legacy_survey_dr10  (fiberflux_g)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_fiberflux_i_idx ON dbo.dr21_legacy_survey_dr10  (fiberflux_i) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_fiberflux_i_idx ON dbo.dr21_legacy_survey_dr10  (fiberflux_i)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_fiberflux_r_idx ON dbo.dr21_legacy_survey_dr10  (fiberflux_r) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_fiberflux_r_idx ON dbo.dr21_legacy_survey_dr10  (fiberflux_r)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_fiberflux_z_idx ON dbo.dr21_legacy_survey_dr10  (fiberflux_z) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_fiberflux_z_idx ON dbo.dr21_legacy_survey_dr10  (fiberflux_z)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_flux_g_idx ON dbo.dr21_legacy_survey_dr10  (flux_g) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_flux_g_idx ON dbo.dr21_legacy_survey_dr10  (flux_g)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_flux_i_idx ON dbo.dr21_legacy_survey_dr10  (flux_i) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_flux_i_idx ON dbo.dr21_legacy_survey_dr10  (flux_i)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_flux_r_idx ON dbo.dr21_legacy_survey_dr10  (flux_r) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_flux_r_idx ON dbo.dr21_legacy_survey_dr10  (flux_r)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_flux_w1_idx ON dbo.dr21_legacy_survey_dr10  (flux_w1) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_flux_w1_idx ON dbo.dr21_legacy_survey_dr10  (flux_w1)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_flux_z_idx ON dbo.dr21_legacy_survey_dr10  (flux_z) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_flux_z_idx ON dbo.dr21_legacy_survey_dr10  (flux_z)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_gaia_dr2_source_id_idx ON dbo.dr21_legacy_survey_dr10  (gaia_dr2_source_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_gaia_dr2_source_id_idx ON dbo.dr21_legacy_survey_dr10  (gaia_dr2_source_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_gaia_dr3_source_id_idx ON dbo.dr21_legacy_survey_dr10  (gaia_dr3_source_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_gaia_dr3_source_id_idx ON dbo.dr21_legacy_survey_dr10  (gaia_dr3_source_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_gaia_phot_bp_mean_mag_idx ON dbo.dr21_legacy_survey_dr10  (gaia_phot_bp_mean_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_gaia_phot_bp_mean_mag_idx ON dbo.dr21_legacy_survey_dr10  (gaia_phot_bp_mean_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_gaia_phot_g_mean_mag_idx ON dbo.dr21_legacy_survey_dr10  (gaia_phot_g_mean_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_gaia_phot_g_mean_mag_idx ON dbo.dr21_legacy_survey_dr10  (gaia_phot_g_mean_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_gaia_phot_rp_mean_mag_idx ON dbo.dr21_legacy_survey_dr10  (gaia_phot_rp_mean_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_gaia_phot_rp_mean_mag_idx ON dbo.dr21_legacy_survey_dr10  (gaia_phot_rp_mean_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_maskbits_idx ON dbo.dr21_legacy_survey_dr10  (maskbits) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_maskbits_idx ON dbo.dr21_legacy_survey_dr10  (maskbits)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_nobs_g_idx ON dbo.dr21_legacy_survey_dr10  (nobs_g) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_nobs_g_idx ON dbo.dr21_legacy_survey_dr10  (nobs_g)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_nobs_i_idx ON dbo.dr21_legacy_survey_dr10  (nobs_i) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_nobs_i_idx ON dbo.dr21_legacy_survey_dr10  (nobs_i)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_nobs_r_idx ON dbo.dr21_legacy_survey_dr10  (nobs_r) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_nobs_r_idx ON dbo.dr21_legacy_survey_dr10  (nobs_r)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_nobs_z_idx ON dbo.dr21_legacy_survey_dr10  (nobs_z) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_nobs_z_idx ON dbo.dr21_legacy_survey_dr10  (nobs_z)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_parallax_idx ON dbo.dr21_legacy_survey_dr10  (parallax) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_parallax_idx ON dbo.dr21_legacy_survey_dr10  (parallax)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_ref_cat_idx ON dbo.dr21_legacy_survey_dr10  (ref_cat) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_ref_cat_idx ON dbo.dr21_legacy_survey_dr10  (ref_cat)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_ref_id_idx ON dbo.dr21_legacy_survey_dr10  (ref_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_ref_id_idx ON dbo.dr21_legacy_survey_dr10  (ref_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_shape_r_idx ON dbo.dr21_legacy_survey_dr10  (shape_r) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_shape_r_idx ON dbo.dr21_legacy_survey_dr10  (shape_r)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_shape_r_ivar_idx ON dbo.dr21_legacy_survey_dr10  (shape_r_ivar) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_shape_r_ivar_idx ON dbo.dr21_legacy_survey_dr10  (shape_r_ivar)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_survey_primary_idx ON dbo.dr21_legacy_survey_dr10  (survey_primary) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_survey_primary_idx ON dbo.dr21_legacy_survey_dr10  (survey_primary)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_type_idx ON dbo.dr21_legacy_survey_dr10  (type) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr10_type_idx ON dbo.dr21_legacy_survey_dr10  (type)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_fibertotflux_g_idx ON dbo.dr21_legacy_survey_dr8  (fibertotflux_g) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_fibertotflux_g_idx ON dbo.dr21_legacy_survey_dr8  (fibertotflux_g)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_fibertotflux_r_idx ON dbo.dr21_legacy_survey_dr8  (fibertotflux_r) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_fibertotflux_r_idx ON dbo.dr21_legacy_survey_dr8  (fibertotflux_r)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_fibertotflux_z_idx ON dbo.dr21_legacy_survey_dr8  (fibertotflux_z) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_fibertotflux_z_idx ON dbo.dr21_legacy_survey_dr8  (fibertotflux_z)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_flux_g_idx ON dbo.dr21_legacy_survey_dr8  (flux_g) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_flux_g_idx ON dbo.dr21_legacy_survey_dr8  (flux_g)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_flux_r_idx ON dbo.dr21_legacy_survey_dr8  (flux_r) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_flux_r_idx ON dbo.dr21_legacy_survey_dr8  (flux_r)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_flux_w1_idx ON dbo.dr21_legacy_survey_dr8  (flux_w1) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_flux_w1_idx ON dbo.dr21_legacy_survey_dr8  (flux_w1)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_flux_z_idx ON dbo.dr21_legacy_survey_dr8  (flux_z) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_flux_z_idx ON dbo.dr21_legacy_survey_dr8  (flux_z)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_gaia_phot_g_mean_mag_idx ON dbo.dr21_legacy_survey_dr8  (gaia_phot_g_mean_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_gaia_phot_g_mean_mag_idx ON dbo.dr21_legacy_survey_dr8  (gaia_phot_g_mean_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_gaia_phot_g_mean_mag_idx1 ON dbo.dr21_legacy_survey_dr8  (gaia_phot_g_mean_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_gaia_phot_g_mean_mag_idx1 ON dbo.dr21_legacy_survey_dr8  (gaia_phot_g_mean_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_gaia_phot_rp_mean_mag_idx ON dbo.dr21_legacy_survey_dr8  (gaia_phot_rp_mean_mag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_gaia_phot_rp_mean_mag_idx ON dbo.dr21_legacy_survey_dr8  (gaia_phot_rp_mean_mag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_gaia_sourceid_idx ON dbo.dr21_legacy_survey_dr8  (gaia_sourceid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_gaia_sourceid_idx ON dbo.dr21_legacy_survey_dr8  (gaia_sourceid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_maskbits_idx ON dbo.dr21_legacy_survey_dr8  (maskbits) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_maskbits_idx ON dbo.dr21_legacy_survey_dr8  (maskbits)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_nobs_g_idx ON dbo.dr21_legacy_survey_dr8  (nobs_g) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_nobs_g_idx ON dbo.dr21_legacy_survey_dr8  (nobs_g)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_nobs_r_idx ON dbo.dr21_legacy_survey_dr8  (nobs_r) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_nobs_r_idx ON dbo.dr21_legacy_survey_dr8  (nobs_r)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_nobs_z_idx ON dbo.dr21_legacy_survey_dr8  (nobs_z) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_nobs_z_idx ON dbo.dr21_legacy_survey_dr8  (nobs_z)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_parallax_idx ON dbo.dr21_legacy_survey_dr8  (parallax) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_parallax_idx ON dbo.dr21_legacy_survey_dr8  (parallax)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_ref_cat_idx ON dbo.dr21_legacy_survey_dr8  (ref_cat) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_ref_cat_idx ON dbo.dr21_legacy_survey_dr8  (ref_cat)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_ref_epoch_idx ON dbo.dr21_legacy_survey_dr8  (ref_epoch) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_ref_epoch_idx ON dbo.dr21_legacy_survey_dr8  (ref_epoch)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_ref_id_idx ON dbo.dr21_legacy_survey_dr8  (ref_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_legacy_survey_dr8_ref_id_idx ON dbo.dr21_legacy_survey_dr8  (ref_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_magnitude_carton_to_target_pk_idx ON dbo.dr21_magnitude  (carton_to_target_pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_magnitude_carton_to_target_pk_idx ON dbo.dr21_magnitude  (carton_to_target_pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_magnitude_h_idx ON dbo.dr21_magnitude  (h) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_magnitude_h_idx ON dbo.dr21_magnitude  (h)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -2228,47 +2495,58 @@ CREATE NONCLUSTERED INDEX dr21_mastar_goodvisits_plate_idx ON dbo.dr21_mastar_go
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_b_idx ON dbo.dr21_milliquas_7_7  (b) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_b_idx ON dbo.dr21_milliquas_7_7  (b)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_bmag_idx ON dbo.dr21_milliquas_7_7  (bmag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_bmag_idx ON dbo.dr21_milliquas_7_7  (bmag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_name_idx ON dbo.dr21_milliquas_7_7  (name) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_name_idx ON dbo.dr21_milliquas_7_7  (name)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_qpct_idx ON dbo.dr21_milliquas_7_7  (qpct) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_qpct_idx ON dbo.dr21_milliquas_7_7  (qpct)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_r_idx ON dbo.dr21_milliquas_7_7  (r) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_r_idx ON dbo.dr21_milliquas_7_7  (r)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_rmag_idx ON dbo.dr21_milliquas_7_7  (rmag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_rmag_idx ON dbo.dr21_milliquas_7_7  (rmag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_rname_idx ON dbo.dr21_milliquas_7_7  (rname) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_rname_idx ON dbo.dr21_milliquas_7_7  (rname)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_rxpct_idx ON dbo.dr21_milliquas_7_7  (rxpct) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_rxpct_idx ON dbo.dr21_milliquas_7_7  (rxpct)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_type_idx ON dbo.dr21_milliquas_7_7  (type) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_type_idx ON dbo.dr21_milliquas_7_7  (type)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_xname_idx ON dbo.dr21_milliquas_7_7  (xname) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_xname_idx ON dbo.dr21_milliquas_7_7  (xname)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_z_idx ON dbo.dr21_milliquas_7_7  (z) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_milliquas_7_7_z_idx ON dbo.dr21_milliquas_7_7  (z)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -2336,47 +2614,58 @@ CREATE NONCLUSTERED INDEX dr21_opsdb_lco_exposure_start_time_idx ON dbo.dr21_ops
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_panstarrs1_extid_hi_lo_idx ON dbo.dr21_panstarrs1  (extid_hi_lo) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_panstarrs1_extid_hi_lo_idx ON dbo.dr21_panstarrs1  (extid_hi_lo)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_panstarrs1_flags_idx ON dbo.dr21_panstarrs1  (flags) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_panstarrs1_flags_idx ON dbo.dr21_panstarrs1  (flags)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_panstarrs1_g_flags_idx ON dbo.dr21_panstarrs1  (g_flags) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_panstarrs1_g_flags_idx ON dbo.dr21_panstarrs1  (g_flags)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_panstarrs1_g_stk_psf_flux_idx ON dbo.dr21_panstarrs1  (g_stk_psf_flux) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_panstarrs1_g_stk_psf_flux_idx ON dbo.dr21_panstarrs1  (g_stk_psf_flux)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_panstarrs1_i_flags_idx ON dbo.dr21_panstarrs1  (i_flags) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_panstarrs1_i_flags_idx ON dbo.dr21_panstarrs1  (i_flags)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_panstarrs1_i_stk_psf_flux_idx ON dbo.dr21_panstarrs1  (i_stk_psf_flux) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_panstarrs1_i_stk_psf_flux_idx ON dbo.dr21_panstarrs1  (i_stk_psf_flux)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_panstarrs1_r_flags_idx ON dbo.dr21_panstarrs1  (r_flags) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_panstarrs1_r_flags_idx ON dbo.dr21_panstarrs1  (r_flags)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_panstarrs1_r_stk_psf_flux_idx ON dbo.dr21_panstarrs1  (r_stk_psf_flux) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_panstarrs1_r_stk_psf_flux_idx ON dbo.dr21_panstarrs1  (r_stk_psf_flux)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_panstarrs1_stargal_idx ON dbo.dr21_panstarrs1  (stargal) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_panstarrs1_stargal_idx ON dbo.dr21_panstarrs1  (stargal)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_panstarrs1_z_flags_idx ON dbo.dr21_panstarrs1  (z_flags) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_panstarrs1_z_flags_idx ON dbo.dr21_panstarrs1  (z_flags)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_panstarrs1_z_stk_psf_flux_idx ON dbo.dr21_panstarrs1  (z_stk_psf_flux) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_panstarrs1_z_stk_psf_flux_idx ON dbo.dr21_panstarrs1  (z_stk_psf_flux)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -2452,11 +2741,13 @@ CREATE NONCLUSTERED INDEX dr21_rave_dr6_xgaiae3_gaiae3_idx ON dbo.dr21_rave_dr6_
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_revised_magnitude_carton_to_target_pk_idx ON dbo.dr21_revised_magnitude  (carton_to_target_pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_revised_magnitude_carton_to_target_pk_idx ON dbo.dr21_revised_magnitude  (carton_to_target_pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_revised_magnitude_h_idx ON dbo.dr21_revised_magnitude  (h) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_revised_magnitude_h_idx ON dbo.dr21_revised_magnitude  (h)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -2508,7 +2799,8 @@ CREATE NONCLUSTERED INDEX dr21_sdss_apogeeallstarmerge_r13_k_idx ON dbo.dr21_sds
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr13_photoobj_primary_objid_idx ON dbo.dr21_sdss_dr13_photoobj_primary  (objid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr13_photoobj_primary_objid_idx ON dbo.dr21_sdss_dr13_photoobj_primary  (objid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -2528,59 +2820,73 @@ CREATE NONCLUSTERED INDEX dr21_sdss_dr16_qso_plate_idx ON dbo.dr21_sdss_dr16_qso
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_bestobjid_idx ON dbo.dr21_sdss_dr16_specobj  (bestobjid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_bestobjid_idx ON dbo.dr21_sdss_dr16_specobj  (bestobjid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_fiberid_idx ON dbo.dr21_sdss_dr16_specobj  (fiberid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_fiberid_idx ON dbo.dr21_sdss_dr16_specobj  (fiberid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_fluxobjid_idx ON dbo.dr21_sdss_dr16_specobj  (fluxobjid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_fluxobjid_idx ON dbo.dr21_sdss_dr16_specobj  (fluxobjid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_mjd_idx ON dbo.dr21_sdss_dr16_specobj  (mjd) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_mjd_idx ON dbo.dr21_sdss_dr16_specobj  (mjd)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE UNIQUE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_mjd_plate_fiberid_idx ON dbo.dr21_sdss_dr16_specobj  (mjd, plate, fiberid) ON [MINIDB];
+CREATE UNIQUE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_mjd_plate_fiberid_idx ON dbo.dr21_sdss_dr16_specobj  (mjd, plate, fiberid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE UNIQUE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_plate_fiberid_mjd_idx ON dbo.dr21_sdss_dr16_specobj  (plate, fiberid, mjd) ON [MINIDB];
+CREATE UNIQUE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_plate_fiberid_mjd_idx ON dbo.dr21_sdss_dr16_specobj  (plate, fiberid, mjd)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_plate_idx ON dbo.dr21_sdss_dr16_specobj  (plate) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_plate_idx ON dbo.dr21_sdss_dr16_specobj  (plate)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_run2d_idx ON dbo.dr21_sdss_dr16_specobj  (run2d) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_run2d_idx ON dbo.dr21_sdss_dr16_specobj  (run2d)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_scienceprimary_idx ON dbo.dr21_sdss_dr16_specobj  (scienceprimary) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_scienceprimary_idx ON dbo.dr21_sdss_dr16_specobj  (scienceprimary)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_snmedian_idx ON dbo.dr21_sdss_dr16_specobj  (snmedian) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_snmedian_idx ON dbo.dr21_sdss_dr16_specobj  (snmedian)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_targetobjid_idx ON dbo.dr21_sdss_dr16_specobj  (targetobjid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_targetobjid_idx ON dbo.dr21_sdss_dr16_specobj  (targetobjid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_z_idx ON dbo.dr21_sdss_dr16_specobj  (z) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_z_idx ON dbo.dr21_sdss_dr16_specobj  (z)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_zerr_idx ON dbo.dr21_sdss_dr16_specobj  (zerr) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_zerr_idx ON dbo.dr21_sdss_dr16_specobj  (zerr)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_zwarning_idx ON dbo.dr21_sdss_dr16_specobj  (zwarning) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr16_specobj_zwarning_idx ON dbo.dr21_sdss_dr16_specobj  (zwarning)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -2588,263 +2894,328 @@ CREATE NONCLUSTERED INDEX dr21_sdss_dr17_apogee_allstarmerge_gaia_source_id_idx 
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_bestobjid_idx ON dbo.dr21_sdss_dr17_specobj  (bestobjid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_bestobjid_idx ON dbo.dr21_sdss_dr17_specobj  (bestobjid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_bestobjid_idx1 ON dbo.dr21_sdss_dr17_specobj  (bestobjid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_bestobjid_idx1 ON dbo.dr21_sdss_dr17_specobj  (bestobjid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_fiberid_idx ON dbo.dr21_sdss_dr17_specobj  (fiberid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_fiberid_idx ON dbo.dr21_sdss_dr17_specobj  (fiberid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_fluxobjid_idx ON dbo.dr21_sdss_dr17_specobj  (fluxobjid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_fluxobjid_idx ON dbo.dr21_sdss_dr17_specobj  (fluxobjid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_mjd_idx ON dbo.dr21_sdss_dr17_specobj  (mjd) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_mjd_idx ON dbo.dr21_sdss_dr17_specobj  (mjd)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_mjd_plate_fiberid_idx ON dbo.dr21_sdss_dr17_specobj  (mjd, plate, fiberid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_mjd_plate_fiberid_idx ON dbo.dr21_sdss_dr17_specobj  (mjd, plate, fiberid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_mjd_plate_fiberid_run2d_idx ON dbo.dr21_sdss_dr17_specobj  (mjd, plate, fiberid, run2d) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_mjd_plate_fiberid_run2d_idx ON dbo.dr21_sdss_dr17_specobj  (mjd, plate, fiberid, run2d)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_plateid_idx ON dbo.dr21_sdss_dr17_specobj  (plateid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_plateid_idx ON dbo.dr21_sdss_dr17_specobj  (plateid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_run2d_idx ON dbo.dr21_sdss_dr17_specobj  (run2d) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_run2d_idx ON dbo.dr21_sdss_dr17_specobj  (run2d)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_targetobjid_idx ON dbo.dr21_sdss_dr17_specobj  (targetobjid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr17_specobj_targetobjid_idx ON dbo.dr21_sdss_dr17_specobj  (targetobjid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_bestobjid_idx ON dbo.dr21_sdss_dr19p_speclite  (bestobjid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_bestobjid_idx ON dbo.dr21_sdss_dr19p_speclite  (bestobjid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_catalogid_idx ON dbo.dr21_sdss_dr19p_speclite  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_catalogid_idx ON dbo.dr21_sdss_dr19p_speclite  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_mjd_idx ON dbo.dr21_sdss_dr19p_speclite  (mjd) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_mjd_idx ON dbo.dr21_sdss_dr19p_speclite  (mjd)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE UNIQUE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_mjd_plate_fiberid_idx ON dbo.dr21_sdss_dr19p_speclite  (mjd, plate, fiberid) ON [MINIDB];
+CREATE UNIQUE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_mjd_plate_fiberid_idx ON dbo.dr21_sdss_dr19p_speclite  (mjd, plate, fiberid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_plate_mjd_fiberid_idx ON dbo.dr21_sdss_dr19p_speclite  (plate, mjd, fiberid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_plate_mjd_fiberid_idx ON dbo.dr21_sdss_dr19p_speclite  (plate, mjd, fiberid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_sn_median_all_idx ON dbo.dr21_sdss_dr19p_speclite  (sn_median_all) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_sn_median_all_idx ON dbo.dr21_sdss_dr19p_speclite  (sn_median_all)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_z_err_idx ON dbo.dr21_sdss_dr19p_speclite  (z_err) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_z_err_idx ON dbo.dr21_sdss_dr19p_speclite  (z_err)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_z_idx ON dbo.dr21_sdss_dr19p_speclite  (z) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_z_idx ON dbo.dr21_sdss_dr19p_speclite  (z)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_zwarning_idx ON dbo.dr21_sdss_dr19p_speclite  (zwarning) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_dr19p_speclite_zwarning_idx ON dbo.dr21_sdss_dr19p_speclite  (zwarning)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_flat_catalogid_idx ON dbo.dr21_sdss_id_flat  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_flat_catalogid_idx ON dbo.dr21_sdss_id_flat  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_flat_dec_catalogid_idx ON dbo.dr21_sdss_id_flat  (dec_catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_flat_dec_catalogid_idx ON dbo.dr21_sdss_id_flat  (dec_catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_flat_dec_sdss_id_idx ON dbo.dr21_sdss_id_flat  (dec_sdss_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_flat_dec_sdss_id_idx ON dbo.dr21_sdss_id_flat  (dec_sdss_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_flat_n_associated_idx ON dbo.dr21_sdss_id_flat  (n_associated) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_flat_n_associated_idx ON dbo.dr21_sdss_id_flat  (n_associated)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_flat_ra_catalogid_idx ON dbo.dr21_sdss_id_flat  (ra_catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_flat_ra_catalogid_idx ON dbo.dr21_sdss_id_flat  (ra_catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE UNIQUE NONCLUSTERED INDEX dr21_sdss_id_flat_sdss_id_catalogid_idx ON dbo.dr21_sdss_id_flat  (sdss_id, catalogid) ON [MINIDB];
+CREATE UNIQUE NONCLUSTERED INDEX dr21_sdss_id_flat_sdss_id_catalogid_idx ON dbo.dr21_sdss_id_flat  (sdss_id, catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_flat_sdss_id_idx ON dbo.dr21_sdss_id_flat  (sdss_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_flat_sdss_id_idx ON dbo.dr21_sdss_id_flat  (sdss_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_stacked_catalogid21_idx ON dbo.dr21_sdss_id_stacked  (catalogid21) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_stacked_catalogid21_idx ON dbo.dr21_sdss_id_stacked  (catalogid21)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_stacked_catalogid25_idx ON dbo.dr21_sdss_id_stacked  (catalogid25) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_stacked_catalogid25_idx ON dbo.dr21_sdss_id_stacked  (catalogid25)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_stacked_catalogid31_idx ON dbo.dr21_sdss_id_stacked  (catalogid31) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_stacked_catalogid31_idx ON dbo.dr21_sdss_id_stacked  (catalogid31)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_allstar_dr17_synspec_rev1__apstar_i_idx ON dbo.dr21_sdss_id_to_catalog  (allstar_dr17_synspec_rev1__apstar_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_allstar_dr17_synspec_rev1__apstar_i_idx ON dbo.dr21_sdss_id_to_catalog  (allstar_dr17_synspec_rev1__apstar_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_allwise__cntr_idx ON dbo.dr21_sdss_id_to_catalog  (allwise__cntr) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_allwise__cntr_idx ON dbo.dr21_sdss_id_to_catalog  (allwise__cntr)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_apoglimpse__designation_idx ON dbo.dr21_sdss_id_to_catalog  (apoglimpse__designation) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_apoglimpse__designation_idx ON dbo.dr21_sdss_id_to_catalog  (apoglimpse__designation)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_bhm_rm_v0_2__pk_idx ON dbo.dr21_sdss_id_to_catalog  (bhm_rm_v0_2__pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_bhm_rm_v0_2__pk_idx ON dbo.dr21_sdss_id_to_catalog  (bhm_rm_v0_2__pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_bhm_rm_v0__pk_idx ON dbo.dr21_sdss_id_to_catalog  (bhm_rm_v0__pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_bhm_rm_v0__pk_idx ON dbo.dr21_sdss_id_to_catalog  (bhm_rm_v0__pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_catalogid_idx ON dbo.dr21_sdss_id_to_catalog  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_catalogid_idx ON dbo.dr21_sdss_id_to_catalog  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_catwise2020__source_id_idx ON dbo.dr21_sdss_id_to_catalog  (catwise2020__source_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_catwise2020__source_id_idx ON dbo.dr21_sdss_id_to_catalog  (catwise2020__source_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_catwise__source_id_idx ON dbo.dr21_sdss_id_to_catalog  (catwise__source_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_catwise__source_id_idx ON dbo.dr21_sdss_id_to_catalog  (catwise__source_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_deep_glimpse__designation_idx ON dbo.dr21_sdss_id_to_catalog  (deep_glimpse__designation) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_deep_glimpse__designation_idx ON dbo.dr21_sdss_id_to_catalog  (deep_glimpse__designation)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_gaia_dr2_source__source_id_idx ON dbo.dr21_sdss_id_to_catalog  (gaia_dr2_source__source_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_gaia_dr2_source__source_id_idx ON dbo.dr21_sdss_id_to_catalog  (gaia_dr2_source__source_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_gaia_dr3_source__source_id_idx ON dbo.dr21_sdss_id_to_catalog  (gaia_dr3_source__source_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_gaia_dr3_source__source_id_idx ON dbo.dr21_sdss_id_to_catalog  (gaia_dr3_source__source_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_glimpse__pk_idx ON dbo.dr21_sdss_id_to_catalog  (glimpse__pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_glimpse__pk_idx ON dbo.dr21_sdss_id_to_catalog  (glimpse__pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_glimpse_proper__designation_idx ON dbo.dr21_sdss_id_to_catalog  (glimpse_proper__designation) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_glimpse_proper__designation_idx ON dbo.dr21_sdss_id_to_catalog  (glimpse_proper__designation)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_guvcat__objid_idx ON dbo.dr21_sdss_id_to_catalog  (guvcat__objid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_guvcat__objid_idx ON dbo.dr21_sdss_id_to_catalog  (guvcat__objid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_legacy_survey_dr10__ls_id_idx ON dbo.dr21_sdss_id_to_catalog  (legacy_survey_dr10__ls_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_legacy_survey_dr10__ls_id_idx ON dbo.dr21_sdss_id_to_catalog  (legacy_survey_dr10__ls_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_legacy_survey_dr8__ls_id_idx ON dbo.dr21_sdss_id_to_catalog  (legacy_survey_dr8__ls_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_legacy_survey_dr8__ls_id_idx ON dbo.dr21_sdss_id_to_catalog  (legacy_survey_dr8__ls_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_mangatarget__mangaid_idx ON dbo.dr21_sdss_id_to_catalog  (mangatarget__mangaid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_mangatarget__mangaid_idx ON dbo.dr21_sdss_id_to_catalog  (mangatarget__mangaid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_marvels_dr11_star__starname_idx ON dbo.dr21_sdss_id_to_catalog  (marvels_dr11_star__starname) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_marvels_dr11_star__starname_idx ON dbo.dr21_sdss_id_to_catalog  (marvels_dr11_star__starname)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_marvels_dr12_star__pk_idx ON dbo.dr21_sdss_id_to_catalog  (marvels_dr12_star__pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_marvels_dr12_star__pk_idx ON dbo.dr21_sdss_id_to_catalog  (marvels_dr12_star__pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_mastar_goodstars__mangaid_idx ON dbo.dr21_sdss_id_to_catalog  (mastar_goodstars__mangaid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_mastar_goodstars__mangaid_idx ON dbo.dr21_sdss_id_to_catalog  (mastar_goodstars__mangaid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_panstarrs1__catid_objid_idx ON dbo.dr21_sdss_id_to_catalog  (panstarrs1__catid_objid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_panstarrs1__catid_objid_idx ON dbo.dr21_sdss_id_to_catalog  (panstarrs1__catid_objid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_pk_idx ON dbo.dr21_sdss_id_to_catalog  (pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_pk_idx ON dbo.dr21_sdss_id_to_catalog  (pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_ps1_g18__objid_idx ON dbo.dr21_sdss_id_to_catalog  (ps1_g18__objid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_ps1_g18__objid_idx ON dbo.dr21_sdss_id_to_catalog  (ps1_g18__objid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_sdss_dr13_photoobj__objid_idx ON dbo.dr21_sdss_id_to_catalog  (sdss_dr13_photoobj__objid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_sdss_dr13_photoobj__objid_idx ON dbo.dr21_sdss_id_to_catalog  (sdss_dr13_photoobj__objid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_sdss_dr17_specobj__specobjid_idx ON dbo.dr21_sdss_id_to_catalog  (sdss_dr17_specobj__specobjid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_sdss_dr17_specobj__specobjid_idx ON dbo.dr21_sdss_id_to_catalog  (sdss_dr17_specobj__specobjid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_sdss_dr19p_speclite__pk_idx ON dbo.dr21_sdss_id_to_catalog  (sdss_dr19p_speclite__pk) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_sdss_dr19p_speclite__pk_idx ON dbo.dr21_sdss_id_to_catalog  (sdss_dr19p_speclite__pk)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_sdss_id_idx ON dbo.dr21_sdss_id_to_catalog  (sdss_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_sdss_id_idx ON dbo.dr21_sdss_id_to_catalog  (sdss_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_skymapper_dr1_1__object_id_idx ON dbo.dr21_sdss_id_to_catalog  (skymapper_dr1_1__object_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_skymapper_dr1_1__object_id_idx ON dbo.dr21_sdss_id_to_catalog  (skymapper_dr1_1__object_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_skymapper_dr2__object_id_idx ON dbo.dr21_sdss_id_to_catalog  (skymapper_dr2__object_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_skymapper_dr2__object_id_idx ON dbo.dr21_sdss_id_to_catalog  (skymapper_dr2__object_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_supercosmos__objid_idx ON dbo.dr21_sdss_id_to_catalog  (supercosmos__objid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_supercosmos__objid_idx ON dbo.dr21_sdss_id_to_catalog  (supercosmos__objid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_tic_v8__id_idx ON dbo.dr21_sdss_id_to_catalog  (tic_v8__id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_tic_v8__id_idx ON dbo.dr21_sdss_id_to_catalog  (tic_v8__id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_twomass_psc__pts_key_idx ON dbo.dr21_sdss_id_to_catalog  (twomass_psc__pts_key) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_twomass_psc__pts_key_idx ON dbo.dr21_sdss_id_to_catalog  (twomass_psc__pts_key)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_tycho2__designation_idx ON dbo.dr21_sdss_id_to_catalog  (tycho2__designation) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_tycho2__designation_idx ON dbo.dr21_sdss_id_to_catalog  (tycho2__designation)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_unwise__unwise_objid_idx ON dbo.dr21_sdss_id_to_catalog  (unwise__unwise_objid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_unwise__unwise_objid_idx ON dbo.dr21_sdss_id_to_catalog  (unwise__unwise_objid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_version_id_idx ON dbo.dr21_sdss_id_to_catalog  (version_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_version_id_idx ON dbo.dr21_sdss_id_to_catalog  (version_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_virac2__sourceid_idx ON dbo.dr21_sdss_id_to_catalog  (virac2__sourceid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_sdss_id_to_catalog_virac2__sourceid_idx ON dbo.dr21_sdss_id_to_catalog  (virac2__sourceid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -2996,191 +3367,238 @@ CREATE NONCLUSTERED INDEX dr21_sdssv_plateholes_yanny_uid_idx ON dbo.dr21_sdssv_
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v1_down_pix_idx ON dbo.dr21_skies_v1  (down_pix) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v1_down_pix_idx ON dbo.dr21_skies_v1  (down_pix)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v1_mag_neighbour_gaia_idx ON dbo.dr21_skies_v1  (mag_neighbour_gaia) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v1_mag_neighbour_gaia_idx ON dbo.dr21_skies_v1  (mag_neighbour_gaia)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v1_mag_neighbour_ls8_idx ON dbo.dr21_skies_v1  (mag_neighbour_ls8) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v1_mag_neighbour_ls8_idx ON dbo.dr21_skies_v1  (mag_neighbour_ls8)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v1_mag_neighbour_tmass_idx ON dbo.dr21_skies_v1  (mag_neighbour_tmass) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v1_mag_neighbour_tmass_idx ON dbo.dr21_skies_v1  (mag_neighbour_tmass)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v1_mag_neighbour_tmass_xsc_idx ON dbo.dr21_skies_v1  (mag_neighbour_tmass_xsc) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v1_mag_neighbour_tmass_xsc_idx ON dbo.dr21_skies_v1  (mag_neighbour_tmass_xsc)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v1_mag_neighbour_tycho2_idx ON dbo.dr21_skies_v1  (mag_neighbour_tycho2) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v1_mag_neighbour_tycho2_idx ON dbo.dr21_skies_v1  (mag_neighbour_tycho2)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v1_sep_neighbour_gaia_idx ON dbo.dr21_skies_v1  (sep_neighbour_gaia) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v1_sep_neighbour_gaia_idx ON dbo.dr21_skies_v1  (sep_neighbour_gaia)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v1_sep_neighbour_ls8_idx ON dbo.dr21_skies_v1  (sep_neighbour_ls8) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v1_sep_neighbour_ls8_idx ON dbo.dr21_skies_v1  (sep_neighbour_ls8)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v1_sep_neighbour_tmass_idx ON dbo.dr21_skies_v1  (sep_neighbour_tmass) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v1_sep_neighbour_tmass_idx ON dbo.dr21_skies_v1  (sep_neighbour_tmass)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v1_sep_neighbour_tmass_xsc_idx ON dbo.dr21_skies_v1  (sep_neighbour_tmass_xsc) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v1_sep_neighbour_tmass_xsc_idx ON dbo.dr21_skies_v1  (sep_neighbour_tmass_xsc)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v1_sep_neighbour_tycho2_idx ON dbo.dr21_skies_v1  (sep_neighbour_tycho2) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v1_sep_neighbour_tycho2_idx ON dbo.dr21_skies_v1  (sep_neighbour_tycho2)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v1_tile_32_idx ON dbo.dr21_skies_v1  (tile_32) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v1_tile_32_idx ON dbo.dr21_skies_v1  (tile_32)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v2_down_pix_idx ON dbo.dr21_skies_v2  (down_pix) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v2_down_pix_idx ON dbo.dr21_skies_v2  (down_pix)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v2_mag_neighbour_gaia_idx ON dbo.dr21_skies_v2  (mag_neighbour_gaia) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v2_mag_neighbour_gaia_idx ON dbo.dr21_skies_v2  (mag_neighbour_gaia)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v2_mag_neighbour_ls8_idx ON dbo.dr21_skies_v2  (mag_neighbour_ls8) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v2_mag_neighbour_ls8_idx ON dbo.dr21_skies_v2  (mag_neighbour_ls8)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v2_mag_neighbour_ps1dr2_idx ON dbo.dr21_skies_v2  (mag_neighbour_ps1dr2) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v2_mag_neighbour_ps1dr2_idx ON dbo.dr21_skies_v2  (mag_neighbour_ps1dr2)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v2_mag_neighbour_tmass_idx ON dbo.dr21_skies_v2  (mag_neighbour_tmass) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v2_mag_neighbour_tmass_idx ON dbo.dr21_skies_v2  (mag_neighbour_tmass)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v2_mag_neighbour_tycho2_idx ON dbo.dr21_skies_v2  (mag_neighbour_tycho2) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v2_mag_neighbour_tycho2_idx ON dbo.dr21_skies_v2  (mag_neighbour_tycho2)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v2_sep_neighbour_gaia_idx ON dbo.dr21_skies_v2  (sep_neighbour_gaia) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v2_sep_neighbour_gaia_idx ON dbo.dr21_skies_v2  (sep_neighbour_gaia)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v2_sep_neighbour_ls8_idx ON dbo.dr21_skies_v2  (sep_neighbour_ls8) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v2_sep_neighbour_ls8_idx ON dbo.dr21_skies_v2  (sep_neighbour_ls8)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v2_sep_neighbour_ps1dr2_idx ON dbo.dr21_skies_v2  (sep_neighbour_ps1dr2) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v2_sep_neighbour_ps1dr2_idx ON dbo.dr21_skies_v2  (sep_neighbour_ps1dr2)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v2_sep_neighbour_tmass_idx ON dbo.dr21_skies_v2  (sep_neighbour_tmass) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v2_sep_neighbour_tmass_idx ON dbo.dr21_skies_v2  (sep_neighbour_tmass)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v2_sep_neighbour_tmass_xsc_idx ON dbo.dr21_skies_v2  (sep_neighbour_tmass_xsc) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v2_sep_neighbour_tmass_xsc_idx ON dbo.dr21_skies_v2  (sep_neighbour_tmass_xsc)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v2_sep_neighbour_tycho2_idx ON dbo.dr21_skies_v2  (sep_neighbour_tycho2) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v2_sep_neighbour_tycho2_idx ON dbo.dr21_skies_v2  (sep_neighbour_tycho2)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skies_v2_tile_32_idx ON dbo.dr21_skies_v2  (tile_32) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skies_v2_tile_32_idx ON dbo.dr21_skies_v2  (tile_32)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_allwise_cntr_idx ON dbo.dr21_skymapper_dr2  (allwise_cntr) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_allwise_cntr_idx ON dbo.dr21_skymapper_dr2  (allwise_cntr)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_flags_psf_idx ON dbo.dr21_skymapper_dr2  (flags_psf) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_flags_psf_idx ON dbo.dr21_skymapper_dr2  (flags_psf)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_g_psf_idx ON dbo.dr21_skymapper_dr2  (g_psf) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_g_psf_idx ON dbo.dr21_skymapper_dr2  (g_psf)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_gaia_dr2_id1_idx ON dbo.dr21_skymapper_dr2  (gaia_dr2_id1) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_gaia_dr2_id1_idx ON dbo.dr21_skymapper_dr2  (gaia_dr2_id1)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_gaia_dr2_id2_idx ON dbo.dr21_skymapper_dr2  (gaia_dr2_id2) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_gaia_dr2_id2_idx ON dbo.dr21_skymapper_dr2  (gaia_dr2_id2)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_i_psf_idx ON dbo.dr21_skymapper_dr2  (i_psf) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_i_psf_idx ON dbo.dr21_skymapper_dr2  (i_psf)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_nimaflags_idx ON dbo.dr21_skymapper_dr2  (nimaflags) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_nimaflags_idx ON dbo.dr21_skymapper_dr2  (nimaflags)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_r_psf_idx ON dbo.dr21_skymapper_dr2  (r_psf) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_r_psf_idx ON dbo.dr21_skymapper_dr2  (r_psf)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_smss_j_idx ON dbo.dr21_skymapper_dr2  (smss_j) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_smss_j_idx ON dbo.dr21_skymapper_dr2  (smss_j)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_z_psf_idx ON dbo.dr21_skymapper_dr2  (z_psf) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skymapper_dr2_z_psf_idx ON dbo.dr21_skymapper_dr2  (z_psf)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skymapper_gaia_feh_idx ON dbo.dr21_skymapper_gaia  (feh) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skymapper_gaia_feh_idx ON dbo.dr21_skymapper_gaia  (feh)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skymapper_gaia_gaia_source_id_idx ON dbo.dr21_skymapper_gaia  (gaia_source_id) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skymapper_gaia_gaia_source_id_idx ON dbo.dr21_skymapper_gaia  (gaia_source_id)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_skymapper_gaia_teff_idx ON dbo.dr21_skymapper_gaia  (teff) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_skymapper_gaia_teff_idx ON dbo.dr21_skymapper_gaia  (teff)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_supercosmos_classb_idx ON dbo.dr21_supercosmos  (classb) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_supercosmos_classb_idx ON dbo.dr21_supercosmos  (classb)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_supercosmos_classi_idx ON dbo.dr21_supercosmos  (classi) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_supercosmos_classi_idx ON dbo.dr21_supercosmos  (classi)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_supercosmos_classmagb_idx ON dbo.dr21_supercosmos  (classmagb) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_supercosmos_classmagb_idx ON dbo.dr21_supercosmos  (classmagb)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_supercosmos_classmagi_idx ON dbo.dr21_supercosmos  (classmagi) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_supercosmos_classmagi_idx ON dbo.dr21_supercosmos  (classmagi)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_supercosmos_classmagr1_idx ON dbo.dr21_supercosmos  (classmagr1) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_supercosmos_classmagr1_idx ON dbo.dr21_supercosmos  (classmagr1)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_supercosmos_classmagr2_idx ON dbo.dr21_supercosmos  (classmagr2) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_supercosmos_classmagr2_idx ON dbo.dr21_supercosmos  (classmagr2)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_supercosmos_classr1_idx ON dbo.dr21_supercosmos  (classr1) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_supercosmos_classr1_idx ON dbo.dr21_supercosmos  (classr1)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_supercosmos_classr2_idx ON dbo.dr21_supercosmos  (classr2) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_supercosmos_classr2_idx ON dbo.dr21_supercosmos  (classr2)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_target_catalogid_idx ON dbo.dr21_target  (catalogid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_target_catalogid_idx ON dbo.dr21_target  (catalogid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -3276,63 +3694,78 @@ CREATE NONCLUSTERED INDEX dr21_tess_toi_v1_user_disposition_idx ON dbo.dr21_tess
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_allwise_idx ON dbo.dr21_tic_v8  (allwise) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_allwise_idx ON dbo.dr21_tic_v8  (allwise)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_gaia_int_idx ON dbo.dr21_tic_v8  (gaia_int) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_gaia_int_idx ON dbo.dr21_tic_v8  (gaia_int)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_gaiamag_idx ON dbo.dr21_tic_v8  (gaiamag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_gaiamag_idx ON dbo.dr21_tic_v8  (gaiamag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_hmag_idx ON dbo.dr21_tic_v8  (hmag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_hmag_idx ON dbo.dr21_tic_v8  (hmag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_kic_idx ON dbo.dr21_tic_v8  (kic) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_kic_idx ON dbo.dr21_tic_v8  (kic)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_logg_idx ON dbo.dr21_tic_v8  (logg) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_logg_idx ON dbo.dr21_tic_v8  (logg)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_objtype_idx ON dbo.dr21_tic_v8  (objtype) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_objtype_idx ON dbo.dr21_tic_v8  (objtype)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_plx_idx ON dbo.dr21_tic_v8  (plx) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_plx_idx ON dbo.dr21_tic_v8  (plx)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_posflag_idx ON dbo.dr21_tic_v8  (posflag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_posflag_idx ON dbo.dr21_tic_v8  (posflag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_sdss_idx ON dbo.dr21_tic_v8  (sdss) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_sdss_idx ON dbo.dr21_tic_v8  (sdss)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_teff_idx ON dbo.dr21_tic_v8  (teff) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_teff_idx ON dbo.dr21_tic_v8  (teff)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_tmag_idx ON dbo.dr21_tic_v8  (tmag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_tmag_idx ON dbo.dr21_tic_v8  (tmag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_twomass_psc_idx ON dbo.dr21_tic_v8  (twomass_psc) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_twomass_psc_idx ON dbo.dr21_tic_v8  (twomass_psc)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_twomass_psc_pts_key_idx ON dbo.dr21_tic_v8  (twomass_psc_pts_key) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_twomass_psc_pts_key_idx ON dbo.dr21_tic_v8  (twomass_psc_pts_key)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tic_v8_tycho2_tycid_idx ON dbo.dr21_tic_v8  (tycho2_tycid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tic_v8_tycho2_tycid_idx ON dbo.dr21_tic_v8  (tycho2_tycid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -3352,63 +3785,78 @@ CREATE NONCLUSTERED INDEX dr21_too_target_twomass_pts_key_idx ON dbo.dr21_too_ta
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_twomass_psc_cc_flg_idx ON dbo.dr21_twomass_psc  (cc_flg) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_twomass_psc_cc_flg_idx ON dbo.dr21_twomass_psc  (cc_flg)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE UNIQUE NONCLUSTERED INDEX dr21_twomass_psc_designation_idx ON dbo.dr21_twomass_psc  (designation) ON [MINIDB];
+CREATE UNIQUE NONCLUSTERED INDEX dr21_twomass_psc_designation_idx ON dbo.dr21_twomass_psc  (designation)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_twomass_psc_gal_contam_idx ON dbo.dr21_twomass_psc  (gal_contam) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_twomass_psc_gal_contam_idx ON dbo.dr21_twomass_psc  (gal_contam)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_twomass_psc_jdate_idx ON dbo.dr21_twomass_psc  (jdate) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_twomass_psc_jdate_idx ON dbo.dr21_twomass_psc  (jdate)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_twomass_psc_ph_qual_idx ON dbo.dr21_twomass_psc  (ph_qual) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_twomass_psc_ph_qual_idx ON dbo.dr21_twomass_psc  (ph_qual)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_twomass_psc_rd_flg_idx ON dbo.dr21_twomass_psc  (rd_flg) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_twomass_psc_rd_flg_idx ON dbo.dr21_twomass_psc  (rd_flg)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tycho2_btmag_idx ON dbo.dr21_tycho2  (btmag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tycho2_btmag_idx ON dbo.dr21_tycho2  (btmag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tycho2_tycid_idx ON dbo.dr21_tycho2  (tycid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tycho2_tycid_idx ON dbo.dr21_tycho2  (tycid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_tycho2_vtmag_idx ON dbo.dr21_tycho2  (vtmag) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_tycho2_vtmag_idx ON dbo.dr21_tycho2  (vtmag)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_unwise_flux_w1_idx ON dbo.dr21_unwise  (flux_w1) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_unwise_flux_w1_idx ON dbo.dr21_unwise  (flux_w1)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_unwise_flux_w2_idx ON dbo.dr21_unwise  (flux_w2) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_unwise_flux_w2_idx ON dbo.dr21_unwise  (flux_w2)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_uvotssc1_name_idx ON dbo.dr21_uvotssc1  (name) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_uvotssc1_name_idx ON dbo.dr21_uvotssc1  (name)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_uvotssc1_obsid_idx ON dbo.dr21_uvotssc1  (obsid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_uvotssc1_obsid_idx ON dbo.dr21_uvotssc1  (obsid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_uvotssc1_srcid_idx ON dbo.dr21_uvotssc1  (srcid) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_uvotssc1_srcid_idx ON dbo.dr21_uvotssc1  (srcid)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_visual_binary_gaia_dr3_source_id2_idx ON dbo.dr21_visual_binary_gaia_dr3  (source_id2) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_visual_binary_gaia_dr3_source_id2_idx ON dbo.dr21_visual_binary_gaia_dr3  (source_id2)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -3416,7 +3864,8 @@ CREATE NONCLUSTERED INDEX dr21_wd_gaia_dr3_gaiadr2_idx ON dbo.dr21_wd_gaia_dr3  
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_xmm_om_suss_4_1_iauname_idx ON dbo.dr21_xmm_om_suss_4_1  (iauname) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_xmm_om_suss_4_1_iauname_idx ON dbo.dr21_xmm_om_suss_4_1  (iauname)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
@@ -3472,19 +3921,23 @@ CREATE NONCLUSTERED INDEX dr21_xmm_om_suss_5_0_uvw2_signif_idx ON dbo.dr21_xmm_o
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_xpfeh_gaia_dr3_in_training_sample_idx ON dbo.dr21_xpfeh_gaia_dr3  (in_training_sample) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_xpfeh_gaia_dr3_in_training_sample_idx ON dbo.dr21_xpfeh_gaia_dr3  (in_training_sample)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_xpfeh_gaia_dr3_logg_xgboost_idx ON dbo.dr21_xpfeh_gaia_dr3  (logg_xgboost) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_xpfeh_gaia_dr3_logg_xgboost_idx ON dbo.dr21_xpfeh_gaia_dr3  (logg_xgboost)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_xpfeh_gaia_dr3_mh_xgboost_idx ON dbo.dr21_xpfeh_gaia_dr3  (mh_xgboost) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_xpfeh_gaia_dr3_mh_xgboost_idx ON dbo.dr21_xpfeh_gaia_dr3  (mh_xgboost)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
-CREATE NONCLUSTERED INDEX dr21_xpfeh_gaia_dr3_teff_xgboost_idx ON dbo.dr21_xpfeh_gaia_dr3  (teff_xgboost) ON [MINIDB];
+CREATE NONCLUSTERED INDEX dr21_xpfeh_gaia_dr3_teff_xgboost_idx ON dbo.dr21_xpfeh_gaia_dr3  (teff_xgboost)
+WITH (DATA_COMPRESSION = PAGE) ON [MINIDB];
 GO
 
 
