@@ -171,6 +171,37 @@ Measured on DR21 by building each test index both ways:
 `run_ddl.py` builds them per statement, largest table first, resumable, and
 `--only-loaded` lets it start on finished tables while the last loads run.
 
+**Result (2026-12-01/02): 884 / 884 NCIs OK.** 876 in 6.5 h overnight (`--parallel 4`,
+largest first; the 21 `sdss_id_to_catalog` indexes ~12 min each), then allwise's 8 after
+its load (7 min).
+
+## Foreign keys (2026-12-02): 104 / 104, all trusted
+
+First pass: 93 OK, 11 failed, all with Msg 1778 / 1753 (column types or lengths differ).
+No orphan rows. PostgreSQL accepts an FK between int and smallint, char and varchar, or
+varchar(20) and varchar(255); SQL Server needs the exact same type. DR20 had 9 of the
+same 11 failures and left them (`dr20/FK_FAILURES_REPORT.md`).
+
+Fix (`fix_fk_types.sql`): **widen the narrower side, never shrink**, and char -> varchar.
+
+| FK (child -> parent) | Was | Widened to |
+|---|---|---|
+| 5 opsdb_* (`completion_status_pk`, `exposure_flavor_pk`, `camera_pk`) | child smallint, parent int | child int |
+| carton.target_selection_plan -> targetdb_version.planname | child varchar(20) | varchar(50) |
+| catalog_to_mangatarget / mastar_goodstars / marvels_dr11_star | parent varchar(20/25/50) | parent varchar(255) (drop + re-add PK) |
+| sdss_dr16_qso (plate, fiberid, mjd) -> sdss_dr16_specobj | parent smallint | parent int (4 NCIs dropped + rebuilt) |
+| catalog_to_catwise2020 -> catwise2020.source_id | parent char(25) | parent varchar(25), RTRIMmed (ids are 18 chars) |
+
+catwise was rebuilt like target (empty copy, `INSERT ... WITH (TABLOCK)`, swap): 70.65M
+rows in 85 min. The clustered insert into a PAGE table is single-threaded (~1M rows/min);
+the scan and sort are parallel. `mssql_tables_1201.sql` has the new types.
+
+Still `character(n)`: 89 other columns, passed through by pg2mssql. They don't block
+anything; converting them to varchar is optional.
+
+**For DR22:** pg2mssql.py should do this widening itself (read the FK file, compare the
+two columns' types, widen the narrower one in the tables file).
+
 ## Tooling (dr21/pg2mssql.py)
 
 `dr21/pg2mssql.py` is release-agnostic. It does every hand edit made in DR20:

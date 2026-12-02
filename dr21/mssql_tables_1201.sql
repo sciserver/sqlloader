@@ -1487,7 +1487,7 @@ CREATE TABLE dbo.dr21_carton (
     category_pk integer,
     version_pk integer,
     program varchar(20),
-    target_selection_plan varchar(20)
+    target_selection_plan varchar(50)
 );
 GO
 
@@ -2043,7 +2043,7 @@ GO
 DROP TABLE IF EXISTS dbo.dr21_catwise2020
 CREATE TABLE dbo.dr21_catwise2020 (
     source_name character(21),
-    source_id character(25) NOT NULL,
+    source_id varchar(25) NOT NULL,
     ra double precision,
     [dec] double precision,
     sigra real,
@@ -5711,7 +5711,7 @@ CREATE TABLE dbo.dr21_mangatarget (
     nsa_nsaid integer,
     catind integer,
     manga_target1 bigint,
-    mangaid varchar(20) NOT NULL,
+    mangaid varchar(255) NOT NULL,
     zmin real,
     zmax real,
     szmin real,
@@ -5793,7 +5793,7 @@ GO
 
 DROP TABLE IF EXISTS dbo.dr21_marvels_dr11_star
 CREATE TABLE dbo.dr21_marvels_dr11_star (
-    starname varchar(50) NOT NULL,
+    starname varchar(255) NOT NULL,
     twomass_name varchar(50),
     plate varchar(20),
     gsc_name varchar(50),
@@ -5898,7 +5898,7 @@ DROP TABLE IF EXISTS dbo.dr21_mastar_goodstars
 CREATE TABLE dbo.dr21_mastar_goodstars (
     drpver varchar(8),
     mprocver varchar(8),
-    mangaid varchar(25) NOT NULL,
+    mangaid varchar(255) NOT NULL,
     minmjd integer,
     maxmjd integer,
     nvisits integer,
@@ -6103,7 +6103,7 @@ DROP TABLE IF EXISTS dbo.dr21_opsdb_apo_camera_frame
 CREATE TABLE dbo.dr21_opsdb_apo_camera_frame (
     pk integer NOT NULL,
     exposure_pk integer,
-    camera_pk smallint,
+    camera_pk int,
     sn2 real,
     comment varchar(500)
 );
@@ -6149,7 +6149,7 @@ CREATE TABLE dbo.dr21_opsdb_apo_exposure (
     comment varchar(20),
     start_time datetime,
     exposure_time real,
-    exposure_flavor_pk smallint
+    exposure_flavor_pk int
 );
 GO
 
@@ -6174,7 +6174,7 @@ DROP TABLE IF EXISTS dbo.dr21_opsdb_lco_camera_frame
 CREATE TABLE dbo.dr21_opsdb_lco_camera_frame (
     pk integer NOT NULL,
     exposure_pk integer,
-    camera_pk smallint,
+    camera_pk int,
     sn2 real,
     comment varchar(2000)
 );
@@ -6205,7 +6205,7 @@ DROP TABLE IF EXISTS dbo.dr21_opsdb_lco_design_to_status
 CREATE TABLE dbo.dr21_opsdb_lco_design_to_status (
     pk integer NOT NULL,
     design_id integer,
-    completion_status_pk smallint,
+    completion_status_pk int,
     mjd real,
     manual bit
 );
@@ -6220,7 +6220,7 @@ CREATE TABLE dbo.dr21_opsdb_lco_exposure (
     comment varchar(20),
     start_time datetime,
     exposure_time real,
-    exposure_flavor_pk smallint
+    exposure_flavor_pk int
 );
 GO
 
@@ -6831,8 +6831,8 @@ CREATE TABLE dbo.dr21_sdss_dr16_specobj (
     chunk varchar(32),
     platerun varchar(32),
     mjd integer,
-    plate smallint,
-    fiberid smallint,
+    plate int,
+    fiberid int,
     run1d varchar(32),
     run2d varchar(32),
     tile integer,
