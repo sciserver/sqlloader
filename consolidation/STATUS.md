@@ -2,6 +2,13 @@
 
 Newest entries first. Plan: [PLAN.md](PLAN.md).
 
+## 2026-12-14 — sdss4c space after cleanup
+
+Dropped minidb_dr20, minidb_dr20_v2, minidb2 and E:\DR20 CSVs. Free: **D: 4.54 TB, E: 2.34 TB
+(6.88 TB, was ~2.6)**. Enough for the thin DR17/18/19 (~1.1 TB own data) and, later, DR20's own
+tables (~0.7 TB). Still removable if needed: TestXmatch (0.96 TB), weblog_old / dev_weblog /
+Weblog_Rescue (8.8 TB), E:\sql_db\weblog_20240402.bak (0.38 TB).
+
 ## 2026-12-14 — content checksum of the 131 shared tables (DR17–20)
 
 `checksum_shared.py` compares the 131 tables in `shared_tables_dr17_20.txt` across:
