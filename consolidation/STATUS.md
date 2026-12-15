@@ -2,6 +2,17 @@
 
 Newest entries first. Plan: [PLAN.md](PLAN.md).
 
+## 2026-12-14 — PhotoObjAll_cci build started (side-by-side test)
+
+`cci_build.sql` (resumable; progress in TestCCI.dbo.cci_build_progress), undo with `cci_drop.sql`.
+New filegroup **CCITEST** in BestDR20 (4 files on D:\sql_db, 500 GB each, autogrow). `PhotoObjAll_cci`
+= COLUMNSTORE_ARCHIVE, loaded in objID order in the 27 checksum chunks at MAXDOP 8, then:
+- `pk_PhotoObjAll_cci_objID` — nonclustered PK on objID, PAGE
+- `i_PhotoObjAll_cci_htmID` — htmID INCLUDE (objID, run, camcol, field, rerun, type, mode, flags,
+  cx, cy, cz, ra, dec, u, g, r, i, z), PAGE: covers fGetNearbyObjXYZ / fGetObjFromRect
+Running alongside the checksum (both read PhotoObjAll from E:), so expect a day or more.
+Next: swap names, run spTestQueries on each (after the checksum is done).
+
 ## 2026-12-14 — PhotoObjAll columnstore size sample
 
 `cci_sample.sql` + `cci_sample_rebuild.sql` (scratch DB TestCCI on sdss4c D:; BestDR20 untouched).
