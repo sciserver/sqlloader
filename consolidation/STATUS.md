@@ -2,6 +2,23 @@
 
 Newest entries first. Plan: [PLAN.md](PLAN.md).
 
+## 2026-12-15 — PhotoObjAll_cci built
+
+Load 2026-12-14 20:55 -> 12-15 11:13 (27 chunks, ~32 min each at MAXDOP 8, alongside the checksum),
+then both NCIs by ~12:10. Row count 1,231,051,050 = PhotoObjAll.
+
+| | Rowstore (today) | ARCHIVE columnstore |
+|---|---|---|
+| Base table | 3,069.4 GB (PAGE clustered) | 2,182.8 GB |
+| objID | (clustered key) | 13.4 GB NC PK |
+| htmID | 86.2 + 110.5 GB (two NCIs) | 110.3 GB covering NCI |
+| Other 14 NCIs | ~1,580 GB | none |
+| **Total** | **~4,850 GB** | **~2,307 GB (−52%)** |
+
+3,308 compressed rowgroups (avg ~370K rows; trims split DICTIONARY_SIZE / MEMORY_LIMITATION);
+2.1M rows left in 7 open delta stores -> REORGANIZE WITH (COMPRESS_ALL_ROW_GROUPS = ON) running.
+Timing with spTestQueries waits for the checksum to finish (DR20 side still reading PhotoProfile).
+
 ## 2026-12-14 — PhotoObjAll_cci build started (side-by-side test)
 
 `cci_build.sql` (resumable; progress in TestCCI.dbo.cci_build_progress), undo with `cci_drop.sql`.
