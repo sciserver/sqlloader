@@ -2,6 +2,27 @@
 
 Newest entries first. Plan: [PLAN.md](PLAN.md).
 
+## 2026-12-14 — PhotoObjAll columnstore size sample
+
+`cci_sample.sql` + `cci_sample_rebuild.sql` (scratch DB TestCCI on sdss4c D:; BestDR20 untouched).
+12,582,912 rows = three contiguous objID ranges (start / middle / end), same rows in each copy;
+columnstores rebuilt at MAXDOP 1 after the first load left delta stores and trimmed rowgroups.
+
+| Copy | Bytes/row | vs PAGE | Full table (1.231B rows) |
+|---|---|---|---|
+| PAGE rowstore (current) | 2,682 | — | 3.07 TB (actual: 2,677 B/row) |
+| Clustered columnstore | 3,634 | **+36%** | ~4.2 TB |
+| Columnstore ARCHIVE | 1,940 | **−28%** | ~2.2 TB |
+
+- Plain CCI is not an option on size: the 459 float/real columns barely compress (each real column
+  ~7.6 B/row). Same direction as the TestXmatch result.
+- Rowgroups are cut short by **DICTIONARY_SIZE** (42 of 49), not just memory: average ~257K rows instead
+  of 1,048,576. Not fixable with a bigger memory grant; it is the table's width.
+- Rebuild speed at MAXDOP 1: ~37–42 min per 12.6M rows -> ~60–70 h single-threaded for the full table;
+  a parallel build is needed (memory per thread is shared, more trimming).
+- Side-by-side test should use **ARCHIVE** (~2.2 TB, fits on D:), plus a nonclustered PK on objID.
+  ARCHIVE costs CPU to decompress, so the spTestQueries timings decide.
+
 ## 2026-12-14 — sdss4c space after cleanup
 
 Dropped minidb_dr20, minidb_dr20_v2, minidb2 and E:\DR20 CSVs. Free: **D: 4.54 TB, E: 2.34 TB

@@ -1,0 +1,17 @@
+Changed database context to 'TestCCI'.
+s_cci rebuild 2226 s
+s_arch rebuild 2519 s
+Warning: The join order has been enforced because a local join hint is used.
+name|rows|MB|bytes_per_row
+----|----|--|-------------
+s_page|12582912|32182.3|2681.9
+s_cci|12582912|43610.0|3634.2
+s_arch|12582912|23280.5|1940.0
+tbl|state_desc|trim_reason_desc|rowgroups|rows|min_rg|max_rg|MB
+---|----------|----------------|---------|----|------|------|--
+s_cci|COMPRESSED|DICTIONARY_SIZE|42|8760336|8249|644038|29379.8
+s_cci|COMPRESSED|MEMORY_LIMITATION|6|3628792|524289|1007347|12118.3
+s_cci|COMPRESSED|RESIDUAL_ROW_GROUP|1|193784|193784|193784|638.5
+s_arch|COMPRESSED|DICTIONARY_SIZE|52|9536415|8249|520183|16878.6
+s_arch|COMPRESSED|MEMORY_LIMITATION|5|2621445|524289|524289|4694.7
+s_arch|COMPRESSED|RESIDUAL_ROW_GROUP|1|425052|425052|425052|751.4

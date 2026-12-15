@@ -1,0 +1,19 @@
+Changed database context to 'TestCCI'.
+range 1 done in 2400 s
+range 2 done in 2743 s
+range 3 done in 2741 s
+Warning: The join order has been enforced because a local join hint is used.
+name|rows|MB|bytes_per_row
+----|----|--|-------------
+s_page|12582912|32182.3|2681.9
+s_cci|14680064|35836.8|2559.8
+s_arch|12582912|22996.1|1916.3
+tbl|state_desc|rowgroups|rows|min_rg|trim_reason
+---|----------|---------|----|------|-----------
+s_cci|CLOSED|2|2097152|1048576|NULL
+s_cci|COMPRESSED|36|9437184|262141|RESIDUAL_ROW_GROUP
+s_arch|COMPRESSED|57|12566476|8249|MEMORY_LIMITATION
+s_cci|INVISIBLE|3|786435|262145|MEMORY_LIMITATION
+s_cci|OPEN|1|1048576|1048576|NULL
+s_arch|OPEN|1|16436|16436|NULL
+s_cci|TOMBSTONE|2|2097152|1048576|NULL

@@ -67,7 +67,8 @@ sdss4c is the load/dev server (RAID 0, not production), SQL 2022.
    MSOLEDBSQL rather than the deprecated SQLNCLI). Pre-create each table with its clustered index,
    PAGE compression and filegroup; load with TABLOCK in key-range chunks; verify row counts.
 4. Script each release's code (functions, procedures, views, HTM assemblies, users) from its source DB.
-5. **DR20 last:** back up BestDR20, rename it to the base DB, build a thin BestDR20 with the loader
+5. **DR20 last:** no new backup needed — the 2026-07-28 full backup on the share is current
+   (plus the changes recorded in `dr20/post_backup_fixes.md`). Rename BestDR20 to the base DB, build a thin BestDR20 with the loader
    scripts plus its own tables (~0.7 TB), strip the base DB of per-release data (drop MINIDB),
    then regenerate all views to point at the base DB.
 
@@ -82,6 +83,10 @@ recovery for the rest (DR17/19/20 are SIMPLE with no read-only filegroups), and 
   maintenance benefit.
 - **Not a clustered columnstore** for now: plain CCI measured *larger* than PAGE on the float-heavy
   PhotoTag columns; COLUMNSTORE_ARCHIVE was ~22% smaller; single-object lookups by objID get slower.
+- **Side-by-side test (decided 12-14):** build PhotoObjAll as a CCI in its own filegroup in BestDR20
+  (droppable), and compare it with the rowstore using the real `spTestQueries` (37 standard queries,
+  cold cache, results in QueryResults). Size first from a ~1% sample (`cci_sample.sql`, scratch DB
+  TestCCI). Timing runs only once the checksum is done and nothing else is running on sdss4c.
 - Cheaper wins first: PAGE-compress PhotoObjAll's 16 uncompressed NCIs (1.78 TB); test a nonclustered
   columnstore in place of the 528 GB `i_PhotoObjAll_PhotoTag`.
 
