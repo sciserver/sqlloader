@@ -37,3 +37,4 @@ dr20/targetdb_*.txt
 dr20/varchar_max_analysis_results.txt
 dr20/*.tsv
 *.out
+bench/*_out.txt
