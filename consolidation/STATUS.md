@@ -2,6 +2,18 @@
 
 Newest entries first. Plan: [PLAN.md](PLAN.md).
 
+## 2026-12-16 (evening) — spTestQueries timing: rowstore done, columnstore running
+
+Rowstore (`cci_test_run.sql`, label `rowstore`, n=2): warm-up 11:25–13:57 (2 h 32 m), timed passes
+13:57–18:57 (~2.5 h each); 31 queries per pass (spTestQueries says 36, six are commented out), all
+recorded. spTestTimeStart/End raised 14 arithmetic overflows: `@@CPU_BUSY` has overflowed int on this
+long-running server, so QueryResults.cpu_sec is wrong; elapsed is fine and real per-statement CPU is in
+TestCCI.dbo.cci_test_stmt. 18:58: swapped (PhotoObjAll = ARCHIVE CCI, rowstore = PhotoObjAll_rowstore),
+CCI run started with the same settings. Swap back with `cci_swap.sql` when done.
+
+Side effort (benchmark to replace spTestQueries): `bench/extract_casjobs.py` copied a year of DR16–20
+CasJobs jobs (80,155) from BatchAdmin.batch.Jobs to TestCCI.dbo.casjobs_jobs on sdss4c.
+
 ## 2026-12-16 (later) — checksum stopped before PhotoObjAll finished
 
 Stopped at 11:15 by decision. Each release from DR15 on is created by renaming the previous
