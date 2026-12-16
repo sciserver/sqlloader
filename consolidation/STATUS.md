@@ -2,6 +2,18 @@
 
 Newest entries first. Plan: [PLAN.md](PLAN.md).
 
+## 2026-12-16 — checksum nearly done; REORGANIZE stopped
+
+Checksum 11:07: 127 match, same 3 differ, only PhotoObjAll left. AtlasOutline, Frame, PhotoProfile
+identical in all four. PhotoObjAll: DR18 = DR19 on all 27 chunks; DR20 (5 done) and DR17 (2 done)
+match so far. DR20 ~45 min/chunk (done ~tonight), DR17 ~70–95 min/chunk on sdss4h (~tomorrow evening).
+Timing on sdss4c only needs the DR20 side finished.
+
+`REORGANIZE ... COMPRESS_ALL_ROW_GROUPS` on PhotoObjAll_cci ran 23 h and made it worse: it merged
+rowgroups into 462 "REORG" groups averaging 126K rows -> 4,331 rowgroups (avg 284K, was 3,308 / 370K),
+2,270 GB (was 2,183). Stopped. Delta stores are all compressed. Lesson: on this 509-column ARCHIVE
+table, don't REORGANIZE; if the size matters for the decision, REBUILD with a bigger memory grant.
+
 ## 2026-12-15 — PhotoObjAll_cci built
 
 Load 2026-12-14 20:55 -> 12-15 11:13 (27 chunks, ~32 min each at MAXDOP 8, alongside the checksum),
