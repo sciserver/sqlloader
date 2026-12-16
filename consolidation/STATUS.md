@@ -2,6 +2,18 @@
 
 Newest entries first. Plan: [PLAN.md](PLAN.md).
 
+## 2026-12-16 (later) — checksum stopped before PhotoObjAll finished
+
+Stopped at 11:15 by decision. Each release from DR15 on is created by renaming the previous
+release's database, so the shared tables are physically the same table carried forward, not
+reloaded. The checksum confirms that: 130 of 131 tables fully checked; the only differences are the
+expected per-release SiteConstants/SiteDBs and the DR17 nsatlas bug (an in-place change, not a reload).
+PhotoObjAll: DR18 = DR19 on all 27 chunks, DR20 matches on chunks 1–5, DR17 on chunks 1–2. Finishing
+would have taken until ~12-18 and blocked the timing run on sdss4c. The state files are kept, so
+`checksum_shared.py run` with the same arguments resumes it if ever needed.
+Still worth doing once before BestDR20 becomes the base DB: `DBCC CHECKDB` (soundness of the one
+copy everyone will point at, which cross-release checksums don't test).
+
 ## 2026-12-16 — checksum nearly done; REORGANIZE stopped
 
 Checksum 11:07: 127 match, same 3 differ, only PhotoObjAll left. AtlasOutline, Frame, PhotoProfile
