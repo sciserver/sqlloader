@@ -8,7 +8,9 @@
 SET NOCOUNT ON;
 USE BestDR20;
 GO
-IF EXISTS (SELECT 1 FROM sys.dm_exec_requests WHERE database_id = DB_ID() AND session_id <> @@SPID)
+-- user requests only: background tasks such as GHOST CLEANUP also show up with database_id = BestDR20
+IF EXISTS (SELECT 1 FROM sys.dm_exec_requests r JOIN sys.dm_exec_sessions s ON s.session_id = r.session_id
+           WHERE r.database_id = DB_ID() AND r.session_id <> @@SPID AND s.is_user_process = 1)
 BEGIN
     RAISERROR('Other requests are running in BestDR20 - not swapping.', 16, 1);
     SET NOEXEC ON;

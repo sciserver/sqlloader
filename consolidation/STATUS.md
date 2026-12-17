@@ -2,6 +2,31 @@
 
 Newest entries first. Plan: [PLAN.md](PLAN.md).
 
+## 2026-12-16 (night) — spTestQueries timing result: CCI 3x faster overall, 14 queries worse
+
+Columnstore run (`cci_archive`, n=2): warm-up 18:59–19:48, timed 19:48–21:24. Swapped back to the
+rowstore at ~21:30 (BestDR20.PhotoObjAll = rowstore again). Full output: `cci_compare_out.txt`.
+
+Two timed passes: **rowstore 295 min, ARCHIVE CCI 95 min.** Per query (31): 17 better, 3 ~same,
+**14 WORSE**, 0 row-count differences. By the decision rule the CCI alone does not pass.
+
+| Group | Queries | Rowstore -> CCI (avg s) |
+|---|---|---|
+| Full-table scans | Q05, Q15A, QSX03, QSX08, QSX12, QSX05, Q03, QSX10, QSX02, QSX06, QSX13, QSX07, Q02 | ~750 -> 24–75 (Q02 133 -> 23) |
+| Point / cone lookups | QSX04 (obj, field), Q01 (fGetNearbyObjEq), Q10, Q10A | 0.34 -> 3.21; 0.03 -> 0.14; ~0.35 -> 0.4 |
+| Narrow covering-NCI queries | Q13, QSX11, Q16, Q20, QSX15, QSX01, Q07, QSX09 | 11–26 -> 18–38 (1.2–2.4x) |
+| HTM region + Galaxy | Q12 | 5.0 -> 15.8 (CPU 1.5 s -> 141 s) |
+| ~same | Q14 (+9%), Q17, Q08; Q18, Q06 slightly better | |
+
+Reading: the CCI removes the ~750 s base-table scans; it loses where a narrow NCI used to cover the
+query, and on seek-then-lookup (htmID NCI -> columnstore lookups for the other Galaxy columns).
+Next: hybrid = ARCHIVE CCI + the few (PAGE) NCIs the 14 regressed queries used; find them from the
+rowstore's estimated plans, size them on PhotoObjAll_cci, rerun those queries.
+Caveats: 2 passes per side, single user, cold cache, spTestQueries is not the real workload.
+
+`cci_swap.sql` fix: its guard counted background tasks (GHOST CLEANUP in BestDR20 blocked the swap
+back); now counts user sessions only.
+
 ## 2026-12-16 (evening) — spTestQueries timing: rowstore done, columnstore running
 
 Rowstore (`cci_test_run.sql`, label `rowstore`, n=2): warm-up 11:25–13:57 (2 h 32 m), timed passes
