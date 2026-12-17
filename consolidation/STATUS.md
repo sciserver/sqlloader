@@ -2,6 +2,23 @@
 
 Newest entries first. Plan: [PLAN.md](PLAN.md).
 
+## 2026-12-17 — hybrid: CCI + the NCIs the regressed queries used (building)
+
+Estimated plans (rowstore, `SHOWPLAN_XML`) of the 14 regressed queries -> PhotoObjAll index used:
+
+| Rowstore NCI (uncompressed) | Queries | In the hybrid? |
+|---|---|---|
+| mode_cy_cx_cz_htmID… (110.5 GB) | Q07, Q13, Q16, QSX11 | yes |
+| run_camcol_rerun_type… (90.3 GB) | QSX01, QSX09, QSX15 | yes |
+| field_run_rerun_camcol… (92.1 GB) | QSX04 | yes |
+| PhotoTag (528.4 GB), objID seek | Q01, Q10, Q10A | replaced by `objID INCLUDE (mode, type, flags)`: on the CCI these join Galaxy on objID and look up into the columnstore only for mode/type/flags |
+| ra_dec_type_mode + parentid_mode_type + clustered lookups | Q20 (1.47x) | no: not covering on the rowstore either (needs petroMag/petroR50), would still look up into the CCI |
+| run_mode_type_flags… (79.6 GB) | Q14 (+9%) | no, for now (80 GB for 9%) |
+| htmID_cx_cy_cz_type… | Q12 (3.1x) | no: the CCI's own htmID NCI already covers it; the optimizer prefers a full CCI scan (est. cost 4,632 vs 6,818 for the seek) that is 3x slower in practice. A costing problem, not a missing index; an htmID-ordered CCI would make the scan itself cheap. |
+
+`cci_hybrid_ncis.sql` (rerunnable, PAGE, filegroup CCITEST) started 2026-12-17; expected ~150–200 GB
+on top of the 2.31 TB. Then swap, rerun spTestQueries as `cci_hybrid`, compare with `rowstore`.
+
 ## 2026-12-16 (night) — spTestQueries timing result: CCI 3x faster overall, 14 queries worse
 
 Columnstore run (`cci_archive`, n=2): warm-up 18:59–19:48, timed 19:48–21:24. Swapped back to the
