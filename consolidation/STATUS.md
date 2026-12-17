@@ -2,6 +2,27 @@
 
 Newest entries first. Plan: [PLAN.md](PLAN.md).
 
+## 2026-12-17 (afternoon) — hybrid built; plans show NCIs on a CCI lack objID; NOT timed
+
+`cci_hybrid_ncis.sql` ran 10:37–13:37, no errors. Sizes (PAGE): mode_cy_cx_cz_htmID 107.9 GB,
+field_run_rerun_camcol 76.2, run_camcol_rerun_type 67.6, objID_mode_type_flags 21.0 = **273 GB**
+(more than the 150–200 GB estimate). Whole CCI copy now 2,197 + 110 + 273 + 13 = **2.59 TB** (rowstore 4.85 TB).
+
+Swapped in, compiled the 14 regressed queries (estimated plans only), swapped back (PhotoObjAll = rowstore).
+Only 4 of the 14 now use a new index: Q01, Q10, Q10A (objID_mode_type_flags) and QSX04 (field_run…).
+The other 10 still pick a full CCI scan. Two reasons:
+
+1. **An NCI on a clustered columnstore does not carry objID.** On the rowstore every NCI silently
+   contains the clustering key (objID); on a CCI the row locator is a rowgroup position. The copied
+   key lists therefore do not cover any query that returns or joins on objID. QSX01 forced onto
+   run_camcol_rerun_type: est. cost 28,796 (scan + a CCI lookup per row) vs 1,477 for the CCI scan.
+   Fix: add `objID` to every hybrid NCI (+~10 GB each), as the existing htmID NCI already does.
+2. **Costing.** Q07 does not need objID and the forced seek is covering, but it is estimated at
+   5,175 vs 1,931 for the scan; measured the other way round (CCI 28.4 s vs 22.3 s with this NCI on the
+   rowstore). Same pattern as Q12. The optimizer does not charge ARCHIVE decompression CPU enough.
+
+No timing run: with these plans it would repeat the `cci_archive` numbers for 10 of the 14 queries.
+
 ## 2026-12-17 — hybrid: CCI + the NCIs the regressed queries used (building)
 
 Estimated plans (rowstore, `SHOWPLAN_XML`) of the 14 regressed queries -> PhotoObjAll index used:

@@ -6,6 +6,9 @@
 --   objID INCLUDE (mode, type, flags): Q01, Q10, Q10A joined Galaxy on objID and then looked up into
 --     the columnstore only for mode/type/flags (the rowstore used the 528 GB PhotoTag NCI instead).
 -- Keys copy the rowstore indexes exactly; PAGE compression. Rerunnable: existing indexes are skipped.
+-- KNOWN GAP (found 2026-12-17 after the build): an NCI on a clustered columnstore does not carry the
+-- objID clustering key the rowstore NCIs carry implicitly, so the first three below do not cover queries
+-- that return or join on objID (see STATUS.md). Add objID before relying on them.
 -- Undo: drop the four i_PhotoObjAll_cci_* indexes created here (cci_drop.sql drops the whole table).
 -- Must run while PhotoObjAll_cci is NOT the active PhotoObjAll (see cci_swap.sql).
 SET NOCOUNT ON;
