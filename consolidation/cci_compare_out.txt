@@ -1,0 +1,68 @@
+query rows_a rows_b avg_s_a avg_s_b ratio verdict
+----- ------ ------ ------- ------- ----- -------
+QSX04 100 100 .34 3.21 9.54 WORSE
+Q01 13 13 .03 .14 4.43 WORSE
+Q12 14392 14392 5.03 15.75 3.13 WORSE
+Q13 200766 200766 11.94 28.75 2.41 WORSE
+QSX11 498741 498741 11.67 21.79 1.87 WORSE
+Q16 1 1 11.75 18.35 1.56 WORSE
+Q20 9387 9387 26.16 38.52 1.47 WORSE
+QSX15 144350 144350 23.05 32.92 1.43 WORSE
+QSX01 13991260 13991260 25.50 35.75 1.40 WORSE
+Q07 2892 2892 22.34 28.44 1.27 WORSE
+Q10 42 42 .35 .42 1.19 WORSE
+QSX09 7075564 7075564 23.92 27.63 1.16 WORSE
+Q14 49773361 49773361 579.85 634.54 1.09 WORSE
+Q10A 1 1 .33 .36 1.09 WORSE
+Q08 0 0 .02 .02 1.12 ~same
+Q17 358911 358911 331.46 323.25 .98 ~same
+Q18 1326809 1326809 1221.80 1109.23 .91 better
+Q06 308509287 308509287 146.28 112.33 .77 better
+Q02 55723090 55723090 132.77 22.67 .17 better
+QSX07 181497076 181497076 260.27 39.60 .15 better
+QSX13 2045465 2045465 144.22 19.56 .14 better
+QSX06 4527473 4527473 62.61 7.69 .12 better
+QSX02 58599239 58599239 749.95 74.65 .10 better
+Q03 33506809 33506809 148.75 13.59 .09 better
+QSX10 631254 631254 594.21 52.79 .09 better
+Q15A 860 860 755.17 43.39 .06 better
+Q05 3039733 3039733 751.30 40.25 .05 better
+QSX05 72559024 72559024 562.40 28.79 .05 better
+QSX12 76812705 76812705 750.96 25.73 .03 better
+QSX03 960096 960096 751.80 23.93 .03 better
+QSX08 6568942 6568942 752.15 23.56 .03 better
+stmt_offset stmt cpu_ms_a cpu_ms_b reads_a reads_b
+----------- ---- -------- -------- ------- -------
+37710 select cast((ra/cos(radians(cast(dec*30 as int)/30.0)))*30 as int)/30.0 as raCos 1469 141169 47753 16464697
+81166 SELECT  objID,  			field, ra, dec  		INTO ##resultsX04  		FROM PhotoObj  		WHERE 2432 37438 2054738 5012199
+4298 select	G.objID, GN.distance  				-- return Galaxy Object ID and   	  	into 	##re 11 88 853 9103
+107814 SELECT g, objID    -- or whatever you want returned  		into ##resultsX11  		FROM 86979 275596 5562370 27626084
+42180 select (htmID /@RightShift12) as htm_8 , 	-- group by 8-deep HTMID (rshift HTM b 117955 359264 5568910 40836493
+56400 select count(*) 					as 'total', 	  		sum( case when (Type=3) then 1 else 0 end) 100727 236256 5547246 23779632
+75518 SELECT  run,                 				camCol,  			rerun,  			field,  			objID,  			u, 222076 453162 11969556 44824449
+116702 SELECT  run,  				camCol,  				rerun,  				field,  				objID,  				u,g,r,i,z,  	 223994 413198 11874694 45039428
+69748 select  G.objID, count(N.NeighborObjID) as pop  		into    ##results20  		from 	G 271730 419764 14037666 35879900
+97654 SELECT g.run,  			g.camCol,  			g.rerun,  			g.field,  			g.objID, g.ra, g.dec   217412 329423 12100666 34251040
+27590 select G.ObjID 						-- return qualifying galaxies  		into  ##results10  		from	 1299 1807 161157 173075
+20836 select 	cast(round((u-g),0) as int) as UG,   			cast(round((g-r),0) as int) as G 288416 374865 5555136 23805298
+29548 select G.ObjID 				-- return qualifying galaxies  		into  ##results10A  		from	G 1256 1390 156175 157228
+46050 select s1.objID as objID1, s2.objID as ObjID2	-- select object IDs of star and i 7315664 7768502 97409832 184677135
+59044 select	s1.objID as s1, s2.objID as s2		-- just count them  		into ##results17  	 4500271 4475715 81265818 103827256
+61810 select distinct P.ObjID 		-- distinct cases    		into ##results18			-- the oid c 13297174 12518817 103877126 145538299
+38944 select 	cast((ra/cos(radians(cast(dec*30 as int)/30.0)))*30 as int)/30.0 as raCo 18637 16574 10684279 1649802
+19064 select G.ObjID, G.u,G.g,G.r,G.i,G.z  			-- output galaxy and magnitudes.  		into 1360718 1208258 161863378 183154547
+23970 select specObjID  		into   ##results8  		from   SpecObj  		where  class = 'UNKNO 4 2 70 67
+6558 select ObjID  		into ##results2  		from Galaxy  		where mRrCc_r > 0			-- make su 630281 286660 69413949 26310454
+113688 SELECT u,g,r,i,z  		INTO ##resultsX13  		FROM Galaxy   		WHERE  (obj  % 100 )= 1 579349 247091 74878693 25713349
+77322 SELECT  run,  			camCol,  			field,  			objID,  			rowC,colC,rowV,colV,rowVErr,c 2917054 992660 403114398 85539007
+50014 select	objID,  											-- return object ID   				sqrt( power(rowv,2) + power( 2495470 597393 402456685 14326202
+15300 select objID  		into ##results5    		from Galaxy as G 		-- count galaxies  		whe 2458223 514076 402460079 50925656
+8910 select objID				-- put objIDs into ##results  		into ##results3  		from Galaxy G 863508 161700 74904008 13665864
+88854 SELECT  camCol,  				run,  			rerun,  				field,  				objID, ra, dec  		INTO ##r 2721064 456685 87642669 29699993
+111262 SELECT rowv,  			colv,  			rowvErr,  			colvErr,  			i,  			(flags & @moved) as  2463001 337271 402857082 26731748
+93012 SELECT run,  			camCol,  			rerun,  			field,  			objID,   			ra,   			dec  		IN 2368914 290263 402471516 29126714
+79452 SELECT colc_g, colc_r  		INTO ##resultsX03  		FROM  PhotoObj  		WHERE (-0.2 * cx 2520905 306393 402451563 28476829
+85648 SELECT  s.psfMag_g,         -- or whatever you want from each object  			s.run,  702610 74225 24777672 6574192
+103632 SELECT	run,  			camCol,  			rerun,  			field,  			objID,  			ra,  			dec  		into 7397039 686337 2201506710 57069285
+83670 SELECT colc_u, colc_g,  objID       --or whatever you want from each object  		I 7040688 366034 2200867957 31403368
+118664 select cast(query as char(8)) query  				, min(cpu_sec) mincpu, avg(Cpu_sec) cpu 0 0 4 5
